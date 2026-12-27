@@ -1,0 +1,33 @@
+﻿case,lang,ok,failure,actions,status,topic,eligible,top3,tokens,ms
+L1,ru,0,blocked:unsupported,ask,ask,unsupported,,,0,6.3
+L1,en,0,blocked:unsupported,ask,ask,unsupported,,,0,0.25
+L2,ru,0,blocked:unsupported,ask,ask,unsupported,,,0,0.28
+L2,en,0,blocked:unsupported,ask,ask,unsupported,,,0,0.28
+L3,ru,0,blocked:unsupported,ask ask,ask,unsupported,,,0,0.29
+L3,en,0,blocked:unsupported,ask ask,ask,unsupported,,,0,0.28
+L4,ru,0,blocked:unsupported,ask,ask,unsupported,,,0,0.21
+L4,en,0,blocked:unsupported,ask,ask,unsupported,,,0,0.2
+L5,ru,0,blocked:manual,ask,ask,manual,,,0,2.13
+L5,en,0,missing_caveat,search finish,search,,50,"Burlington, VT | Boston, MA | Portland, ME",0,0.7
+L6,ru,1,,ask,ask,unsupported,,,0,0.23
+L6,en,1,,ask,ask,unsupported,,,0,0.29
+L7,ru,0,blocked:unsupported,ask,ask,unsupported,,,0,0.25
+L7,en,0,blocked:unsupported,ask,ask,unsupported,,,0,0.19
+L8,ru,0,blocked:unsupported,ask,ask,unsupported,,,0,0.22
+L8,en,0,blocked:unsupported,ask,ask,unsupported,,,0,0.19
+V1,ru,1,,search finish,search,,23,"Jacksonville, FL | Houston, TX | Tucson, AZ",0,0.71
+V1,en,1,,search finish,search,,23,"Jacksonville, FL | Houston, TX | Tucson, AZ",0,0.5
+V2,ru,1,,similar finish,similar,,49,"Houston, TX | Phoenix, AZ | Philadelphia, PA",0,0.91
+V2,en,1,,similar finish,similar,,49,"Houston, TX | Phoenix, AZ | Philadelphia, PA",0,0.53
+V3,ru,0,blocked:bedrooms,ask ask,ask,bedrooms,,,0,0.48
+V3,en,0,blocked:bedrooms,ask ask,ask,bedrooms,,,0,0.44
+V4,ru,1,,compare finish,compare,,50,,0,0.34
+V4,en,1,,compare finish,compare,,50,,0,0.26
+V5,ru,1,,search propose_relaxations search finish,search,,27,"Albuquerque, NM | Asheville, NC | Baltimore, MD",0,0.7
+V5,en,1,,search propose_relaxations search finish,search,,27,"Albuquerque, NM | Asheville, NC | Baltimore, MD",0,0.68
+V6,ru,1,,ask search finish search finish,search,,24,"Madison, WI | Asheville, NC | Pittsburgh, PA",0,1.2
+V6,en,1,,ask search finish search finish,search,,24,"Madison, WI | Asheville, NC | Pittsburgh, PA",0,0.89
+V7,ru,0,blocked:manual,ask,ask,manual,,,0,0.24
+V7,en,0,missing_caveat,search finish,search,,50,"Burlington, VT | Eugene, OR | Washington, DC",0,0.4
+V8,ru,1,,ask,ask,city,,,0,0.06
+V8,en,1,,ask,ask,city,,,0,0.05

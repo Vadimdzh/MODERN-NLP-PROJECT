@@ -1,0 +1,33 @@
+﻿case,lang,ok,failure,actions,status,topic,eligible,top3,tokens,ms
+L1,ru,1,,search finish,search,,15,"Burlington, VT | San Francisco, CA | Portland, OR",0,12.68
+L1,en,1,,search finish,search,,15,"Burlington, VT | San Francisco, CA | Portland, OR",0,0.64
+L2,ru,1,,search finish,search,,5,"Burlington, VT | Chicago, IL | Madison, WI",0,1.0
+L2,en,1,,search finish,search,,5,"Burlington, VT | Chicago, IL | Madison, WI",0,0.83
+L3,ru,1,,search finish search finish,search,,6,"San Francisco, CA | New York, NY | Miami, FL",0,1.05
+L3,en,1,,search finish search finish,search,,6,"San Francisco, CA | New York, NY | Miami, FL",0,0.96
+L4,ru,1,,search finish,search,,50,"Burlington, VT | Eugene, OR | Washington, DC",0,0.73
+L4,en,1,,search finish,search,,50,"Burlington, VT | Eugene, OR | Washington, DC",0,0.96
+L5,ru,1,,search finish,search,,50,"Burlington, VT | Boston, MA | Portland, ME",0,0.74
+L5,en,1,,search finish,search,,50,"Burlington, VT | Boston, MA | Portland, ME",0,0.61
+L6,ru,1,,ask,ask,unsupported,,,0,0.45
+L6,en,1,,ask,ask,unsupported,,,0,0.29
+L7,ru,1,,search finish,search,,4,"Chicago, IL | Burlington, VT | Madison, WI",0,0.78
+L7,en,1,,search finish,search,,4,"Chicago, IL | Burlington, VT | Madison, WI",0,0.63
+L8,ru,1,,search finish,search,,2,"Jacksonville, FL | Miami, FL",0,1.01
+L8,en,1,,search finish,search,,2,"Jacksonville, FL | Miami, FL",0,0.75
+V1,ru,1,,search finish,search,,23,"Jacksonville, FL | Houston, TX | Tucson, AZ",0,0.98
+V1,en,1,,search finish,search,,23,"Jacksonville, FL | Houston, TX | Tucson, AZ",0,0.71
+V2,ru,1,,similar finish,similar,,49,"Houston, TX | Phoenix, AZ | Philadelphia, PA",0,1.44
+V2,en,1,,similar finish,similar,,49,"Houston, TX | Phoenix, AZ | Philadelphia, PA",0,0.62
+V3,ru,1,,ask search finish,search,,31,"Eugene, OR | Spokane, WA | Madison, WI",0,1.18
+V3,en,1,,ask search finish,search,,31,"Eugene, OR | Spokane, WA | Madison, WI",0,0.99
+V4,ru,1,,compare finish,compare,,50,,0,0.27
+V4,en,1,,compare finish,compare,,50,,0,0.23
+V5,ru,1,,search propose_relaxations search finish,search,,27,"Albuquerque, NM | Asheville, NC | Baltimore, MD",0,0.94
+V5,en,1,,search propose_relaxations search finish,search,,27,"Albuquerque, NM | Asheville, NC | Baltimore, MD",0,1.13
+V6,ru,1,,ask search finish search finish,search,,24,"Madison, WI | Asheville, NC | Pittsburgh, PA",0,1.34
+V6,en,1,,ask search finish search finish,search,,24,"Madison, WI | Asheville, NC | Pittsburgh, PA",0,1.49
+V7,ru,1,,search finish,search,,9,"Philadelphia, PA | New York, NY | Chicago, IL",0,0.99
+V7,en,1,,search finish,search,,9,"Philadelphia, PA | New York, NY | Chicago, IL",0,0.69
+V8,ru,1,,ask,ask,city,,,0,0.11
+V8,en,1,,ask,ask,city,,,0,0.09

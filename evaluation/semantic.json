@@ -1,0 +1,133 @@
+[
+  {
+    "topic": "atmosphere",
+    "ru": "Дома как во французской сказке",
+    "en": "A romantic French palace",
+    "relevant": [
+      "3702140"
+    ]
+  },
+  {
+    "topic": "atmosphere",
+    "ru": "Старинный порт с улочками из камня",
+    "en": "Old port with stone paved lanes",
+    "relevant": [
+      "2360545",
+      "2404000"
+    ]
+  },
+  {
+    "topic": "atmosphere",
+    "ru": "Стеклянные башни делового района",
+    "en": "Glass towers in the business district",
+    "relevant": [
+      "4835000",
+      "3712000",
+      "1245000"
+    ]
+  },
+  {
+    "topic": "atmosphere",
+    "ru": "Разноцветные домики викторианской эпохи",
+    "en": "Colorful Victorian cottages",
+    "relevant": [
+      "0667000"
+    ]
+  },
+  {
+    "topic": "atmosphere",
+    "ru": "Нравятся глинобитные постройки юго-запада",
+    "en": "Southwestern adobe homes",
+    "relevant": [
+      "0477000",
+      "3502000"
+    ]
+  },
+  {
+    "topic": "social",
+    "ru": "Послушать оркестр с классическим репертуаром",
+    "en": "A night at the symphony",
+    "relevant": [
+      "2507000"
+    ]
+  },
+  {
+    "topic": "social",
+    "ru": "Потанцевать под кантри",
+    "en": "Dance to country tunes",
+    "relevant": [
+      "4827000",
+      "4752006"
+    ]
+  },
+  {
+    "topic": "social",
+    "ru": "Сходить на ярмарку за овощами у фермеров",
+    "en": "Farmers selling local produce in the square",
+    "relevant": [
+      "5548000"
+    ]
+  },
+  {
+    "topic": "social",
+    "ru": "Техно и электронные вечеринки",
+    "en": "Electronic dance music festival",
+    "relevant": [
+      "2622000"
+    ]
+  },
+  {
+    "topic": "social",
+    "ru": "Хочу ходить на джазовые выступления",
+    "en": "Live jazz gigs",
+    "relevant": [
+      "2938000",
+      "5010675",
+      "1150000",
+      "1235000",
+      "4513330"
+    ]
+  },
+  {
+    "topic": "nature",
+    "ru": "Гулять среди огромных кактусов",
+    "en": "Walk among giant cactus plants",
+    "relevant": [
+      "0477000",
+      "0455000"
+    ]
+  },
+  {
+    "topic": "nature",
+    "ru": "Смотреть на водопады, не выезжая из города",
+    "en": "Downtown waterfalls",
+    "relevant": [
+      "5367000"
+    ]
+  },
+  {
+    "topic": "nature",
+    "ru": "Тропинки в соснах над океаном",
+    "en": "Hike through pine trees above the Pacific",
+    "relevant": [
+      "0666000",
+      "0667000"
+    ]
+  },
+  {
+    "topic": "nature",
+    "ru": "Пороги на реке",
+    "en": "Whitewater river rapids",
+    "relevant": [
+      "5167000"
+    ]
+  },
+  {
+    "topic": "nature",
+    "ru": "Сады с розами для неспешных прогулок",
+    "en": "Stroll through a rose garden",
+    "relevant": [
+      "2938000"
+    ]
+  }
+]

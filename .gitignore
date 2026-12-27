@@ -1,4 +1,5 @@
-data/raw/
+data/raw/*
+!data/raw/states-10m.json
 .venv/
 .env
 .streamlit/secrets.toml

@@ -1,0 +1,860 @@
+{
+  "1150000": {
+    "atmosphere": {
+      "place": "Georgetown (Washington, D.C.)",
+      "ru": "старинные особняки и кирпичные улицы",
+      "en": "historic townhouses and brick streets"
+    },
+    "social": {
+      "place": "U Street Corridor",
+      "ru": "живая музыка, клубы и джаз",
+      "en": "live music, clubs and jazz"
+    },
+    "nature": {
+      "place": "Rock Creek Park",
+      "ru": "лесные тропы в городе",
+      "en": "urban forest trails"
+    }
+  },
+  "1235000": {
+    "atmosphere": {
+      "place": "Riverside and Avondale",
+      "ru": "исторические бунгало и тихие улицы",
+      "en": "historic bungalows and quiet streets"
+    },
+    "social": {
+      "place": "Jacksonville Jazz Festival",
+      "ru": "джаз и уличные концерты",
+      "en": "jazz and outdoor concerts"
+    },
+    "nature": {
+      "place": "Kathryn Abbey Hanna Park",
+      "ru": "океан, пляж и лесные маршруты",
+      "en": "ocean beach and forest trails"
+    }
+  },
+  "1245000": {
+    "atmosphere": {
+      "place": "Brickell",
+      "ru": "стеклянные высотки у залива",
+      "en": "modern waterfront skyscrapers"
+    },
+    "social": {
+      "place": "Wynwood",
+      "ru": "уличное искусство, галереи и бары",
+      "en": "street art, galleries and nightlife"
+    },
+    "nature": {
+      "place": "Virginia Key",
+      "ru": "тропический остров и пляжи",
+      "en": "tropical island beaches"
+    }
+  },
+  "1253000": {
+    "atmosphere": {
+      "place": "Church Street Station (Orlando)",
+      "ru": "историческая железнодорожная архитектура",
+      "en": "historic railway architecture"
+    },
+    "social": {
+      "place": "Dr. Phillips Center for the Performing Arts",
+      "ru": "мюзиклы и театр",
+      "en": "musicals and theatre"
+    },
+    "nature": {
+      "place": "Lake Eola Park",
+      "ru": "прогулки вокруг городского озера",
+      "en": "downtown lake walks"
+    }
+  },
+  "1271000": {
+    "atmosphere": {
+      "place": "Ybor City",
+      "ru": "кирпичные сигарные фабрики и балконы",
+      "en": "historic cigar factories and balconies"
+    },
+    "social": {
+      "place": "Ybor City",
+      "ru": "клубы, бары и ночная жизнь",
+      "en": "clubs, bars and nightlife"
+    },
+    "nature": {
+      "place": "Hillsborough River (Florida)",
+      "ru": "река и каякинг",
+      "en": "river kayaking"
+    }
+  },
+  "1304000": {
+    "atmosphere": {
+      "place": "Midtown Atlanta",
+      "ru": "деловой квартал с высотками",
+      "en": "modern high rises"
+    },
+    "social": {
+      "place": "Fox Theatre (Atlanta)",
+      "ru": "мюзиклы и концерты",
+      "en": "musicals and concerts"
+    },
+    "nature": {
+      "place": "Piedmont Park",
+      "ru": "зелёные лужайки и озеро",
+      "en": "park lawns and lake"
+    }
+  },
+  "1608830": {
+    "atmosphere": {
+      "place": "Boise State University",
+      "ru": "кампус у реки",
+      "en": "riverside college campus"
+    },
+    "social": {
+      "place": "Treefort Music Fest",
+      "ru": "фестиваль независимой музыки",
+      "en": "indie music festival"
+    },
+    "nature": {
+      "place": "Boise River Greenbelt",
+      "ru": "зелёная набережная реки",
+      "en": "wooded riverside paths"
+    }
+  },
+  "1714000": {
+    "atmosphere": {
+      "place": "Chicago Riverwalk",
+      "ru": "небоскрёбы на набережной",
+      "en": "riverfront skyscrapers"
+    },
+    "social": {
+      "place": "Chicago Blues Festival",
+      "ru": "концерты блюза под открытым небом",
+      "en": "outdoor blues festival"
+    },
+    "nature": {
+      "place": "Chicago Lakefront Trail",
+      "ru": "дорожки вдоль озера Мичиган",
+      "en": "Lake Michigan shoreline trails"
+    }
+  },
+  "1836003": {
+    "atmosphere": {
+      "place": "Monument Circle",
+      "ru": "площадь с монументом в центре",
+      "en": "grand civic plaza"
+    },
+    "social": {
+      "place": "Massachusetts Avenue, Indianapolis",
+      "ru": "театры, рестораны и бары",
+      "en": "theatres, dining and bars"
+    },
+    "nature": {
+      "place": "Eagle Creek Park",
+      "ru": "лес, водохранилище и тропы",
+      "en": "wooded reservoir trails"
+    }
+  },
+  "2360545": {
+    "atmosphere": {
+      "place": "Old Port of Portland, Maine",
+      "ru": "старый порт, брусчатка и кирпичные склады",
+      "en": "old harbor, cobblestones and brick warehouses"
+    },
+    "social": {
+      "place": "Portland Museum of Art",
+      "ru": "художественные выставки",
+      "en": "art exhibitions"
+    },
+    "nature": {
+      "place": "Eastern Promenade",
+      "ru": "морская набережная и вид на залив",
+      "en": "seaside trails and bay views"
+    }
+  },
+  "2404000": {
+    "atmosphere": {
+      "place": "Fell's Point, Baltimore",
+      "ru": "мощёные улицы старого порта",
+      "en": "historic port and cobblestone streets"
+    },
+    "social": {
+      "place": "Fell's Point, Baltimore",
+      "ru": "пабы у воды и живая музыка",
+      "en": "waterfront pubs and live music"
+    },
+    "nature": {
+      "place": "Patterson Park",
+      "ru": "холмы и пруд",
+      "en": "rolling park and pond"
+    }
+  },
+  "2507000": {
+    "atmosphere": {
+      "place": "Beacon Hill, Boston",
+      "ru": "уютные старинные улочки, кирпич и брусчатка",
+      "en": "cozy cobblestone streets and historic brick homes"
+    },
+    "social": {
+      "place": "Boston Symphony Orchestra",
+      "ru": "классическая музыка и оркестр",
+      "en": "classical symphony concerts"
+    },
+    "nature": {
+      "place": "Charles River Esplanade",
+      "ru": "бег и прогулки у реки",
+      "en": "riverside running paths"
+    }
+  },
+  "2622000": {
+    "atmosphere": {
+      "place": "Guardian Building",
+      "ru": "небоскрёб в стиле ар-деко",
+      "en": "Art Deco skyscraper"
+    },
+    "social": {
+      "place": "Movement Electronic Music Festival",
+      "ru": "фестиваль техно и электроники",
+      "en": "techno and electronic music festival"
+    },
+    "nature": {
+      "place": "Belle Isle Park (Michigan)",
+      "ru": "островной парк на реке",
+      "en": "river island park"
+    }
+  },
+  "2743000": {
+    "atmosphere": {
+      "place": "Mill District, Minneapolis",
+      "ru": "бывшие мельницы, кирпич и лофты",
+      "en": "historic industrial mills and lofts"
+    },
+    "social": {
+      "place": "First Avenue (nightclub)",
+      "ru": "живые концерты и клубная сцена",
+      "en": "live music and nightclub scene"
+    },
+    "nature": {
+      "place": "Chain of Lakes (Minneapolis)",
+      "ru": "цепочка озёр и парковые дорожки",
+      "en": "lakes and park paths"
+    }
+  },
+  "2938000": {
+    "atmosphere": {
+      "place": "Country Club Plaza",
+      "ru": "испанские мотивы, башни и фонтаны",
+      "en": "Spanish style towers and fountains"
+    },
+    "social": {
+      "place": "18th and Vine, Kansas City",
+      "url": "https://kcjazzdistrict.org/about/history/",
+      "ru": "джазовые клубы и концерты",
+      "en": "jazz clubs and live music"
+    },
+    "nature": {
+      "place": "Loose Park",
+      "ru": "розарий и прогулки в парке",
+      "en": "rose garden walks"
+    }
+  },
+  "3240000": {
+    "atmosphere": {
+      "place": "Fremont Street Experience",
+      "ru": "неоновые улицы старого центра",
+      "en": "neon lights downtown"
+    },
+    "social": {
+      "place": "Life Is Beautiful Music & Art Festival",
+      "ru": "музыкальные и арт-фестивали",
+      "en": "music and art festival scene"
+    },
+    "nature": {
+      "place": "Red Rock Canyon National Conservation Area",
+      "ru": "за городом красные скалы пустыни",
+      "en": "desert rock climbing outside town"
+    }
+  },
+  "3502000": {
+    "atmosphere": {
+      "place": "Old Town Albuquerque",
+      "ru": "старый город, площади и саман",
+      "en": "old town adobe architecture"
+    },
+    "social": {
+      "place": "Albuquerque International Balloon Fiesta",
+      "ru": "фестиваль воздушных шаров",
+      "en": "hot air balloon festival"
+    },
+    "nature": {
+      "place": "Petroglyph National Monument",
+      "ru": "вулканические скалы и тропы",
+      "en": "volcanic desert trails"
+    }
+  },
+  "3651000": {
+    "atmosphere": {
+      "place": "Midtown Manhattan",
+      "ru": "небоскрёбы, неон и ритм мегаполиса",
+      "en": "skyscrapers, neon and big city buzz"
+    },
+    "social": {
+      "place": "Broadway theatre",
+      "ru": "мюзиклы и театральные премьеры",
+      "en": "musicals and theatre premieres"
+    },
+    "nature": {
+      "place": "Central Park",
+      "ru": "зелёный парк среди высоток",
+      "en": "green park among skyscrapers"
+    }
+  },
+  "3702140": {
+    "atmosphere": {
+      "place": "Biltmore Estate",
+      "ru": "сказочный замок в стиле французского шато",
+      "en": "fairytale French chateau and gardens"
+    },
+    "social": {
+      "place": "River Arts District, Asheville",
+      "url": "https://www.riverartsdistrict.com/overview/",
+      "ru": "мастерские художников и галереи",
+      "en": "artists studios and galleries"
+    },
+    "nature": {
+      "place": "Blue Ridge Parkway",
+      "ru": "лесистые горы и походы в окрестностях",
+      "en": "forested mountain hikes outside town"
+    }
+  },
+  "3712000": {
+    "atmosphere": {
+      "place": "Uptown Charlotte",
+      "ru": "современные банковские небоскрёбы",
+      "en": "modern financial skyline"
+    },
+    "social": {
+      "place": "Spectrum Center",
+      "ru": "баскетбол и концерты",
+      "en": "basketball and concerts"
+    },
+    "nature": {
+      "place": "Freedom Park (Charlotte, North Carolina)",
+      "ru": "озеро и зелёные дорожки",
+      "en": "lake and green paths"
+    }
+  },
+  "3755000": {
+    "atmosphere": {
+      "place": "Historic Oakwood",
+      "ru": "викторианские дома и тенистые улицы",
+      "en": "Victorian homes on tree lined streets"
+    },
+    "social": {
+      "place": "Hopscotch Music Festival",
+      "ru": "инди-концерты и фестиваль",
+      "en": "indie music festival"
+    },
+    "nature": {
+      "place": "William B. Umstead State Park",
+      "ru": "лес, озёра и походы",
+      "en": "forest hiking and lakes"
+    }
+  },
+  "3918000": {
+    "atmosphere": {
+      "place": "German Village",
+      "ru": "уютные кирпичные улочки и старые дома",
+      "en": "cozy historic brick streets"
+    },
+    "social": {
+      "place": "Short North",
+      "ru": "галереи, бары и вернисажи",
+      "en": "gallery walks and bars"
+    },
+    "nature": {
+      "place": "Scioto Mile",
+      "ru": "парки и набережная",
+      "en": "riverfront parks"
+    }
+  },
+  "4123850": {
+    "atmosphere": {
+      "place": "University of Oregon",
+      "ru": "зелёный университетский кампус",
+      "en": "leafy college campus"
+    },
+    "social": {
+      "place": "Eugene Saturday Market",
+      "ru": "ремесленная ярмарка и музыка",
+      "en": "craft stalls and live music"
+    },
+    "nature": {
+      "place": "Skinner Butte",
+      "ru": "холм с видом на город",
+      "en": "urban hill walks"
+    }
+  },
+  "4159000": {
+    "atmosphere": {
+      "place": "Pearl District, Portland, Oregon",
+      "ru": "бывшие склады и лофты",
+      "en": "industrial warehouse lofts"
+    },
+    "social": {
+      "place": "Portland Saturday Market",
+      "ru": "рынок ремёсел и уличные артисты",
+      "en": "craft market and street performers"
+    },
+    "nature": {
+      "place": "Forest Park (Portland, Oregon)",
+      "ru": "густой лес и пешие маршруты",
+      "en": "dense forest hiking trails"
+    }
+  },
+  "4260000": {
+    "atmosphere": {
+      "place": "Elfreth's Alley",
+      "ru": "узкая колониальная улица с кирпичными домами",
+      "en": "narrow colonial street of brick houses"
+    },
+    "social": {
+      "place": "Reading Terminal Market",
+      "ru": "гастрономический рынок и местная кухня",
+      "en": "food market and local dining"
+    },
+    "nature": {
+      "place": "Wissahickon Valley Park",
+      "ru": "лесное ущелье и тропы",
+      "en": "wooded gorge hiking trails"
+    }
+  },
+  "4261000": {
+    "atmosphere": {
+      "place": "Three Sisters (Pittsburgh)",
+      "ru": "мосты над рекой и индустриальный город",
+      "en": "river bridges and industrial city"
+    },
+    "social": {
+      "place": "Cultural District, Pittsburgh",
+      "ru": "театры, музыка и балет",
+      "en": "theatre, music and ballet"
+    },
+    "nature": {
+      "place": "Point State Park",
+      "ru": "парк на слиянии рек",
+      "en": "park at the meeting of rivers"
+    }
+  },
+  "4459000": {
+    "atmosphere": {
+      "place": "College Hill, Providence, Rhode Island",
+      "ru": "университетский холм и старинные дома",
+      "en": "historic college neighborhood"
+    },
+    "social": {
+      "place": "WaterFire",
+      "ru": "уличные огненные инсталляции и музыка",
+      "en": "outdoor fire art and music"
+    },
+    "nature": {
+      "place": "Roger Williams Park",
+      "ru": "озёра и садовые аллеи",
+      "en": "lakes and garden paths"
+    }
+  },
+  "4513330": {
+    "atmosphere": {
+      "place": "Rainbow Row",
+      "ru": "пастельные исторические дома, сказочные улочки",
+      "en": "storybook pastel historic townhouses"
+    },
+    "social": {
+      "place": "Spoleto Festival USA",
+      "ru": "опера, джаз и театр",
+      "en": "opera, jazz and theatre festival"
+    },
+    "nature": {
+      "place": "Waterfront Park (Charleston)",
+      "ru": "парк у гавани",
+      "en": "harborfront park"
+    }
+  },
+  "4714000": {
+    "atmosphere": {
+      "place": "Walnut Street Bridge (Chattanooga)",
+      "ru": "исторический мост через реку",
+      "en": "historic river bridge"
+    },
+    "social": {
+      "place": "Tivoli Theatre (Chattanooga, Tennessee)",
+      "ru": "спектакли и концерты",
+      "en": "stage shows and concerts"
+    },
+    "nature": {
+      "place": "Lookout Mountain",
+      "ru": "горные маршруты и панорамы окрестностей",
+      "en": "mountain hiking near town"
+    }
+  },
+  "4752006": {
+    "atmosphere": {
+      "place": "Ryman Auditorium",
+      "ru": "исторический зал из красного кирпича",
+      "en": "historic brick auditorium"
+    },
+    "social": {
+      "place": "Broadway (Nashville, Tennessee)",
+      "ru": "живая кантри-музыка в барах",
+      "en": "live country music and honky tonk bars"
+    },
+    "nature": {
+      "place": "Radnor Lake State Park",
+      "ru": "озеро, лес и наблюдение за птицами",
+      "en": "woodland lake and birdwatching"
+    }
+  },
+  "4805000": {
+    "atmosphere": {
+      "place": "Texas State Capitol",
+      "ru": "монументальная архитектура из розового гранита",
+      "en": "grand pink granite architecture"
+    },
+    "social": {
+      "place": "Sixth Street (Austin, Texas)",
+      "ru": "ночная жизнь, бары и живая музыка",
+      "en": "nightlife, live music and bars"
+    },
+    "nature": {
+      "place": "Barton Springs Pool",
+      "ru": "природные источники и плавание",
+      "en": "natural spring swimming"
+    }
+  },
+  "4819000": {
+    "atmosphere": {
+      "place": "Reunion Tower",
+      "ru": "современный силуэт небоскрёбов",
+      "en": "modern skyline and skyscrapers"
+    },
+    "social": {
+      "place": "Deep Ellum, Dallas",
+      "ru": "блюз, бары и концерты",
+      "en": "blues clubs and live music"
+    },
+    "nature": {
+      "place": "White Rock Lake",
+      "ru": "озеро и тропы у воды",
+      "en": "lakeside trails"
+    }
+  },
+  "4827000": {
+    "atmosphere": {
+      "place": "Fort Worth Stockyards",
+      "ru": "атмосфера вестерна и старые конюшни",
+      "en": "historic cowboy district"
+    },
+    "social": {
+      "place": "Billy Bob's Texas",
+      "ru": "кантри, танцы и концерты",
+      "en": "country dancing and live music"
+    },
+    "nature": {
+      "place": "Fort Worth Botanic Garden",
+      "ru": "сады и тихие аллеи",
+      "en": "quiet botanical gardens"
+    }
+  },
+  "4835000": {
+    "atmosphere": {
+      "place": "Downtown Houston",
+      "ru": "стеклянные небоскрёбы делового центра",
+      "en": "glass skyscrapers and skyline"
+    },
+    "social": {
+      "place": "Houston Livestock Show and Rodeo",
+      "ru": "родео и кантри-концерты",
+      "en": "rodeo and country concerts"
+    },
+    "nature": {
+      "place": "Memorial Park, Houston",
+      "ru": "лесные маршруты для бега",
+      "en": "wooded running trails"
+    }
+  },
+  "4865000": {
+    "atmosphere": {
+      "place": "San Antonio Missions National Historical Park",
+      "ru": "старинные испанские миссии",
+      "en": "historic Spanish missions"
+    },
+    "social": {
+      "place": "Fiesta San Antonio",
+      "ru": "городской праздник и парады",
+      "en": "street festivals and parades"
+    },
+    "nature": {
+      "place": "San Antonio River Walk",
+      "ru": "прогулки вдоль реки",
+      "en": "riverfront walks"
+    }
+  },
+  "4967000": {
+    "atmosphere": {
+      "place": "Temple Square",
+      "ru": "монументальные храмы и сады",
+      "en": "monumental religious architecture and gardens"
+    },
+    "social": {
+      "place": "Delta Center",
+      "ru": "баскетбол и концерты",
+      "en": "basketball and arena concerts"
+    },
+    "nature": {
+      "place": "City Creek Canyon",
+      "ru": "горный каньон у города",
+      "en": "mountain canyon trails"
+    }
+  },
+  "5010675": {
+    "atmosphere": {
+      "place": "Church Street Marketplace",
+      "ru": "уютная пешеходная улица с витринами",
+      "en": "cozy pedestrian shopping street"
+    },
+    "social": {
+      "place": "Burlington Discover Jazz Festival",
+      "url": "https://www.flynnvt.org/news/terri-lyne-carrington-to-curate-2027-burlington-discover-jazz-festival/",
+      "ru": "джазовый фестиваль и уличная музыка",
+      "en": "jazz festival and street music"
+    },
+    "nature": {
+      "place": "Lake Champlain",
+      "ru": "набережная озера и виды на горы",
+      "en": "lakeshore with mountain views"
+    }
+  },
+  "5167000": {
+    "atmosphere": {
+      "place": "The Fan, Richmond, Virginia",
+      "ru": "ряды старинных кирпичных домов",
+      "en": "historic brick row houses"
+    },
+    "social": {
+      "place": "Virginia Museum of Fine Arts",
+      "ru": "выставки и встречи любителей искусства",
+      "en": "fine art exhibitions"
+    },
+    "nature": {
+      "place": "James River Park System",
+      "ru": "речные пороги и пешие маршруты",
+      "en": "river rapids and hiking trails"
+    }
+  },
+  "5363000": {
+    "atmosphere": {
+      "place": "Pioneer Square, Seattle",
+      "ru": "кирпичные фасады исторического центра",
+      "en": "historic red brick storefronts"
+    },
+    "social": {
+      "place": "Capitol Hill, Seattle",
+      "ru": "бары и концерты по вечерам",
+      "en": "nightlife, bars and live music"
+    },
+    "nature": {
+      "place": "Discovery Park (Seattle)",
+      "ru": "лесные тропы у залива",
+      "en": "wooded coastal trails"
+    }
+  },
+  "5367000": {
+    "atmosphere": {
+      "place": "Davenport Hotel (Spokane, Washington)",
+      "url": "https://properties.historicspokane.org/property/?PropertyID=1775",
+      "ru": "парадные интерьеры старого отеля",
+      "en": "ornate historic hotel"
+    },
+    "social": {
+      "place": "Spokane Hoopfest",
+      "ru": "уличный баскетбол и болельщики",
+      "en": "street basketball tournament"
+    },
+    "nature": {
+      "place": "Riverfront Park (Spokane, Washington)",
+      "ru": "водопады в центре",
+      "en": "downtown waterfalls"
+    }
+  },
+  "5548000": {
+    "atmosphere": {
+      "place": "Wisconsin State Capitol",
+      "ru": "купол Капитолия в университетском городе",
+      "en": "domed capitol and college town"
+    },
+    "social": {
+      "place": "Dane County Farmers' Market",
+      "ru": "фермерская ярмарка и уличное общение",
+      "en": "farmers market and local gatherings"
+    },
+    "nature": {
+      "place": "Lake Mendota",
+      "ru": "озеро и парусный спорт",
+      "en": "lake sailing"
+    }
+  },
+  "0667000": {
+    "atmosphere": {
+      "place": "Painted Ladies",
+      "ru": "сказочные цветные викторианские дома у Alamo Square",
+      "en": "whimsical colorful Victorian houses at Alamo Square"
+    },
+    "social": {
+      "place": "The Fillmore",
+      "ru": "клубные концерты и рок",
+      "en": "live rock shows"
+    },
+    "nature": {
+      "place": "Lands End (San Francisco)",
+      "ru": "океанские скалы и тропы",
+      "en": "ocean cliffs and hiking trails"
+    }
+  },
+  "0644000": {
+    "atmosphere": {
+      "place": "Walt Disney Concert Hall",
+      "ru": "современная архитектура из стали",
+      "en": "sculptural modern steel architecture"
+    },
+    "social": {
+      "place": "Hollywood Bowl",
+      "ru": "концерты под открытым небом",
+      "en": "open air concerts"
+    },
+    "nature": {
+      "place": "Griffith Park",
+      "ru": "сухие холмы и панорамы",
+      "en": "hillside hikes and city views"
+    }
+  },
+  "0666000": {
+    "atmosphere": {
+      "place": "Balboa Park (San Diego)",
+      "ru": "испанский стиль, аркады и сады",
+      "en": "Spanish Revival arcades and gardens"
+    },
+    "social": {
+      "place": "Gaslamp Quarter, San Diego",
+      "ru": "ночная жизнь, бары и рестораны",
+      "en": "nightlife, restaurants and bars"
+    },
+    "nature": {
+      "place": "Torrey Pines State Natural Reserve",
+      "ru": "прибрежные утёсы и сосны",
+      "en": "coastal bluffs and pines"
+    }
+  },
+  "0664000": {
+    "atmosphere": {
+      "place": "Old Sacramento State Historic Park",
+      "ru": "деревянные тротуары и дух Дикого Запада",
+      "en": "historic Old West wooden sidewalks"
+    },
+    "social": {
+      "place": "Golden 1 Center",
+      "ru": "баскетбол и большие концерты",
+      "en": "basketball and arena concerts"
+    },
+    "nature": {
+      "place": "American River Parkway",
+      "ru": "маршруты вдоль реки",
+      "en": "riverside greenway"
+    }
+  },
+  "0668000": {
+    "atmosphere": {
+      "place": "Winchester Mystery House",
+      "ru": "затейливый викторианский особняк",
+      "en": "eccentric Victorian mansion"
+    },
+    "social": {
+      "place": "San Pedro Square Market",
+      "url": "https://sanpedrosquaremarket.com/faqs",
+      "ru": "гастрономический рынок и встречи",
+      "en": "social food market"
+    },
+    "nature": {
+      "place": "Alum Rock Park",
+      "ru": "тропы в каньоне",
+      "en": "canyon hikes"
+    }
+  },
+  "0820000": {
+    "atmosphere": {
+      "place": "LoDo",
+      "ru": "старые склады и кирпичные кварталы",
+      "en": "brick warehouse district"
+    },
+    "social": {
+      "place": "Coors Field",
+      "ru": "бейсбол и спортивные болельщики",
+      "en": "baseball fan gatherings"
+    },
+    "nature": {
+      "place": "Cherry Creek Trail",
+      "url": "https://trails.colorado.gov/trails/cherry-creek-20375",
+      "ru": "дорожки вдоль ручья",
+      "en": "creekside paths"
+    }
+  },
+  "0816000": {
+    "atmosphere": {
+      "place": "The Broadmoor",
+      "ru": "исторический курорт у гор",
+      "en": "historic mountain resort"
+    },
+    "social": {
+      "place": "Pikes Peak Center",
+      "ru": "театр и концерты",
+      "en": "concerts and theatre"
+    },
+    "nature": {
+      "place": "Garden of the Gods",
+      "ru": "красные скалы и горные тропы",
+      "en": "red rock spires and mountain hiking"
+    }
+  },
+  "0455000": {
+    "atmosphere": {
+      "place": "Heritage Square (Phoenix)",
+      "url": "https://www.visitphoenix.com/greater-phoenix/phoenix/downtown-phoenix/heritage-square/",
+      "ru": "исторические дома среди высоток",
+      "en": "historic houses downtown"
+    },
+    "social": {
+      "place": "Phoenix Art Museum",
+      "ru": "выставки искусства",
+      "en": "art exhibitions"
+    },
+    "nature": {
+      "place": "South Mountain Park",
+      "ru": "пустыня, кактусы и горные тропы",
+      "en": "desert mountain hiking and cacti"
+    }
+  },
+  "0477000": {
+    "atmosphere": {
+      "place": "Barrio Viejo",
+      "url": "https://sah-archipedia.org/buildings/AZ-01-019-0015",
+      "ru": "цветные глинобитные дома",
+      "en": "colorful adobe houses"
+    },
+    "social": {
+      "place": "Tucson Festival of Books",
+      "ru": "книжный фестиваль, встречи с авторами",
+      "en": "book festival and authors"
+    },
+    "nature": {
+      "place": "Saguaro National Park",
+      "ru": "за городом пустыня с гигантскими кактусами",
+      "en": "giant desert cacti outside town"
+    }
+  }
+}

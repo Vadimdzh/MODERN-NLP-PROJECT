@@ -1,0 +1,65 @@
+﻿case,lang,ok,failure,actions,status,topic,eligible,top3,tokens,ms
+S1,ru,1,,search finish,search,,25,"Jacksonville, FL | Houston, TX | Tucson, AZ",0,12.21
+S1,en,1,,search finish,search,,25,"Jacksonville, FL | Houston, TX | Tucson, AZ",0,1.0
+S2,ru,1,,search finish,search,,35,"Burlington, VT | Eugene, OR | Madison, WI",0,1.15
+S2,en,1,,search finish,search,,35,"Burlington, VT | Eugene, OR | Madison, WI",0,0.85
+S3,ru,1,,search finish,search,,40,"Burlington, VT | Portland, ME | Pittsburgh, PA",0,1.18
+S3,en,1,,search finish,search,,40,"Burlington, VT | Portland, ME | Pittsburgh, PA",0,0.81
+S4,ru,1,,search finish,search,,31,"San Diego, CA | Seattle, WA | San Francisco, CA",0,1.39
+S4,en,1,,search finish,search,,31,"San Diego, CA | Seattle, WA | San Francisco, CA",0,0.61
+S5,ru,1,,search finish,search,,31,"Eugene, OR | Spokane, WA | Madison, WI",0,0.7
+S5,en,1,,search finish,search,,31,"Eugene, OR | Spokane, WA | Madison, WI",0,0.58
+S6,ru,1,,search finish,search,,14,"Houston, TX | San Antonio, TX | Columbus, OH",0,0.65
+S6,en,1,,search finish,search,,14,"Houston, TX | San Antonio, TX | Columbus, OH",0,0.61
+S7,ru,1,,search finish,search,,29,"New York, NY | Philadelphia, PA | Baltimore, MD",0,0.85
+S7,en,1,,search finish,search,,29,"New York, NY | Philadelphia, PA | Baltimore, MD",0,0.7
+S8,ru,1,,search finish,search,,42,"Burlington, VT | Portland, ME | Asheville, NC",0,0.65
+S8,en,1,,search finish,search,,42,"Burlington, VT | Portland, ME | Asheville, NC",0,0.62
+D1,ru,1,,search finish search finish,search,,14,"Pittsburgh, PA | Baltimore, MD | Detroit, MI",0,1.18
+D1,en,1,,search finish search finish,search,,14,"Pittsburgh, PA | Baltimore, MD | Detroit, MI",0,0.93
+D2,ru,1,,ask search finish,search,,24,"Eugene, OR | Madison, WI | Minneapolis, MN",0,1.38
+D2,en,1,,ask search finish,search,,24,"Eugene, OR | Madison, WI | Minneapolis, MN",0,0.87
+D3,ru,1,,search finish search finish,search,,50,"Miami, FL | Tampa, FL | Orlando, FL",0,1.04
+D3,en,1,,search finish search finish,search,,50,"Miami, FL | Tampa, FL | Orlando, FL",0,0.99
+D4,ru,1,,search finish search finish,search,,28,"Philadelphia, PA | Pittsburgh, PA | Baltimore, MD",0,1.44
+D4,en,1,,search finish search finish,search,,28,"Philadelphia, PA | Pittsburgh, PA | Baltimore, MD",0,1.1
+D5,ru,1,,search finish search finish,search,,2,"Detroit, MI | Indianapolis, IN",0,1.3
+D5,en,1,,search finish search finish,search,,2,"Detroit, MI | Indianapolis, IN",0,1.26
+D6,ru,1,,search finish search finish,search,,27,"Madison, WI | Asheville, NC | Pittsburgh, PA",0,1.14
+D6,en,1,,search finish search finish,search,,27,"Madison, WI | Asheville, NC | Pittsburgh, PA",0,1.67
+D7,ru,1,,search finish why_city finish,why_city,,2,,0,0.87
+D7,en,1,,search finish why_city finish,why_city,,2,,0,0.92
+D8,ru,1,,search finish search finish,search,,35,"Chicago, IL | Philadelphia, PA | Pittsburgh, PA",0,1.45
+D8,en,1,,search finish search finish,search,,35,"Chicago, IL | Philadelphia, PA | Pittsburgh, PA",0,1.63
+C1,ru,1,,compare finish,compare,,50,,0,0.32
+C1,en,1,,compare finish,compare,,50,,0,0.25
+C2,ru,1,,compare finish,compare,,50,,0,0.26
+C2,en,1,,compare finish,compare,,50,,0,0.26
+C3,ru,1,,compare finish,compare,,50,,0,0.23
+C3,en,1,,compare finish,compare,,50,,0,0.21
+C4,ru,1,,compare finish,compare,,50,,0,0.52
+C4,en,1,,compare finish,compare,,50,,0,0.27
+C5,ru,1,,similar finish,similar,,37,"Nashville, TN | Las Vegas, NV | Portland, OR",0,1.33
+C5,en,1,,similar finish,similar,,37,"Nashville, TN | Las Vegas, NV | Portland, OR",0,0.69
+C6,ru,1,,similar finish,similar,,49,"Washington, DC | San Francisco, CA | Chicago, IL",0,0.6
+C6,en,1,,similar finish,similar,,49,"Washington, DC | San Francisco, CA | Chicago, IL",0,0.59
+C7,ru,1,,similar finish,similar,,49,"Nashville, TN | Seattle, WA | Washington, DC",0,0.58
+C7,en,1,,similar finish,similar,,49,"Nashville, TN | Seattle, WA | Washington, DC",0,0.84
+C8,ru,1,,compare finish,compare,,50,,0,0.49
+C8,en,1,,compare finish,compare,,50,,0,0.27
+E1,ru,1,,ask,ask,city,,,0,0.11
+E1,en,1,,ask,ask,city,,,0,0.1
+E2,ru,1,,ask,ask,bedrooms,,,0,0.33
+E2,en,1,,ask,ask,bedrooms,,,0,0.43
+E3,ru,1,,ask,ask,unsupported,,,0,0.43
+E3,en,1,,ask,ask,unsupported,,,0,0.33
+E4,ru,1,,ask,ask,budget,,,0,0.59
+E4,en,1,,ask,ask,budget,,,0,0.48
+E5,ru,1,,search propose_relaxations,search,,0,,0,4.83
+E5,en,1,,search propose_relaxations,search,,0,,0,4.8
+E6,ru,1,,search propose_relaxations,search,,0,,0,6.63
+E6,en,1,,search propose_relaxations,search,,0,,0,5.09
+E7,ru,1,,search propose_relaxations,search,,0,,0,4.43
+E7,en,1,,search propose_relaxations,search,,0,,0,4.39
+E8,ru,1,,ask,ask,preserve,,,0,0.43
+E8,en,1,,ask,ask,preserve,,,0,0.35

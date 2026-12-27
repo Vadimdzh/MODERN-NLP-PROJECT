@@ -1,0 +1,65 @@
+﻿case,lang,ok,failure,actions,status,topic,eligible,top3,tokens,ms
+S1,ru,1,,search finish,search,,25,"Jacksonville, FL | Houston, TX | Tucson, AZ",0,8.08
+S1,en,1,,search finish,search,,25,"Jacksonville, FL | Houston, TX | Tucson, AZ",0,0.49
+S2,ru,1,,search finish,search,,35,"Burlington, VT | Eugene, OR | Madison, WI",0,0.55
+S2,en,1,,search finish,search,,35,"Burlington, VT | Eugene, OR | Madison, WI",0,0.5
+S3,ru,0,blocked:budget,ask,ask,budget,,,0,0.28
+S3,en,0,blocked:budget,ask,ask,budget,,,0,0.27
+S4,ru,0,eligibility,search finish,search,,50,"San Diego, CA | Seattle, WA | San Francisco, CA",0,0.71
+S4,en,0,eligibility,search finish,search,,50,"San Diego, CA | Seattle, WA | San Francisco, CA",0,0.48
+S5,ru,1,,search finish,search,,31,"Eugene, OR | Spokane, WA | Madison, WI",0,0.53
+S5,en,1,,search finish,search,,31,"Eugene, OR | Spokane, WA | Madison, WI",0,0.52
+S6,ru,0,top3,search finish,search,,14,"Albuquerque, NM | Baltimore, MD | Chattanooga, TN",0,0.43
+S6,en,0,top3,search finish,search,,14,"Albuquerque, NM | Baltimore, MD | Chattanooga, TN",0,0.37
+S7,ru,0,eligibility,search finish,search,,44,"New York, NY | Chicago, IL | Philadelphia, PA",0,0.53
+S7,en,0,eligibility,search finish,search,,44,"New York, NY | Chicago, IL | Philadelphia, PA",0,0.51
+S8,ru,0,top3,search finish,search,,42,"Albuquerque, NM | Asheville, NC | Atlanta, GA",0,0.41
+S8,en,1,,search finish,search,,42,"Burlington, VT | Portland, ME | Asheville, NC",0,0.48
+D1,ru,1,,search finish search finish,search,,14,"Pittsburgh, PA | Baltimore, MD | Detroit, MI",0,0.99
+D1,en,0,blocked:manual,search finish ask,ask,manual,,,0,0.73
+D2,ru,0,blocked:bedrooms,ask ask,ask,bedrooms,,,0,0.54
+D2,en,0,blocked:bedrooms,ask ask,ask,bedrooms,,,0,0.4
+D3,ru,0,blocked:manual,search finish ask,ask,manual,,,0,0.62
+D3,en,0,blocked:manual,search finish ask,ask,manual,,,0,0.59
+D4,ru,1,,search finish search finish,search,,28,"Philadelphia, PA | Pittsburgh, PA | Baltimore, MD",0,0.8
+D4,en,1,,search finish search finish,search,,28,"Philadelphia, PA | Pittsburgh, PA | Baltimore, MD",0,0.77
+D5,ru,0,preview,search finish search finish,search,,2,"Detroit, MI | Indianapolis, IN",0,1.02
+D5,en,1,,search finish search finish,search,,2,"Detroit, MI | Indianapolis, IN",0,0.88
+D6,ru,0,blocked:manual,search finish ask,ask,manual,,,0,0.66
+D6,en,0,blocked:manual,search finish ask,ask,manual,,,0,0.56
+D7,ru,1,,search finish why_city finish,why_city,,2,,0,0.5
+D7,en,1,,search finish why_city finish,why_city,,2,,0,0.44
+D8,ru,1,,search finish search finish,search,,35,"Chicago, IL | Philadelphia, PA | Pittsburgh, PA",0,0.73
+D8,en,1,,search finish search finish,search,,35,"Chicago, IL | Philadelphia, PA | Pittsburgh, PA",0,0.74
+C1,ru,1,,compare finish,compare,,50,,0,0.2
+C1,en,1,,compare finish,compare,,50,,0,0.19
+C2,ru,1,,compare finish,compare,,50,,0,0.2
+C2,en,1,,compare finish,compare,,50,,0,0.23
+C3,ru,0,blocked:manual,ask,ask,manual,,,0,0.19
+C3,en,1,,compare finish,compare,,50,,0,0.17
+C4,ru,0,blocked:city,ask,ask,city,,,0,0.06
+C4,en,1,,compare finish,compare,,50,,0,0.37
+C5,ru,0,intent,search finish,search,,50,"Detroit, MI | Albuquerque, NM | Spokane, WA",0,0.51
+C5,en,1,,similar finish,similar,,37,"Nashville, TN | Las Vegas, NV | Portland, OR",0,0.91
+C6,ru,0,blocked:unsupported,ask,ask,unsupported,,,0,0.22
+C6,en,1,,similar finish,similar,,49,"Washington, DC | San Francisco, CA | Chicago, IL",0,0.44
+C7,ru,1,,similar finish,similar,,49,"Nashville, TN | Seattle, WA | Washington, DC",0,0.42
+C7,en,1,,similar finish,similar,,49,"Nashville, TN | Seattle, WA | Washington, DC",0,0.49
+C8,ru,1,,compare finish,compare,,50,,0,0.23
+C8,en,1,,compare finish,compare,,50,,0,0.24
+E1,ru,1,,ask,ask,city,,,0,0.06
+E1,en,1,,ask,ask,city,,,0,0.06
+E2,ru,1,,ask,ask,bedrooms,,,0,0.22
+E2,en,1,,ask,ask,bedrooms,,,0,0.55
+E3,ru,1,,ask,ask,unsupported,,,0,0.25
+E3,en,1,,ask,ask,unsupported,,,0,0.19
+E4,ru,1,,ask,ask,budget,,,0,0.2
+E4,en,1,,ask,ask,budget,,,0,0.17
+E5,ru,1,,search propose_relaxations,search,,0,,0,3.57
+E5,en,1,,search propose_relaxations,search,,0,,0,3.87
+E6,ru,1,,search propose_relaxations,search,,0,,0,5.09
+E6,en,1,,search propose_relaxations,search,,0,,0,3.56
+E7,ru,0,blocked:manual,ask,ask,manual,,,0,0.23
+E7,en,0,blocked:manual,ask,ask,manual,,,0,0.2
+E8,ru,1,,ask,ask,preserve,,,0,0.21
+E8,en,1,,ask,ask,preserve,,,0,0.21

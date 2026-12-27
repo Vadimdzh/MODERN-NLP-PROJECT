@@ -1,0 +1,21 @@
+[theme]
+base="light"
+primaryColor="#007661"
+backgroundColor="#FAFAF7"
+secondaryBackgroundColor="#EEF2EE"
+textColor="#182F32"
+font="sans serif"
+borderColor="#D8E0DD"
+baseRadius="medium"
+
+[server]
+headless=true
+address="127.0.0.1"
+port=8502
+fileWatcherType="none"
+
+[browser]
+gatherUsageStats=false
+
+[client]
+toolbarMode="minimal"

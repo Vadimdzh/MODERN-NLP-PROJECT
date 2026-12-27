@@ -1,0 +1,91 @@
+case,lang,topic,method,hit,rr,top3
+1,ru,atmosphere,lexicon,1,1.0,3702140 4513330 0667000
+1,ru,atmosphere,hybrid,1,1.0,3702140 4513330 3918000
+1,ru,atmosphere,local_chat,1,1.0,3702140 4513330 0667000
+1,en,atmosphere,lexicon,0,0,
+1,en,atmosphere,hybrid,1,1.0,3702140 5367000 0668000
+1,en,atmosphere,local_chat,1,1.0,3702140 5367000 2622000
+2,ru,atmosphere,lexicon,0,0.125,0455000 0664000 0816000
+2,ru,atmosphere,hybrid,1,1.0,2404000 2507000 4714000
+2,ru,atmosphere,local_chat,1,1.0,2404000 4714000 2507000
+2,en,atmosphere,lexicon,0,0,
+2,en,atmosphere,hybrid,1,1.0,2360545 2404000 4714000
+2,en,atmosphere,local_chat,1,1.0,2404000 2360545 4714000
+3,ru,atmosphere,lexicon,0,0,
+3,ru,atmosphere,hybrid,1,1.0,4835000 2622000 1714000
+3,ru,atmosphere,local_chat,1,1.0,4835000 2622000 1714000
+3,en,atmosphere,lexicon,0,0,
+3,en,atmosphere,hybrid,1,1.0,4835000 1714000 3651000
+3,en,atmosphere,local_chat,1,1.0,4835000 3651000 1714000
+4,ru,atmosphere,lexicon,1,1.0,0667000 0668000 3755000
+4,ru,atmosphere,hybrid,1,0.3333333333333333,0668000 3755000 0667000
+4,ru,atmosphere,local_chat,1,1.0,0667000 3755000 0668000
+4,en,atmosphere,lexicon,1,1.0,0667000 0668000 3755000
+4,en,atmosphere,hybrid,1,1.0,0667000 0668000 3755000
+4,en,atmosphere,local_chat,1,1.0,0667000 0668000 3755000
+5,ru,atmosphere,lexicon,0,0,
+5,ru,atmosphere,hybrid,1,1.0,0477000 0664000 4805000
+5,ru,atmosphere,local_chat,0,0,
+5,en,atmosphere,lexicon,0,0,
+5,en,atmosphere,hybrid,1,1.0,0477000 0667000 3502000
+5,en,atmosphere,local_chat,1,1.0,0477000 0667000 3502000
+6,ru,social,lexicon,0,0,
+6,ru,social,hybrid,1,1.0,2507000 4123850 0644000
+6,ru,social,local_chat,1,1.0,2507000 4123850 0644000
+6,en,social,lexicon,0,0,
+6,en,social,hybrid,1,1.0,2507000 5363000 4752006
+6,en,social,local_chat,1,0.5,5363000 2507000 4752006
+7,ru,social,lexicon,1,1.0,4752006 4827000 4835000
+7,ru,social,hybrid,1,1.0,4752006 4835000 4827000
+7,ru,social,local_chat,1,0.5,4835000 4752006 4827000
+7,en,social,lexicon,0,0,
+7,en,social,hybrid,1,1.0,4827000 4752006 4835000
+7,en,social,local_chat,1,1.0,4827000 4752006 4835000
+8,ru,social,lexicon,0,0.2,0668000 4123850 4159000
+8,ru,social,hybrid,1,1.0,5548000 0668000 4260000
+8,ru,social,local_chat,1,1.0,5548000 0668000 4260000
+8,en,social,lexicon,0,0,
+8,en,social,hybrid,1,1.0,5548000 4159000 4260000
+8,en,social,local_chat,1,1.0,5548000 4159000 0668000
+9,ru,social,lexicon,0,0,0666000 0667000 1150000
+9,ru,social,hybrid,1,0.5,5363000 2622000 2743000
+9,ru,social,local_chat,1,0.5,5363000 2622000 0667000
+9,en,social,lexicon,0,0.25,0477000 1608830 1714000
+9,en,social,hybrid,1,1.0,2622000 3755000 1608830
+9,en,social,local_chat,1,1.0,2622000 3755000 1608830
+10,ru,social,lexicon,1,1.0,1150000 1235000 2938000
+10,ru,social,hybrid,1,1.0,1235000 2938000 4513330
+10,ru,social,local_chat,1,1.0,1235000 2938000 4513330
+10,en,social,lexicon,1,1.0,1150000 1235000 2938000
+10,en,social,hybrid,1,1.0,1150000 2938000 1235000
+10,en,social,local_chat,1,1.0,1150000 2938000 1235000
+11,ru,nature,lexicon,1,1.0,0455000 0477000 3240000
+11,ru,nature,hybrid,1,1.0,0477000 0455000 3502000
+11,ru,nature,local_chat,1,1.0,0477000 2938000 4752006
+11,en,nature,lexicon,1,1.0,0455000 0477000 3240000
+11,en,nature,hybrid,1,1.0,0477000 0455000 3502000
+11,en,nature,local_chat,1,0.5,5010675 0477000 2507000
+12,ru,nature,lexicon,1,1.0,5367000
+12,ru,nature,hybrid,1,1.0,5367000 2360545 1253000
+12,ru,nature,local_chat,1,1.0,5367000 4261000 2360545
+12,en,nature,lexicon,1,1.0,5367000
+12,en,nature,hybrid,1,1.0,5367000 1253000 4865000
+12,en,nature,local_chat,1,1.0,5367000 1253000 3918000
+13,ru,nature,lexicon,1,0.5,0455000 0667000 0668000
+13,ru,nature,hybrid,1,1.0,0667000 1245000 5363000
+13,ru,nature,local_chat,1,1.0,0667000 1245000 5363000
+13,en,nature,lexicon,0,0,
+13,en,nature,hybrid,1,0.3333333333333333,4159000 0455000 0667000
+13,en,nature,local_chat,0,0.25,0455000 5363000 4159000
+14,ru,nature,lexicon,0,0,
+14,ru,nature,hybrid,0,0.25,4261000 4865000 0664000
+14,ru,nature,local_chat,1,0.5,4261000 5167000 4865000
+14,en,nature,lexicon,0,0.1111111111111111,0664000 1271000 1608830
+14,en,nature,hybrid,1,1.0,5167000 4865000 0664000
+14,en,nature,local_chat,1,1.0,5167000 4865000 0664000
+15,ru,nature,lexicon,1,1.0,2938000 4459000 4827000
+15,ru,nature,hybrid,1,1.0,2938000 4827000 4459000
+15,ru,nature,local_chat,1,1.0,2938000 4827000 4459000
+15,en,nature,lexicon,1,1.0,2938000 4459000 4827000
+15,en,nature,hybrid,1,1.0,2938000 4459000 4827000
+15,en,nature,local_chat,1,1.0,2938000 4459000 4827000

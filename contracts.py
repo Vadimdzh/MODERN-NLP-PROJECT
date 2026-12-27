@@ -6,7 +6,7 @@ from pydantic import BaseModel, ConfigDict, Field, field_validator, model_valida
 
 Place = Annotated[str, Field(pattern=r"^[0-9]{7}$")]
 Clock = Annotated[str, Field(pattern=r"^(?:[01][0-9]|2[0-3]):[0-5][0-9]$")]
-Feature = Literal["rent", "population", "transit_pct", "walk_pct", "bike_pct",
+Feature = Literal["rent", "population", "transit_pct", "walk_pct", "bike_pct","bike_network","park_bike",
                   "jan_f", "jul_f", "hot_days", "freeze_days", "precip_in"]
 Limit = Annotated[int, Field(gt=0, le=100000)]
 
@@ -50,6 +50,8 @@ class Range(Contract):
 
 
 def check_units(feature: str, value: float):
+    if feature in ("bike_network","park_bike") and not 0 <= value <= 100:
+        raise ValueError("Invalid network score")
     if feature.endswith('_pct') and not 0 <= value <= 100:
         raise ValueError("Invalid percentage")
     if feature.endswith('_days') and not 0 <= value <= 366:
@@ -73,7 +75,18 @@ class Preference(Contract):
         return self
 
 
+Phrase = Annotated[str, Field(min_length=1,max_length=300,pattern=r"\S")]
+
+
+class Interests(Contract):
+    atmosphere: Phrase | None = None
+    social: Phrase | None = None
+    nature: Phrase | None = None
+
+
 class ProfilePatch(Contract):
+    interests: Interests | None = None
+    beach: Literal["any", "ocean", "bay", "lake", "river"] | None = None
     bedrooms: Literal[1, 2] | None = None
     budget_usd: Limit | None = None
     work: Work | None = None
@@ -92,6 +105,8 @@ class ProfilePatch(Contract):
 class Search(Contract):
     patch: ProfilePatch
     preview: bool = False
+    unverified: list[Literal["atmosphere", "social", "schools", "safety", "jobs", "nature",
+                            "tax", "health", "mobility", "other"]] = Field(default_factory=list)
 
 
 class Similar(Search):
@@ -116,7 +131,7 @@ class Why(Contract):
 
 
 class Ask(Contract):
-    topic: Literal["city", "bedrooms", "budget", "work", "priority", "constraint", "unsupported"]
+    topic: Literal["city", "bedrooms", "budget", "work", "priority", "constraint", "unsupported", "preserve", "unknown"]
     choices: list[str] = Field(default_factory=list, max_length=4)
 
 

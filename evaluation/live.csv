@@ -1,0 +1,33 @@
+case,lang,ok,failure,actions,status,topic,eligible,top3,tokens,ms,version,requests
+L1,ru,0,blocked:priority,ask,ask,priority,,,2982,1764.59,before,1
+L1,ru,0,top3,search finish,search,,15,"Burlington, VT | New York, NY | San Francisco, CA",5396,1481.82,after,2
+L2,ru,0,beach,search ask,search,priority,24,"Chicago, IL | Philadelphia, PA | Burlington, VT",5267,1604.61,before,2
+L2,ru,1,,search finish,search,,5,"Burlington, VT | Madison, WI | Chicago, IL",3371,1087.05,after,1
+L3,en,0,blocked:unsupported,search finish ask,ask,unsupported,,,7506,2966.3,before,3
+L3,en,1,,search finish search finish,search,,6,"San Francisco, CA | New York, NY | Miami, FL",6507,1658.87,after,2
+L4,ru,0,blocked:unsupported,ask,ask,unsupported,,,2916,630.38,before,1
+L4,ru,1,,search finish,search,,50,"Burlington, VT | Eugene, OR | Washington, DC",3269,710.55,after,1
+L5,en,0,missing_caveat,search finish,search,,50,"Burlington, VT | Boston, MA | Portland, ME",4531,1729.59,before,2
+L5,en,1,,search finish,search,,50,"Burlington, VT | Boston, MA | Portland, ME",3257,814.21,after,1
+L6,ru,1,,ask,ask,unsupported,,,2906,582.27,before,1
+L6,ru,0,clarification,search finish,search,,50,"Albuquerque, NM | Asheville, NC | Atlanta, GA",3233,778.33,after,1
+L7,en,0,beach,search finish,search,,34,"Miami, FL | Tampa, FL | Orlando, FL",4558,1400.52,before,2
+L7,en,1,,search finish,search,,4,"Chicago, IL | Burlington, VT | Madison, WI",3242,689.81,after,1
+L8,ru,0,blocked:unsupported,ask,ask,unsupported,,,3034,1459.41,before,1
+L8,ru,1,,search finish,search,,2,"Jacksonville, FL | Miami, FL",3283,1012.92,after,1
+V7,en,0,missing_caveat,search finish,search,,9,"Philadelphia, PA | New York, NY | Chicago, IL",4588,1350.06,before,2
+V7,en,1,,search finish,search,,9,"Philadelphia, PA | New York, NY | Chicago, IL",3259,821.55,after,1
+D2,ru,1,,ask search finish,search,,24,"Eugene, OR | Madison, WI | Minneapolis, MN",7625,2343.85,before,3
+D2,ru,1,,ask search finish,search,,24,"Eugene, OR | Madison, WI | Minneapolis, MN",6559,1602.8,after,2
+S3,en,1,,search retry finish,search,,40,"Burlington, VT | Portland, ME | Pittsburgh, PA",6370,2919.76,before,3
+S3,en,1,,retry search finish,search,,40,"Burlington, VT | Portland, ME | Pittsburgh, PA",6566,1538.46,after,2
+D5,ru,1,,search finish search finish,search,,2,"Detroit, MI | Indianapolis, IN",9066,2549.22,before,4
+D5,ru,1,,search finish search finish,search,,2,"Detroit, MI | Indianapolis, IN",6543,1421.22,after,2
+C5,ru,0,intent,search finish,search,,49,"Detroit, MI | Albuquerque, NM | Tucson, AZ",4697,1442.34,before,2
+C5,ru,1,,similar finish,similar,,37,"Nashville, TN | Las Vegas, NV | Portland, OR",3287,743.01,after,1
+E5,en,1,,retry search propose_relaxations,search,,0,,7242,2152.7,before,3
+E5,en,1,,retry search propose_relaxations,search,,0,,6472,1695.22,after,2
+E3,en,1,,ask,ask,unsupported,,,2902,789.43,before,1
+E3,en,1,,ask,ask,unsupported,,,3251,798.85,after,1
+S7,ru,1,,retry search finish,search,,29,"New York, NY | Philadelphia, PA | Baltimore, MD",7698,2817.01,before,3
+S7,ru,1,,search finish,search,,29,"New York, NY | Philadelphia, PA | Baltimore, MD",3298,822.2,after,1

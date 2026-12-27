@@ -1,0 +1,7 @@
+data/raw/
+.venv/
+.env
+.streamlit/secrets.toml
+__pycache__/
+.pytest_cache/
+runs/

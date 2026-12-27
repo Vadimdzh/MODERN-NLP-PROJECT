@@ -1,0 +1,51 @@
+place_id,city,state,tz,station
+5363000,Seattle,WA,America/Los_Angeles,USW00024233
+5367000,Spokane,WA,America/Los_Angeles,USW00024157
+4159000,Portland,OR,America/Los_Angeles,USW00024229
+4123850,Eugene,OR,America/Los_Angeles,USW00024221
+0667000,San Francisco,CA,America/Los_Angeles,USW00023234
+0644000,Los Angeles,CA,America/Los_Angeles,USW00023174
+0666000,San Diego,CA,America/Los_Angeles,USW00023188
+0664000,Sacramento,CA,America/Los_Angeles,USW00023232
+0668000,San Jose,CA,America/Los_Angeles,USW00023293
+0820000,Denver,CO,America/Denver,USW00003017
+0816000,Colorado Springs,CO,America/Denver,USW00093037
+4967000,Salt Lake City,UT,America/Denver,USW00024127
+1608830,Boise City,ID,America/Boise,USW00024131
+0455000,Phoenix,AZ,America/Phoenix,USW00023183
+0477000,Tucson,AZ,America/Phoenix,USW00023160
+3240000,Las Vegas,NV,America/Los_Angeles,USW00023169
+3502000,Albuquerque,NM,America/Denver,USW00023050
+4805000,Austin,TX,America/Chicago,USW00013904
+4819000,Dallas,TX,America/Chicago,USW00013960
+4835000,Houston,TX,America/Chicago,USW00012960
+4865000,San Antonio,TX,America/Chicago,USW00012921
+4827000,Fort Worth,TX,America/Chicago,USW00003927
+1714000,Chicago,IL,America/Chicago,USW00094846
+2743000,Minneapolis,MN,America/Chicago,USW00014922
+5548000,Madison,WI,America/Chicago,USW00014837
+2622000,Detroit,MI,America/Detroit,USW00094847
+3918000,Columbus,OH,America/New_York,USW00014821
+1836003,Indianapolis,IN,America/Indiana/Indianapolis,USW00093819
+1304000,Atlanta,GA,America/New_York,USW00013874
+4752006,Nashville,TN,America/Chicago,USW00013897
+3712000,Charlotte,NC,America/New_York,USW00013881
+3755000,Raleigh,NC,America/New_York,USW00013722
+4513330,Charleston,SC,America/New_York,USW00013880
+1245000,Miami,FL,America/New_York,USW00012839
+1253000,Orlando,FL,America/New_York,USW00012815
+1271000,Tampa,FL,America/New_York,USW00012842
+1235000,Jacksonville,FL,America/New_York,USW00013889
+3651000,New York,NY,America/New_York,USW00094728
+2507000,Boston,MA,America/New_York,USW00014739
+4260000,Philadelphia,PA,America/New_York,USW00013739
+4261000,Pittsburgh,PA,America/New_York,USW00094823
+4459000,Providence,RI,America/New_York,USW00014765
+1150000,Washington,DC,America/New_York,USW00013743
+2404000,Baltimore,MD,America/New_York,USW00093721
+5167000,Richmond,VA,America/New_York,USW00013740
+2360545,Portland,ME,America/New_York,USW00014764
+4714000,Chattanooga,TN,America/New_York,USW00013882
+3702140,Asheville,NC,America/New_York,USW00003812
+5010675,Burlington,VT,America/New_York,USW00014742
+2938000,Kansas City,MO,America/Chicago,USW00003947

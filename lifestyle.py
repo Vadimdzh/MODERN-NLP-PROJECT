@@ -31,6 +31,8 @@ PATTERNS = {
 PATTERNS["atmosphere"] += r"|домик|тих\w* улиц|европейск\w* (?:город|стил)|art.deco|high.rises?"
 PATTERNS["social"] += r"|техно\b|кинотеатр|бейсбол|баскетбол|techno|basketball|baseball|operas?"
 PATTERNS["nature"] += r"|тропин|сосн|морской воздух|pine trees|pine woods"
+PATTERNS["social"] += r"|университет|студенческ|стартап|гастроном|кухн|ресторан|\bспорт|музе|оркестр|кампус|university|campus|startup|cuisine|restaurant|\bsport|symphony"
+PATTERNS["nature"] += r"|лыж|велотур|национальн\w* парк|skiing"
 BIKE_NETWORK = r"велодорож|велополос|велосет|велоинфра|веломаршрут|велосипедн\w* (?:инфра|дорож|полос|сет)|инфраструктур\w* для велосипед|bike (?:lanes?|paths?|network|infrastructure)|cycl(?:ing|e) (?:infrastructure|network|lanes?|paths?)|bike.friendly"
 PARK_BIKE = r"вел\w*[^,.]{0,20}(?:до парка|в парк|к паркам)|(?:доступ\w* |до |в )парк\w*[^,.]{0,16}вел|(?:bike|cycling|biking)[^,.]{0,16}(?:to |access )parks?|parks? (?:by bike|by bicycle|on a bike)"
 NEGATE = r"(?:не хочу|не нужен|не нужна|без |убери|исключи|не интерес|не люблю|не важ|безразлич|не учитыв|remove |drop |avoid |no |not into|without |don't want|don't like|not important)"
@@ -115,6 +117,10 @@ def extract(text, current=None):
             ):
                 continue
             query = phrase
+            if k == "social" and re.fullmatch(
+                r"(?:хочу |много |a lot of )?(?:людей|people|social life|общения|друзей)", phrase, re.I
+            ):
+                query = "встречи, уличные мероприятия, фестивали и общение / social events and festivals"
             values[k] = ((values.get(k) or "") + " " + query).strip()[:300]
     return values
 
@@ -189,11 +195,7 @@ def card_concepts():
 
 
 @lru_cache(maxsize=256)
-def match(topic, query):
-    if topic == "social" and re.fullmatch(
-        r"(?:хочу |много |a lot of )?(?:людей|people|social life|общения|друзей)", query, re.I
-    ):
-        query = "встречи, уличные мероприятия, фестивали и общение / social events and festivals"
+def match(topic, query, method="hybrid"):
     wanted = concepts(query)
     lexical = np.array(
         [len(wanted & card_concepts()[key, topic]) / max(1, len(wanted)) for key in CITIES]
@@ -207,6 +209,15 @@ def match(topic, query):
         # Relative similarity, never interpreted as a probability.
         norm = (sims - sims.min()) / max(float(np.ptp(sims)), 0.02)
         scores = 0.65 * norm + 0.35 * lexical if lexical.any() else norm
+        if method != "cards":
+            from retrieval import retrieve
+            articles, _ = retrieve(topic, query)
+            if method == "hybrid":
+                # Preserve specific descriptions while allowing a strong article hit to surface.
+                expanded = articles["articles_hybrid"]
+                scores = .8 * np.maximum(scores, expanded) + .2 * np.minimum(scores, expanded)
+            else:
+                scores = articles[method]
         return dict(zip(CITIES, scores.tolist())), "E5"
     except (ImportError, OSError, RuntimeError, ValueError):
         return dict(zip(CITIES, lexical.tolist())), "lexicon" if lexical.any() else "missing"
@@ -231,6 +242,6 @@ def infer_topic(text):
 
 if __name__ == "__main__":
     vectors = encode(documents())
-    assert vectors.shape == (300, 384) and np.isfinite(vectors).all()
+    assert vectors.shape == (len(CITIES) * len(TOPICS) * len(LANGS), 384) and np.isfinite(vectors).all()
     np.savez_compressed(INDEX, revision=fingerprint(), vectors=vectors)
     print("Bilingual index", vectors.shape)

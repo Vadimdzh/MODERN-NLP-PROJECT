@@ -13,7 +13,7 @@ for ($i=0; $i -lt $places.Count; $i+=5) {
     }) -join ','
     $jobs += [pscustomobject]@{name="acs$i.json"; url="https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25031,B01003,B08301&geo_ids=$geo"}
 }
-foreach ($place in $places) {
+foreach ($place in ($places | Sort-Object station -Unique)) {
     $id=$place.station
     if ($id -notmatch '^USW[0-9]{8}$') { throw 'Invalid station code' }
     $jobs += [pscustomobject]@{name="$id.csv";url="https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/$id.csv"}

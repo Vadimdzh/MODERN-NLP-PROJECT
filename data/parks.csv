@@ -1,0 +1,158 @@
+place_id,park_code,nearest_park,national_park_km
+5363000,MORA,Mount Rainier National Park,59.8
+5367000,NOCA,North Cascades National Park,255.1
+4159000,MORA,Mount Rainier National Park,142.9
+4123850,CRLA,Crater Lake National Park,127.6
+0667000,PINN,Pinnacles National Park,171.5
+0644000,CHIS,Channel Islands National Park,94.0
+0666000,JOTR,Joshua Tree National Park,153.7
+0664000,YOSE,Yosemite National Park,153.3
+0668000,PINN,Pinnacles National Park,105.0
+0820000,ROMO,Rocky Mountain National Park,69.0
+0816000,GRSA,Great Sand Dunes National Park,123.9
+4967000,CARE,Capitol Reef National Park,251.6
+1608830,YELL,Yellowstone National Park,414.3
+0455000,SAGU,Saguaro National Park,147.5
+0477000,SAGU,Saguaro National Park,14.8
+3240000,GRCA,Grand Canyon National Park,104.4
+3502000,WHSA,White Sands National Park,246.4
+4805000,BIBE,Big Bend National Park,502.5
+4819000,HOSP,Hot Springs National Park,391.9
+4835000,HOSP,Hot Springs National Park,566.4
+4865000,BIBE,Big Bend National Park,421.9
+4827000,HOSP,Hot Springs National Park,437.2
+1714000,INDU,Indiana Dunes National Park,37.7
+2743000,VOYA,Voyageurs National Park,373.9
+5548000,INDU,Indiana Dunes National Park,234.7
+2622000,CUVA,Cuyahoga Valley National Park,154.1
+3918000,CUVA,Cuyahoga Valley National Park,177.3
+1836003,INDU,Indiana Dunes National Park,212.6
+1304000,GRSM,Great Smoky Mountains National Park,194.7
+4752006,MACA,Mammoth Cave National Park,120.2
+3712000,CONG,Congaree National Park,153.4
+3755000,SHEN,Shenandoah National Park,251.7
+4513330,CONG,Congaree National Park,125.0
+1245000,BISC,Biscayne National Park,11.4
+1253000,EVER,Everglades National Park,293.2
+1271000,EVER,Everglades National Park,248.5
+1235000,CONG,Congaree National Park,389.0
+3651000,SHEN,Shenandoah National Park,410.2
+2507000,ACAD,Acadia National Park,267.6
+4260000,SHEN,Shenandoah National Park,284.6
+4261000,CUVA,Cuyahoga Valley National Park,147.2
+4459000,ACAD,Acadia National Park,330.6
+1150000,SHEN,Shenandoah National Park,96.8
+2404000,SHEN,Shenandoah National Park,141.9
+5167000,SHEN,Shenandoah National Park,125.8
+2360545,ACAD,Acadia National Park,134.6
+4714000,GRSM,Great Smoky Mountains National Park,129.3
+3702140,GRSM,Great Smoky Mountains National Park,40.7
+5010675,ACAD,Acadia National Park,367.1
+2938000,JEFF,Gateway Arch National Park,384.5
+3916000,CUVA,Cuyahoga Valley National Park,9.9
+5553000,INDU,Indiana Dunes National Park,165.5
+3611000,CUVA,Cuyahoga Valley National Park,275.6
+3137000,BADL,Badlands National Park,561.8
+3663000,CUVA,Cuyahoga Valley National Park,378.3
+1921000,JEFF,Gateway Arch National Park,440.4
+3128000,BADL,Badlands National Park,541.0
+2079000,HOSP,Hot Springs National Park,518.4
+4748000,HOSP,Hot Springs National Park,280.0
+4075000,HOSP,Hot Springs National Park,318.7
+3451000,SHEN,Shenandoah National Park,399.1
+0137000,GRSM,Great Smoky Mountains National Park,250.6
+0541000,HOSP,Hot Springs National Park,70.6
+4659020,BADL,Badlands National Park,417.0
+2270000,HOSP,Hot Springs National Park,226.8
+2836000,HOSP,Hot Springs National Park,361.0
+0908000,ACAD,Acadia National Park,486.6
+3825700,VOYA,Voyageurs National Park,325.5
+3006550,YELL,Yellowstone National Park,143.2
+3345140,ACAD,Acadia National Park,252.5
+5613900,ROMO,Rocky Mountain National Park,90.6
+5439460,NERI,New River Gorge National Park and Preserve,119.5
+4055000,HOSP,Hot Springs National Park,415.7
+4824000,WHSA,White Sands National Park,99.7
+0627000,KICA,Kings Canyon National Park,70.5
+0446000,SAGU,Saguaro National Park,133.0
+0643000,CHIS,Channel Islands National Park,81.9
+5182000,SHEN,Shenandoah National Park,274.4
+0653000,PINN,Pinnacles National Park,166.3
+0603526,SEQU,Sequoia National Park,105.5
+4804000,HOSP,Hot Springs National Park,419.1
+0804000,ROMO,Rocky Mountain National Park,79.4
+0602000,CHIS,Channel Islands National Park,108.4
+0675000,YOSE,Yosemite National Park,123.4
+4817000,BIBE,Big Bend National Park,558.3
+3231900,GRCA,Grand Canyon National Park,90.3
+0662000,JOTR,Joshua Tree National Park,86.8
+0669000,CHIS,Channel Islands National Park,109.5
+3915000,MACA,Mammoth Cave National Park,244.2
+0636770,CHIS,Channel Islands National Park,111.8
+3436000,SHEN,Shenandoah National Park,405.6
+4858016,HOSP,Hot Springs National Park,370.5
+3719000,SHEN,Shenandoah National Park,226.4
+0412000,SAGU,Saguaro National Park,122.5
+0613392,JOTR,Joshua Tree National Park,154.7
+3977000,CUVA,Cuyahoga Valley National Park,161.4
+0427400,SAGU,Saguaro National Park,124.7
+3260600,YOSE,Yosemite National Park,150.4
+1825000,INDU,Indiana Dunes National Park,152.6
+3251800,GRCA,Grand Canyon National Park,102.8
+1263000,EVER,Everglades National Park,241.0
+4845000,CAVE,Carlsbad Caverns National Park,281.2
+4837000,HOSP,Hot Springs National Park,401.8
+3775000,NERI,New River Gorge National Park and Preserve,184.0
+5116000,SHEN,Shenandoah National Park,257.3
+0427820,SAGU,Saguaro National Park,161.7
+4829000,HOSP,Hot Springs National Park,371.2
+0465000,SAGU,Saguaro National Park,144.8
+5157000,SHEN,Shenandoah National Park,254.5
+0669088,CHIS,Channel Islands National Park,68.4
+0626000,PINN,Pinnacles National Park,128.9
+1230000,BISC,Biscayne National Park,22.1
+0665000,JOTR,Joshua Tree National Park,76.9
+5370000,MORA,Mount Rainier National Park,34.4
+0648354,YOSE,Yosemite National Park,100.1
+3684000,SHEN,Shenandoah National Park,429.9
+0649270,JOTR,Joshua Tree National Park,71.6
+3722920,CONG,Congaree National Park,212.9
+0624680,JOTR,Joshua Tree National Park,90.2
+0150000,HOSP,Hot Springs National Park,631.0
+0654652,CHIS,Channel Islands National Park,9.9
+0107000,GRSM,Great Smoky Mountains National Park,338.6
+0151000,GRSM,Great Smoky Mountains National Park,407.4
+4827684,HOSP,Hot Springs National Park,374.6
+4803000,CAVE,Carlsbad Caverns National Park,410.2
+2634000,INDU,Indiana Dunes National Park,172.6
+0636000,CHIS,Channel Islands National Park,95.6
+2053775,JEFF,Gateway Arch National Park,391.2
+1270600,CONG,Congaree National Park,493.0
+4830464,HOSP,Hot Springs National Park,409.5
+4845744,HOSP,Hot Springs National Park,354.8
+0454050,SAGU,Saguaro National Park,168.2
+5374060,MORA,Mount Rainier National Park,130.4
+4740000,GRSM,Great Smoky Mountains National Park,27.9
+3901000,CUVA,Cuyahoga Valley National Park,0.9
+4810768,BIBE,Big Bend National Park,645.4
+5156000,SHEN,Shenandoah National Park,235.0
+1224000,BISC,Biscayne National Park,50.1
+0473000,SAGU,Saguaro National Park,136.1
+0670098,LAVO,Lassen Volcanic National Park,231.6
+0622020,YOSE,Yosemite National Park,136.9
+4164900,MORA,Mount Rainier National Park,213.0
+0653896,JOTR,Joshua Tree National Park,110.1
+3710740,SHEN,Shenandoah National Park,248.9
+0659451,JOTR,Joshua Tree National Park,104.8
+0653322,JOTR,Joshua Tree National Park,121.6
+0640130,CHIS,Channel Islands National Park,115.1
+0629000,CHIS,Channel Islands National Park,103.8
+1255775,BISC,Biscayne National Park,36.9
+0827425,ROMO,Rocky Mountain National Park,37.4
+0203000,KEFJ,Kenai Fjords National Park,102.0
+0224230,DENA,Denali National Park,118.2
+0236400,GLBA,Glacier Bay National Park,57.1
+1571550,HALE,Haleakala National Park,177.8
+1514650,HAVO,Hawai'i Volcanoes National Park,36.7
+1077580,SHEN,Shenandoah National Park,245.5
+2146027,MACA,Mammoth Cave National Park,157.3

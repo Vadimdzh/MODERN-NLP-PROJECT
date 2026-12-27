@@ -14,12 +14,13 @@ import numpy as np
 import pandas as pd
 import lifestyle
 
-from contracts import Feature, ProfilePatch, Similar
+from contracts import Region, Feature, ProfilePatch, Similar
 
 ROOT = Path(__file__).parent
 FEATURES = get_args(Feature)
 YEAR = 2027
-VERSION = "us50-v3"
+VERSION = "us157-v12"
+OPTIONAL_METRICS = {"snow_cm": 2000, "violent_rate": 100000, "pm25": 100000}
 BEACHES = json.loads((ROOT / "data/beaches.json").read_bytes())
 
 
@@ -31,6 +32,22 @@ class Clarify(ValueError):
 
 def load_catalog(path=ROOT / "data/cities.csv"):
     frame = pd.read_csv(path, dtype={"place_id": str})
+    extended = pd.read_csv(ROOT / "data/extended.csv", dtype={"place_id": str, "county_fips": str})
+    frame = frame.merge(extended, on="place_id", how="left", validate="one_to_one")
+    if not (frame.region.isin(get_args(Region)).all() and frame.lat.between(-90,90).all()
+            and frame.lon.between(-180,180).all()):
+        raise ValueError("Invalid geography")
+    # Avoid attributing a distant monitoring site to the city.
+    frame.loc[frame.monitor_km > 50, "pm25"] = np.nan
+    parks = pd.read_csv(ROOT / "data/parks.csv", dtype={"place_id":str})
+    frame = frame.merge(parks, on="place_id", how="left", validate="one_to_one")
+    # A shared distance threshold implements coast OR national park.
+    frame["coast_or_park_km"] = np.minimum(frame.coast_km, frame.national_park_km)
+    frame["pacific_state"] = frame.state.isin({"CA", "OR", "WA"}).astype(int)
+    crime = pd.read_csv(ROOT / "data/crime.csv", dtype={"place_id": str})
+    if set(crime.place_id) != set(frame.place_id):
+        raise ValueError("Crime catalog mismatch")
+    frame = frame.merge(crime, on="place_id", validate="one_to_one")
     bna = pd.read_csv(ROOT / "data/bna.csv", dtype={"place_id": str})
     frame = frame.merge(bna, on="place_id", how="left", validate="one_to_one")
     if (
@@ -38,6 +55,14 @@ def load_catalog(path=ROOT / "data/cities.csv"):
         or not frame[["bike_network", "park_bike"]].apply(lambda x: x.between(0, 100)).all().all()
     ):
         raise ValueError("Lifestyle catalog mismatch")
+    demographics = pd.read_csv(ROOT / "data/demographics.csv", dtype={"place_id":str})
+    votes = pd.read_csv(ROOT / "data/state_votes.csv")
+    if set(frame.place_id) != set(demographics.place_id) or set(frame.state) != set(votes.state):
+        raise ValueError("Community catalog mismatch")
+    frame = frame.merge(demographics, on="place_id", validate="one_to_one")
+    frame = frame.merge(votes, on="state", validate="many_to_one")
+    if not (frame.gop_state == (frame.gop_votes > frame.dem_votes).astype(int)).all():
+        raise ValueError("Inconsistent election results")
     numeric = [f for f in FEATURES if f != "rent"] + [
         "rent_1br",
         "rent_2br",
@@ -45,19 +70,24 @@ def load_catalog(path=ROOT / "data/cities.csv"):
         "moe_2br",
         "station_lat",
         "station_lon",
-        "wfh_pct",
+        "monitor_km",
     ]
     for field in ("city", "state", "tz", "place_id", "station", "station_name", *numeric):
-        if field not in frame or frame[field].isna().any():
+        if field not in frame or (field not in OPTIONAL_METRICS and frame[field].isna().any()):
             raise ValueError(f"{path.name} · {field}")
     if (
-        len(frame) != 50
+        frame.empty
         or not frame.place_id.is_unique
         or not frame.place_id.str.fullmatch(r"\d{7}").all()
     ):
         raise ValueError(f"{path.name} · place_id")
     for f in numeric:
         values = pd.to_numeric(frame[f], errors="coerce")
+        if f in OPTIONAL_METRICS:
+            if not values.notna().any() or not values.dropna().between(0, OPTIONAL_METRICS[f]).all():
+                raise ValueError(f"Invalid {f}")
+            frame[f] = values.astype(object).where(values.notna(), None)
+            continue
         if not np.isfinite(values).all() or (f.startswith("rent_") and values.min() <= 0):
             raise ValueError(f"{path.name} · {f}")
         frame[f] = values
@@ -127,6 +157,8 @@ def effective(db, state):
             cap = ref[rent] * (100 - sim["cheaper_pct"]) // 100
             profile["budget_usd"] = min(cap, profile["budget_usd"] or cap)
         for f in sim["preserve"]:
+            if f in OPTIONAL_METRICS and ref[f] is None:
+                raise Clarify("unsupported")
             if not any(p["feature"] == f for p in profile["preferences"]):
                 profile["preferences"].append(
                     pref(f, "near", target=ref[rent if f == "rent" else f])
@@ -134,7 +166,7 @@ def effective(db, state):
     return profile
 
 
-def rank(db, state):
+def rank(db, state, *, only=None):
     p = effective(db, state)
     work, beds = p["work"], p["bedrooms"]
     rent = f"rent_{beds}br" if beds else None
@@ -143,17 +175,24 @@ def rank(db, state):
         if f == "rent" and not beds:
             continue
         vals = [row[rent if f == "rent" else f] for row in db.values()]
+        vals = [v for v in vals if v is not None]
         scale[f] = (min(vals), max(vals) - min(vals))
     preferences = [w for w in p["preferences"] if scale[w["feature"]][1]]
     matches = {topic: lifestyle.match(topic, query) for topic, query in p["interests"].items()}
     active = {k: scores for k, (scores, engine) in matches.items() if engine != "missing"}
     total = sum(w["weight"] for w in preferences) + 2 * len(active)
     rows, eligible, excluded = {}, [], {}
-    for key, city in db.items():
+    # Keep catalog-wide scaling, but only evaluate the requested candidates.
+    for key in db if only is None else only:
+        city = db[key]
         violations, contributions = [], {}
         cost = city[rent] if beds else None
         if key in p["exclude"] or key == (state.get("similar") or {}).get("reference"):
             violations.append(("excluded", None, None, None))
+        if p["state_code"] and city["state"] != p["state_code"]:
+            violations.append(("state_code", None, city["state"], p["state_code"]))
+        if p["region"] and city["region"] != p["region"]:
+            violations.append(("region", None, city["region"], p["region"]))
         if p["beach"] and (key not in BEACHES or p["beach"] not in ("any", BEACHES[key][0])):
             violations.append(("beach", None, None, None))
         cap = p["budget_usd"]
@@ -161,6 +200,9 @@ def rank(db, state):
             violations.append(("rent", "upper", cost, cap))
         for b in p["bounds"]:
             f = b["feature"]
+            if city[f] is None:
+                violations.append((f, "missing", None, None))
+                continue
             if b["lower"] is not None and city[f] < b["lower"]:
                 violations.append((f, "lower", city[f], b["lower"]))
             if b["upper"] is not None and city[f] > b["upper"]:
@@ -172,6 +214,10 @@ def rank(db, state):
             f = w["feature"]
             low, span = scale[f]
             x = cost if f == "rent" else city[f]
+            if x is None:
+                if (f, "missing", None, None) not in violations:
+                    violations.append((f, "missing", None, None))
+                continue
             u = (x - low) / span
             if w["direction"] == "min":
                 u = 1 - u
@@ -183,7 +229,7 @@ def rank(db, state):
         rows[key] = dict(
             contributions=contributions,
             violations=violations,
-            score=sum(contributions.values()) if total else None,
+            score=sum(contributions.values()) if total and not any(v[1] == "missing" for v in violations) else None,
             times=times,
             rent=cost,
             borderline=bool(cap and abs(cost - cap) <= city[f"moe_{beds}br"]),
@@ -213,7 +259,7 @@ def relaxations(db, state, result):
         return []
     found = {}
     for reasons in result["excluded"].values():
-        if len(reasons) > 2 or any(r[0] in ("excluded", "beach") for r in reasons):
+        if len(reasons) > 2 or any(r[1] == "missing" or r[0] in ("excluded", "beach", "region", "state_code", "gop_state") for r in reasons):
             continue
         patch, gap = {}, 0
         for f, side, actual, bound in reasons:

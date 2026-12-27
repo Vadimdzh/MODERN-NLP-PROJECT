@@ -49,3 +49,110 @@ place_id,city,state,tz,station
 3702140,Asheville,NC,America/New_York,USW00003812
 5010675,Burlington,VT,America/New_York,USW00014742
 2938000,Kansas City,MO,America/Chicago,USW00003947
+3916000,Cleveland,OH,America/New_York,USW00014820
+5553000,Milwaukee,WI,America/Chicago,USW00014839
+3611000,Buffalo,NY,America/New_York,USW00014733
+3137000,Omaha,NE,America/Chicago,USW00014942
+3663000,Rochester,NY,America/New_York,USW00014768
+1921000,Des Moines,IA,America/Chicago,USW00014933
+3128000,Lincoln,NE,America/Chicago,USW00014939
+2079000,Wichita,KS,America/Chicago,USW00003928
+4748000,Memphis,TN,America/Chicago,USW00013893
+4075000,Tulsa,OK,America/Chicago,USW00013968
+3451000,Newark,NJ,America/New_York,USW00014734
+0137000,Huntsville,AL,America/Chicago,USW00003856
+0541000,Little Rock,AR,America/Chicago,USW00013963
+4659020,Sioux Falls,SD,America/Chicago,USW00014944
+2270000,Shreveport,LA,America/Chicago,USW00053905
+2836000,Jackson,MS,America/Chicago,USW00013927
+0908000,Bridgeport,CT,America/New_York,USW00094702
+3825700,Fargo,ND,America/Chicago,USW00014914
+3006550,Billings,MT,America/Denver,USW00024033
+3345140,Manchester,NH,America/New_York,USW00014710
+5613900,Cheyenne,WY,America/Denver,USW00024018
+5439460,Huntington,WV,America/New_York,USW00003860
+4055000,Oklahoma City,OK,America/Chicago,USW00013967
+4824000,El Paso,TX,America/Denver,USW00023044
+0627000,Fresno,CA,America/Los_Angeles,USW00093193
+0446000,Mesa,AZ,America/Phoenix,USW00023183
+0643000,Long Beach,CA,America/Los_Angeles,USW00023129
+5182000,Virginia Beach,VA,America/New_York,USW00013769
+0653000,Oakland,CA,America/Los_Angeles,USW00023230
+0603526,Bakersfield,CA,America/Los_Angeles,USW00023155
+4804000,Arlington,TX,America/Chicago,USW00053907
+0804000,Aurora,CO,America/Denver,USW00023062
+0602000,Anaheim,CA,America/Los_Angeles,USW00003179
+0675000,Stockton,CA,America/Los_Angeles,USW00023237
+4817000,Corpus Christi,TX,America/Chicago,USW00012924
+3231900,Henderson,NV,America/Los_Angeles,USW00023169
+0662000,Riverside,CA,America/Los_Angeles,USW00003171
+0669000,Santa Ana,CA,America/Los_Angeles,USW00093184
+3915000,Cincinnati,OH,America/New_York,USW00093812
+0636770,Irvine,CA,America/Los_Angeles,USW00093184
+3436000,Jersey City,NJ,America/New_York,USW00014734
+4858016,Plano,TX,America/Chicago,USW00053914
+3719000,Durham,NC,America/New_York,USW00013722
+0412000,Chandler,AZ,America/Phoenix,USW00023183
+0613392,Chula Vista,CA,America/Los_Angeles,USW00023188
+3977000,Toledo,OH,America/New_York,USW00004848
+0427400,Gilbert,AZ,America/Phoenix,USW00023183
+3260600,Reno,NV,America/Los_Angeles,USW00023185
+1825000,Fort Wayne,IN,America/Indiana/Indianapolis,USW00014827
+3251800,North Las Vegas,NV,America/Los_Angeles,USW00053123
+1263000,St. Petersburg,FL,America/New_York,USW00092806
+4845000,Lubbock,TX,America/Chicago,USW00023042
+4837000,Irving,TX,America/Chicago,USW00003927
+3775000,Winston-Salem,NC,America/New_York,USW00093807
+5116000,Chesapeake,VA,America/New_York,USW00013737
+0427820,Glendale,AZ,America/Phoenix,USW00003184
+4829000,Garland,TX,America/Chicago,USW00013960
+0465000,Scottsdale,AZ,America/Phoenix,USW00003192
+5157000,Norfolk,VA,America/New_York,USW00013750
+0669088,Santa Clarita,CA,America/Los_Angeles,USW00023130
+0626000,Fremont,CA,America/Los_Angeles,USW00023244
+1230000,Hialeah,FL,America/New_York,USW00012882
+0665000,San Bernardino,CA,America/Los_Angeles,USW00003171
+5370000,Tacoma,WA,America/Los_Angeles,USW00094274
+0648354,Modesto,CA,America/Los_Angeles,USW00023258
+3684000,Yonkers,NY,America/New_York,USW00094741
+0649270,Moreno Valley,CA,America/Los_Angeles,USW00003171
+3722920,Fayetteville,NC,America/New_York,USW00093740
+0624680,Fontana,CA,America/Los_Angeles,USW00003102
+0150000,Mobile,AL,America/Chicago,USW00013838
+0654652,Oxnard,CA,America/Los_Angeles,USW00093110
+0107000,Birmingham,AL,America/Chicago,USW00013876
+0151000,Montgomery,AL,America/Chicago,USW00013895
+4827684,Frisco,TX,America/Chicago,USW00053914
+4803000,Amarillo,TX,America/Chicago,USW00023047
+2634000,Grand Rapids,MI,America/Detroit,USW00094860
+0636000,Huntington Beach,CA,America/Los_Angeles,USW00093184
+2053775,Overland Park,KS,America/Chicago,USW00003967
+1270600,Tallahassee,FL,America/New_York,USW00093805
+4830464,Grand Prairie,TX,America/Chicago,USW00053907
+4845744,McKinney,TX,America/Chicago,USW00053914
+0454050,Peoria,AZ,America/Phoenix,USW00003184
+5374060,Vancouver,WA,America/Los_Angeles,USW00094298
+4740000,Knoxville,TN,America/New_York,USW00013891
+3901000,Akron,OH,America/New_York,USW00014813
+4810768,Brownsville,TX,America/Chicago,USW00012919
+5156000,Newport News,VA,America/New_York,USW00013750
+1224000,Fort Lauderdale,FL,America/New_York,USW00012849
+0473000,Tempe,AZ,America/Phoenix,USW00023183
+0670098,Santa Rosa,CA,America/Los_Angeles,USW00023213
+0622020,Elk Grove,CA,America/Los_Angeles,USW00023232
+4164900,Salem,OR,America/Los_Angeles,USW00024232
+0653896,Ontario,CA,America/Los_Angeles,USW00003102
+3710740,Cary,NC,America/New_York,USW00013722
+0659451,Rancho Cucamonga,CA,America/Los_Angeles,USW00003102
+0653322,Oceanside,CA,America/Los_Angeles,USW00053121
+0640130,Lancaster,CA,America/Los_Angeles,USW00003159
+0629000,Garden Grove,CA,America/Los_Angeles,USW00003166
+1255775,Pembroke Pines,FL,America/New_York,USW00092809
+0827425,Fort Collins,CO,America/Denver,USW00094074
+0203000,Anchorage,AK,America/Anchorage,USW00026451
+0224230,Fairbanks,AK,America/Anchorage,USW00026411
+0236400,Juneau,AK,America/Juneau,USW00025309
+1571550,Honolulu,HI,Pacific/Honolulu,USW00022521
+1514650,Hilo,HI,Pacific/Honolulu,USW00021504
+1077580,Wilmington,DE,America/New_York,USW00013781
+2146027,Lexington,KY,America/New_York,USW00093820

@@ -283,17 +283,17 @@
     "expected": {
       "beds": 2,
       "cap": 900,
-      "empty": 1043
+      "empty": 908
     }
   },
   {
     "id": "E6",
-    "ru": "Одна спальня, строго дешевле $802",
-    "en": "One bedroom under $802",
+    "ru": "Одна спальня, строго дешевле $669",
+    "en": "One bedroom under $669",
     "expected": {
       "beds": 1,
-      "cap": 801,
-      "empty": 802
+      "cap": 668,
+      "empty": 669
     }
   },
   {

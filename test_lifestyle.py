@@ -9,7 +9,7 @@ db = load_catalog()
 
 
 def test_cards_and_metrics():
-    assert set(db) == set(ls.CARDS) and len(db) == 50
+    assert set(db) == set(ls.CARDS) and len(db) == 157
     for key, city in db.items():
         assert 0 < city["bike_network"] <= 100 and 0 < city["park_bike"] <= 100
         assert set(ls.CARDS[key]) == set(ls.TOPICS)
@@ -59,12 +59,12 @@ def test_remote_parsing_and_conflict():
     api.auto_complete = True
     s = Session()
     s.turn(db, "Нужны джазовые клубы и старинные улицы", api)
-    assert s.status == "search" and set(s.current["interests"]) == {"social", "atmosphere"}
+    assert s.status == "ask" and s.pending == "unsupported" and not s.state
     api = Model(("search", {"patch": {"preferences": [pref("bike_pct", "max")]}}))
     api.auto_complete = True
     s.turn(db, "Bike lanes", api, "en")
-    assert [w["feature"] for w in s.current["preferences"]] == ["bike_network"]
-    assert s.current["interests"]["social"]
+    assert [w["feature"] for w in s.current["preferences"]] == ["bike_pct"]
+    assert "interests" not in s.current
     assert "population" not in s.current
     s.turn(db, "Почему не Сиэтл?")
     assert Text("ru").response(s, db, s.snapshot(db))
@@ -85,7 +85,7 @@ def test_dictionary_fallback(monkeypatch):
 def test_neural_search():
     if not (ls.MODEL / "model.onnx").exists():
         pytest.skip("Install optional E5 weights to test neural search")
-    assert ls.index().shape == (50, 3, 2, 384)
+    assert ls.index().shape == (len(db), 3, 2, 384)
     scores, mode = ls.match("social", "A night at the symphony")
     assert mode == "E5" and max(scores, key=scores.get) == "2507000"
     assert not ls.concepts("A night at the symphony")

@@ -29,7 +29,7 @@ def evaluate():
             session.turn(db, query, lang=lang)
             end_to_end = {}
             if session.status == "search" and topic in (session.current.get("interests") or {}):
-                end_to_end = {k: 51 - j for j, k in enumerate(session.snapshot(db)["ordered_ids"])}
+                end_to_end = {k: len(db) - j for j, k in enumerate(session.snapshot(db)["ordered_ids"])}
             for method, score in (
                 ("lexicon", lexical),
                 ("hybrid", hybrid),

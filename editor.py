@@ -1,7 +1,7 @@
 from datetime import time
 import streamlit as st
 from domain import Clarify, FEATURES, pref
-from display import PROMPTS, BEACH_LABELS
+from display import PROMPTS, BEACH_LABELS, REGIONS
 from agent import Session
 from lifestyle import LABELS as STYLE_LABELS
 
@@ -65,6 +65,25 @@ def open_editor(t, s, db):
             )
         )
         kinds = [None, *BEACH_LABELS]
+        codes = [None, *sorted({c["state"] for c in db.values()} | ({state["state_code"]} if state.get("state_code") else set()))]
+        state_code = st.selectbox(t("Штат", "State"), codes,
+            index=codes.index(state.get("state_code")),
+            format_func=lambda x: {"AK": t("Аляска · AK", "Alaska · AK"), "HI": t("Гавайи · HI", "Hawaii · HI"),
+                                   "KY": t("Кентукки · KY", "Kentucky · KY"), "DE": t("Делавэр · DE", "Delaware · DE")}.get(x, x or t("Любой", "Any")),
+            key=token+"state_code")
+        regions = [None, *REGIONS]
+        region = st.selectbox(t("Регион США", "US region"), regions,
+            index=regions.index(state.get("region")),
+            format_func=lambda x: t(*REGIONS[x]) if x else t("Любой", "Any"),
+            key=token+"region")
+        old_party = next((b for b in state.get("bounds") or [] if b["feature"]=="gop_state"), {})
+        party = st.selectbox(
+            t("Обязательный результат выборов в штате · 2024", "Required statewide winner · 2024"),
+            [None, 0, 1],
+            index=2 if old_party.get("lower")==1 else 1 if old_party.get("upper")==0 else 0,
+            format_func=lambda x: t("Не важно", "Any") if x is None else t.value("gop_state",x),
+            key=token+"party",
+        )
         beach = st.selectbox(
             t("Пляж в городе · частичная выборка", "City beach · partial coverage"),
             kinds,
@@ -158,7 +177,7 @@ def open_editor(t, s, db):
                     f,
                     (
                         "max"
-                        if f
+                        if f.endswith(("_ancestry_pct", "_nh_pct")) or f in ("gop_state", "foreign_born_pct", "diversity_pct", "hispanic_pct") or f
                         in (
                             "transit_pct",
                             "bike_pct",
@@ -166,7 +185,7 @@ def open_editor(t, s, db):
                             "park_bike",
                             "walk_pct",
                             "jan_f",
-                            "population",
+                            "population", "income_usd", "wfh_pct", "relief_m",
                         )
                         else "min"
                     ),
@@ -177,7 +196,8 @@ def open_editor(t, s, db):
                 t.label(f),
                 list(dirs),
                 list(dirs).index(p["direction"]),
-                format_func=dirs.get,
+                format_func=({"min": t.value(f,0), "max":t.value(f,1), "near":dirs["near"]}.get
+                             if f=="gop_state" else dirs.get),
                 key=token + f + "dir",
             )
             weight = b.selectbox(
@@ -192,15 +212,15 @@ def open_editor(t, s, db):
                 )
                 target = t.convert(f, v, True)
             weights.append(pref(f, d, weight, target))
-        bounds = {b["feature"]: b for b in state.get("bounds") or []}
-        limits = []
+        bounds = {b["feature"]: b for b in state.get("bounds") or [] if b["feature"] != "gop_state"}
+        limits = [] if party is None else [dict(feature="gop_state",lower=party,upper=party)]
         with st.expander(
             t("Обязательные границы и исключения", "Hard constraints and exclusions"),
             expanded=bool(bounds or state.get("exclude")),
         ):
             fields = st.multiselect(
                 t("Показатели", "Metrics"),
-                FEATURES[1:],
+                [f for f in FEATURES[1:] if f!="gop_state"],
                 list(bounds),
                 format_func=t.label,
                 key=token + "bounds",
@@ -235,6 +255,8 @@ def open_editor(t, s, db):
                     bedrooms=beds,
                     interests=selected,
                     beach=beach,
+                    region=region,
+                    state_code=state_code,
                     budget_usd=cap,
                     work=work,
                     bounds=limits,

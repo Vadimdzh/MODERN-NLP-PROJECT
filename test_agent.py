@@ -27,10 +27,10 @@ def test_acceptance(lang):
             assert "+$67" in Text(lang).response(s, DB, r)
         if ident == "T08":
             assert list(r["rows"][s.focus[0]]["times"]) == ["06:00", "07:00"]
-    assert s.state["budget_usd"] == 1400 and s.current["budget_usd"] == 1000
-    assert r["alternatives"][0]["patch"] == {"budget_usd": 1043}
+    assert s.state["budget_usd"] == 1400 and s.current["budget_usd"] == 900
+    assert r["alternatives"][0]["patch"] == {"budget_usd": 908}
     s.decide(False)
-    assert s.snapshot(DB)["eligible_count"] == 8
+    assert s.snapshot(DB)["eligible_count"] == 49
     s.turn(DB, EX["T04"][lang])
     s.local(DB, "search", {"patch": s.snapshot(DB)["alternatives"][0]["patch"], "preview": True})
     s.decide(True)
@@ -113,7 +113,7 @@ def test_remote_loop():
     s.turn(DB, EX["T01"]["en"], api, "en")
     assert s.trace == ["search", "finish"] and not s.error and s.tokens == 110
     last = api.calls[1][0][-1]
-    assert last["role"] == "tool" and json.loads(last["content"])["count"] == 24
+    assert last["role"] == "tool" and json.loads(last["content"])["count"] == 74
     api = Model(
         ("search", {"patch": {"budget_usd": 500}, "preview": True}),
         ("propose_relaxations", {"result_id": "r2"}),
@@ -143,14 +143,14 @@ def test_api_failure_never_erases_profile():
         s.turn(DB, "invalid", api)
         assert s.error and s.state == old and len(api.calls) <= 2
     s.turn(DB, "two bedrooms", Model(("search", EX["T02"]["args"]), TimeoutError()))
-    assert s.state["bedrooms"] == 2 and s.snapshot(DB)["eligible_count"] == 8
+    assert s.state["bedrooms"] == 2 and s.snapshot(DB)["eligible_count"] == 49
     assert s.error == "network"
 
 
-def test_preview_is_guarded():
+def test_preview_is_chosen_by_model():
     s = Session()
     s.turn(DB, EX["T01"]["en"])
-    api = Model(("search", {"patch": {"budget_usd": 900}}), ("finish", {"result_id": "r2"}))
+    api = Model(("search", {"patch": {"budget_usd": 900}, "preview": True}), ("finish", {"result_id": "r2"}))
     s.turn(DB, "What if the limit is $900?", api)
     assert s.preview["budget_usd"] == 900 and s.state["budget_usd"] == 1400
 
@@ -232,7 +232,7 @@ def app():
 def test_app():
     a = app()
     a.button(key="T01").click().run()
-    assert a.session_state.session.snapshot(DB)["eligible_count"] == 24
+    assert a.session_state.session.snapshot(DB)["eligible_count"] == 74
     a.segmented_control(key="language").set_value("EN").run()
     assert a.session_state.session.state["budget_usd"] == 1400
     a.button(key="follow0").click().run()
@@ -240,7 +240,7 @@ def test_app():
     a.chat_input[0].set_value("Why not Chicago?").run()
     assert "+$67" in a.session_state.history[-1][1]
     a.button(key="follow1").click().run()
-    assert a.session_state.session.preview["budget_usd"] == 1000
+    assert a.session_state.session.preview["budget_usd"] == 900
     a.button(key="decision1").click().run()
     assert a.session_state.session.state["budget_usd"] == 1400 and not a.exception
     a.button[0].click().run()
@@ -265,6 +265,51 @@ def test_comparison_and_similar_ui():
     a.button(key="T07").click().run()
     assert not a.exception and a.session_state.session.snapshot(DB)["profile"]["budget_usd"] == 1718
     a.segmented_control(key="view1").set_value("all").run()
-    assert not a.exception and len(a.dataframe[0].value) == 50
+    assert not a.exception and len(a.dataframe[0].value) == len(DB)
     a.segmented_control(key="view1").set_value("compare").run()
     assert not a.exception and len(a.dataframe[0].value.columns) == 3
+
+
+def test_deepseek_owns_every_text_turn(monkeypatch):
+    import local_intent
+    import lifestyle
+
+    def forbidden(*args, **kwargs):
+        pytest.fail("Local intent code ran in API mode")
+
+    for name in ("normalize_budget", "parse", "gaps", "required_gap", "ambiguous"):
+        monkeypatch.setattr(local_intent, name, forbidden)
+    for name in ("extract", "cycling_metric", "infer_topic"):
+        monkeypatch.setattr(lifestyle, name, forbidden)
+    s = Session()
+    text = "Портленд, бюджет 3к, нацпарк, джаз и велодорожки"
+    api = Model(("ask", {"topic": "city"}))
+    s.turn(DB, text, api)
+    assert api.calls[0][0][-1]["content"] == text
+    assert s.pending == "city"
+    patch = {"interests": {"social": "live improvised music"},
+             "preferences": [pref("bike_pct", "min", 1)]}
+    api = Model(("search", {"patch": patch}), ("finish", {"result_id": "r1"}))
+    s.turn(DB, "Орегон", api)
+    assert json.loads(api.calls[0][0][1]["content"])["last_question_context"] == text
+    assert api.calls[0][0][-1]["content"] == "Орегон"
+    assert s.current == patch
+    api = Model(("search", {"patch": {"budget_usd": -10}}),
+                ("search", {"patch": {"budget_usd": 2000, "bedrooms": 2}}),
+                ("finish", {"result_id": "r2"}))
+    s.turn(DB, "2 спальни", api)
+    assert s.trace == ["retry", "search", "finish"]
+    assert s.current["budget_usd"] == 2000 and s.current["interests"] == patch["interests"]
+
+
+def test_priority_reply_is_interpreted_by_model():
+    s = Session()
+    s.turn(DB, "хочу тепла и транспорт", Model(
+        ("search", {"patch": {"preferences": [pref("jan_f","max"),pref("transit_pct","max")]}}),
+        ("ask", {"topic": "priority"})))
+    api = Model(("resolve_priority", {"winner":"jan_f"}))
+    s.turn(DB, "скорее первое", api)
+    assert "resolve_priority" in api.calls[0][1]
+    assert json.loads(api.calls[0][0][1]["content"])["pending"] == "priority"
+    assert [w["weight"] for w in s.state["preferences"]] == [3,1]
+    assert not s.pending

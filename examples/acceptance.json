@@ -5,7 +5,7 @@
     "en": "One bedroom, median rent up to $1,400. I start at 9 am New York time and cannot start before 7 am locally year-round. Rank by highest public transit commute share.",
     "tool": "search",
     "args": {"patch":{"bedrooms":1,"budget_usd":1400,"work":{"zone":"America/New_York","start":"09:00","earliest_local":"07:00"},"preferences":[{"feature":"transit_pct","direction":"max","weight":3}]}},
-    "expected": {"eligible":24,"top":["1714000","4260000","4261000"]}
+    "expected": {"eligible":74,"top":["1714000","3451000","4260000"]}
   },
   {
     "id": "T02",
@@ -14,7 +14,7 @@
     "en": "Make that two bedrooms, keep everything else.",
     "tool": "search",
     "args": {"patch":{"bedrooms":2}},
-    "expected": {"eligible":8,"top":["4261000","2622000","3918000"]}
+    "expected": {"eligible":49,"top":["4261000","1077580","3611000"]}
   },
   {
     "id": "T03",
@@ -28,11 +28,11 @@
   {
     "id": "T04",
     "after": "T02",
-    "ru": "А что будет с бюджетом в 1000 долларов? Только покажи, не сохраняй.",
-    "en": "What if I cap it at $1,000? Preview only.",
+    "ru": "А что будет с бюджетом в 900 долларов? Только покажи, не сохраняй.",
+    "en": "What if I cap it at $900? Preview only.",
     "tool": "search",
-    "args": {"preview":true,"patch":{"budget_usd":1000}},
-    "expected": {"eligible":0,"min_budget":1043,"saved_budget":1400}
+    "args": {"preview":true,"patch":{"budget_usd":900}},
+    "expected": {"eligible":0,"min_budget":908,"saved_budget":1400}
   },
   {
     "id": "T05",

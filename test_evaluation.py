@@ -18,7 +18,7 @@ def test_regression(case, lang):
 
 
 def test_lifestyle_and_refinement():
-    assert len(BEACHES) == 15 and set(BEACHES) <= set(db)
+    assert len(BEACHES) == 17 and set(BEACHES) <= set(db)
     s = Session()
     s.turn(db, "Хочу велик, сказку, пляж, людей")
     reply = Text("ru").response(s, db, s.snapshot(db))
@@ -27,10 +27,10 @@ def test_lifestyle_and_refinement():
     s.turn(db, "Только океан")
     assert s.snapshot(db)["ordered_ids"][0] == "0667000"
     s.turn(db, "Теперь без пляжа")
-    assert len(s.snapshot(db)["ordered_ids"]) == 50
+    assert len(s.snapshot(db)["ordered_ids"]) == len(db)
 
 
-def test_no_hidden_population_and_no_empty_profile_on_mandatory_gap():
+def test_model_features_preserved_and_no_empty_profile_on_mandatory_gap():
     api = Model(
         (
             "search",
@@ -44,12 +44,12 @@ def test_no_hidden_population_and_no_empty_profile_on_mandatory_gap():
                     ],
                 }
             },
-        )
+        ),
+        ("finish", {"result_id":"r1"}),
     )
-    api.auto_complete = True
     s = Session()
     s.turn(db, "Люблю велик, людей и пляж", api)
-    assert [p["feature"] for p in s.current["preferences"]] == ["bike_pct"]
+    assert [p["feature"] for p in s.current["preferences"]] == ["bike_pct","population","jan_f"]
     api = Model(("search", {"patch": {}, "unverified": ["schools"]}))
     api.auto_complete = True
     before = s.state.copy()

@@ -21,7 +21,7 @@ def local_starts(city, work):
 
 
 def test_catalog():
-    assert len(ROWS) == len(DB) == 50
+    assert len(ROWS) == len(DB) == 157
     for city in ROWS:
         assert len(city) == 23 and all(city.values())
         assert len(city['place_id']) == 7

@@ -1,5 +1,7 @@
 # Данные и воспроизводимость
 
+[Справочник us157-v12 · 53 критерия, география и источники](catalog.md)
+
 С версии us50-v3 дополнительно загружаются [описания мест](../data/lifestyle.json) и [оценки связности велосети](../data/bna.csv). Описание источников, единиц, оценки Нью-Йорка и порядка пересборки есть в [отчёте](../evaluation/LIFESTYLE.md).
 
 [Обзор](../README.md) · [Продукт](product.md) · [Оценка](evaluation.md)
@@ -54,6 +56,8 @@
 ```powershell
 ./tools/sources.ps1
 python tools/build_snapshot.py
+./tools/fetch_community.ps1
+python tools/build_community.py
 python -m pytest -q test_spec.py
 ```
 

@@ -7,9 +7,10 @@ from html import escape
 from pathlib import Path
 
 import streamlit as st
+import pandas as pd
 
-from agent import DeepSeek, Session
-from display import Text, ERRORS, draw_map, fact_table, chips, city_guide
+from agent import DeepSeek, Session, safe_diagnostics
+from display import community_overview, explain_selection, Text, ERRORS, draw_map, fact_table, chips, city_guide
 from lifestyle import CARDS
 from domain import ROOT, VERSION, BEACHES, load_catalog
 from editor import open_editor
@@ -22,7 +23,7 @@ ss = st.session_state
 
 
 @st.cache_data(show_spinner=False)
-def catalog(version):
+def catalog(version, demographics_modified):
     return load_catalog()
 
 
@@ -35,7 +36,7 @@ def configured_key():
 
 
 try:
-    db = catalog(VERSION)
+    db = catalog(VERSION, (ROOT / "data/demographics.csv").stat().st_mtime_ns)
 except (OSError, ValueError, KeyError) as exc:
     st.error(f"Ошибка каталога / Catalog error · {exc}")
     st.stop()
@@ -101,6 +102,19 @@ st.html('<div class="rule"></div>')
 def record(message, mode):
     result = s.snapshot(db)
     answer = t.response(s, db, result)
+    if s.status == "search" and not s.question:
+        profile = result["profile"]
+        methods = []
+        if profile["budget_usd"] or profile["bounds"] or profile["work"] or profile["region"] or profile["state_code"] or profile["beach"] or profile["exclude"]:
+            methods.append(t("фильтры", "filters"))
+        if profile["preferences"]:
+            methods.append(t("числовой рейтинг", "numeric ranking"))
+        if "E5" in result["engines"].values():
+            methods.append(t("эмбеддинги E5 и поиск по словам", "E5 embeddings and keyword search"))
+        if "lexicon" in result["engines"].values():
+            methods.append(t("словарь", "dictionary"))
+        if methods:
+            answer += t(" Учтены ", " Applied ") + ", ".join(methods) + "."
     ss.history = (ss.history + [(message, answer)])[-25:]
     ss.last_mode = mode
 
@@ -131,6 +145,7 @@ def submit(text):
                         topic=s.pending,
                         status=s.status,
                         error=s.error,
+                        validation=safe_diagnostics(s.diagnostics),
                         model="deepseek-flash" if use_api else "rules",
                         tokens=s.tokens,
                     )
@@ -153,8 +168,12 @@ if ss.pop("notice", None):
 r = s.snapshot(db)
 ids = r["ordered_ids"]
 p = r["profile"]
+if any(x["feature"] == "violent_rate" for x in p["bounds"] + p["preferences"]):
+    st.info(t("FBI 2025 · зарегистрированные насильственные преступления на 100 тыс. жителей территории полиции. Границы могут отличаться от городских. Для Гонолулу учтена вся территория полиции. Данных для Орландо, Джэксонвилла и Хило нет. Безопасность районов не оценивалась.",
+              "FBI 2025 · recorded violent crimes per 100k in the reporting jurisdiction. Boundaries may differ from city limits. Honolulu covers the entire police jurisdiction. Orlando, Jacksonville and Hilo unavailable. Neighborhood safety is not assessed."))
 name = lambda k: db[k]["label"]
-city_ids = sorted(db, key=name)
+comparing = s.comparison is not None and len(s.focus) > 1
+city_ids = sorted(r["rows"], key=name)
 left, right = st.columns([0.87, 1.35], gap="large")
 with left:
     mode = "DeepSeek Flash" if use_api else t("Локальный режим", "Local mode")
@@ -165,8 +184,8 @@ with left:
             + t("Куда переехать<br>в США?", "Where to live<br>in the US?")
             + '</div><div class="dek">'
             + t(
-                "Опишите свой идеальный выходной и бюджет на жильё. Сравню 50 городов по вашим условиям.",
-                "Describe your ideal weekend and rent budget. I’ll compare 50 cities against your preferences.",
+                "Опишите свой идеальный выходной и бюджет на жильё. Сравню 157 городов по вашим условиям.",
+                "Describe your ideal weekend and rent budget. I’ll compare 157 cities against your preferences.",
             )
             + "</div>"
         )
@@ -186,17 +205,19 @@ with left:
         st.warning(
             t(*ERRORS[s.error])
             + t(
-                " Можно выключить API в меню DeepSeek.",
-                " Turn off the API under DeepSeek to use local commands.",
+                " Автоматический переход на локальные правила отключён.",
+                " Local parsing is available only on request.",
             )
         )
-        if s.status == "failed" and s.last_query:
+        if s.status == "failed" and s.failed_query:
+            if use_api and st.button(t("Повторить с DeepSeek", "Retry with DeepSeek"), width="stretch"):
+                submit(s.failed_query)
             if st.button(t("Попробовать без API", "Try offline"), width="stretch"):
-                message = s.last_query
+                message = s.failed_query
                 s.turn(db, message, lang=t.lang)
                 record(message, "Local")
                 st.rerun()
-    if s.preview is not None:
+    if s.preview is not None and not comparing:
         st.info(
             t(
                 "Предпросмотр. Основной профиль пока не изменён.",
@@ -214,13 +235,14 @@ with left:
                 st.rerun()
     if s.question:
         for i, f in enumerate(s.question["pair"]):
+            choice = t.priority_label(r["profile"], f)
             if st.button(
-                t.label(f) + " · " + db[s.question["leaders"][i]]["city"],
+                choice + " · " + db[s.question["leaders"][i]]["city"],
                 width="stretch",
                 key="prior" + str(i),
             ):
                 s.select_priority(f)
-                record(t.label(f), "UI")
+                record(choice, "UI")
                 st.rerun()
         if st.button(t("Пропустить", "Skip"), type="tertiary"):
             s.select_priority()
@@ -251,7 +273,10 @@ with left:
     )
     if text and text.strip():
         submit(text.strip())
-    if not use_api:
+    if use_api:
+        st.caption(t("DeepSeek разбирает каждое сообщение. Локальные правила включаются только по вашему выбору.",
+                     "DeepSeek interprets each message. Local parsing requires your explicit choice."))
+    else:
         st.caption(
             t(
                 "Поиск по описаниям работает локально. Для сложных диалогов можно подключить DeepSeek.",
@@ -320,7 +345,9 @@ with left:
                     )
                 )
     else:
-        if s.current:
+        if comparing:
+            st.caption(t("Условия сравнения действуют только для выбранных городов. Профиль сохранён.", "Comparison criteria apply only to the selected cities. Your profile is unchanged."))
+        if s.current or comparing:
             st.html('<div class="kicker">' + t("Мои условия", "My criteria") + "</div>")
             chips(t, s, db, r)
             if p["interests"]:
@@ -335,7 +362,7 @@ with left:
                     t("Поиск по описаниям · ", "Description search · ")
                     + ", ".join(sorted(set(r["engines"].values())))
                 )
-                if st.button(
+                if not comparing and st.button(
                     t("Убрать пожелания об образе жизни", "Clear lifestyle preferences"),
                     key="clear_style",
                     type="tertiary",
@@ -345,14 +372,14 @@ with left:
                         {"patch": {"interests": None}},
                         t("Без описаний", "Without descriptions"),
                     )
-        if s.preview is None and p["bedrooms"]:
+        if not comparing and s.preview is None and p["bedrooms"]:
             opts = [
                 (
                     t("Две спальни", "Two bedrooms")
                     if p["bedrooms"] == 1
                     else t("Одна спальня", "One bedroom")
                 ),
-                t("А если бюджет до $1000?", "What if rent is capped at $1,000?"),
+                t("А если бюджет до $900?", "What if rent is capped at $900?"),
             ]
             for i, c in enumerate(st.columns(2)):
                 if c.button(opts[i], width="stretch", key="follow" + str(i)):
@@ -362,6 +389,12 @@ with left:
             st.caption(
                 f"{ss.get('last_mode','UI')} · {ss.elapsed if ss.get('last_mode')!='UI' else 0} s · {s.tokens} tokens · {VERSION}"
             )
+            if s.diagnostics and st.toggle(t("Режим разработчика · последний запрос", "Developer mode · last turn"), key="debug_calls"):
+                st.caption(t("Аргументы могут содержать личные данные. В журнал пишутся только коды ошибок и известные имена полей.",
+                             "Arguments may include personal data. Only error codes and known field names are logged for validation."))
+                for i, item in enumerate(s.diagnostics,1):
+                    st.text(t(f"Вызов {i}",f"Call {i}"))
+                    st.json(item)
             if ss.get("log_failed"):
                 st.warning(t("Журнал недоступен", "Log unavailable"))
     with st.expander(t("Данные и ограничения", "Data and limitations")):
@@ -376,16 +409,23 @@ with left:
         )
         st.markdown(
             t(
-                "Аренда — историческая медиана с коммунальными расходами, не цена объявления. Доля поездок на работу среди работающих вне дома не определяет удобство транспорта. На карте отмечены метеостанции. Жара от 32,2 °C, мороз до 0 °C. График проверяется на всех датах 2027 года.",
-                "Rent is a historical median including utilities, not a listing price. Commute shares among on-site workers do not measure transport quality. Map points are weather stations. Hot days ≥90 °F, freezing days ≤32 °F. Work hours checked across 2027.",
+                "Аренда — историческая медиана с коммунальными расходами, не цена объявления. Доля поездок на работу среди работающих вне дома не определяет удобство транспорта. На карте отмечены города GeoNames. Жара от 32,2 °C, мороз до 0 °C. График проверяется на всех датах 2027 года.",
+                "Rent is a historical median including utilities, not a listing price. Commute shares among on-site workers do not measure transport quality. Map points are GeoNames cities. Hot days ≥90 °F, freezing days ≤32 °F. Work hours checked across 2027.",
             )
         )
         st.markdown(
             "[ACS 2020–2024](https://api.census.gov/data/2024/acs/acs5/groups/B25031.html) · [NOAA 1991–2020](https://www.ncei.noaa.gov/access/us-climate-normals/index.html) · [US Atlas](https://github.com/topojson/us-atlas)"
         )
+        st.markdown("[ACS · B03002](https://censusreporter.org/tables/B03002/) · [B04006](https://censusreporter.org/tables/B04006/) · [B05002](https://censusreporter.org/tables/B05002/) · [FEC 2024](https://www.fec.gov/documents/5645/2024presgeresults.xlsx)")
+        st.caption(t("ACS 2020–2024 · латиноамериканское происхождение выделено отдельно от семи остальных групп. Происхождение по самоописанию может быть множественным. Выборы — голоса в штате за президента в 2024 году.",
+                     "ACS 2020–2024 · Hispanic origin is separate from seven non-Hispanic groups. Multiple ancestries are possible. Election results are statewide presidential votes in 2024."))
+        st.caption(t("Образ жизни · фрагменты Wikipedia и Wikivoyage на английском, CC BY-SA 4.0. Снегопады известны для 90 городов. Для PM2.5 учитываются станции в пределах 50 км.",
+                     "Lifestyle · English Wikipedia and Wikivoyage excerpts, CC BY-SA 4.0. Snowfall covers 90 cities. PM2.5 stations within 50 km only."))
+        st.download_button(t("Скачать данные о происхождении", "Download ancestry estimates"),
+                           (ROOT/"data/ancestry.csv").read_bytes(), "ancestry.csv")
         st.download_button(
             t("Скачать данные", "Download data"),
-            (ROOT / "data/cities.csv").read_bytes(),
+            pd.DataFrame.from_dict(db, orient="index").rename_axis("place_id").to_csv().encode("utf-8-sig"),
             "cities.csv",
             "text/csv",
         )
@@ -398,14 +438,17 @@ with right:
         + (
             t("Предыдущие условия", "Previous criteria")
             if s.status in ("ask", "failed")
-            else t(f"Подходят {len(ids)} из 50", f"{len(ids)} of 50 match")
+            else t(f"Сравнение · {len(s.focus)}", f"Comparing {len(s.focus)}") if comparing
+            else t(f"Подходят {len(ids)} из {len(db)}", f"{len(ids)} of {len(db)} match")
         )
         + "</small></div>"
     )
+    if s.current or comparing:
+        explain_selection(t, db, r)
     view = st.segmented_control(
         t("Вид", "View"),
-        ["map", "compare", "all"],
-        default="map",
+        ["map", "compare"] if comparing else ["map", "compare", "all"],
+        default="compare" if comparing else "map",
         format_func={
             "map": t("Карта", "Map"),
             "compare": t("Сравнение", "Compare"),
@@ -446,8 +489,8 @@ with right:
             draw_map(t, db, r, s.focus)
             st.caption(
                 t(
-                    "Точки метеостанций NOAA · наведите для подробностей",
-                    "NOAA weather stations · hover for details",
+                    "Города GeoNames · наведите для подробностей",
+                    "GeoNames cities · hover for details",
                 )
             )
         if ids and len(s.focus) < 2:
@@ -478,6 +521,8 @@ with right:
                     if f != "rent" and f in c
                 )
                 main = t.number(row["score"], 1) + " / 100" if ranked else price
+                if any(w["feature"]=="national_park_km" for w in p["preferences"]+p["bounds"]):
+                    more = escape(c["nearest_park"]) + (t(" (остров Мауи)", " (Maui)") if c["park_code"] == "HALE" else "") + " · " + t.number(c["national_park_km"],1) + t(" км"," km") + "<br>" + more
                 if p["interests"]:
                     detail = " · ".join(escape(CARDS[k][f][t.lang]) for f in p["interests"])
                     more = detail + ("<br>" + more if more else "")
@@ -491,12 +536,12 @@ with right:
                 ):
                     for k in ids[:3]:
                         st.markdown("#### " + name(k))
-                        city_guide(t, db, k)
+                        city_guide(t, db, k, p["interests"])
             if p["beach"]:
                 st.caption(
                     t(
-                        "Источники по пляжам · данные есть для 15 из 50 городов",
-                        "Beach sources · data for 15 of 50 cities",
+                        "Источники по пляжам · данные есть для 17 из 157 городов",
+                        "Beach sources · data for 17 of 157 cities",
                     )
                 )
                 st.markdown(" · ".join(f"[{BEACHES[k][1]}]({BEACHES[k][2]})" for k in ids[:5]))
@@ -513,7 +558,7 @@ with right:
                 t("Город", "City"), order, format_func=name, key="why" + str(s.revision)
             )
             row = r["rows"][choice]
-            city_guide(t, db, choice)
+            city_guide(t, db, choice, p["interests"])
             if choice in BEACHES:
                 st.markdown(f"[{BEACHES[choice][1]}]({BEACHES[choice][2]})")
             for reason in row["violations"]:
@@ -527,9 +572,10 @@ with right:
             if row["times"]:
                 st.caption(t("Начало работы с примерами дат", "Work starts · sample dates"))
                 st.write("  ·  ".join(f"{h} ({d})" for h, d in row["times"].items()))
+            community_overview(t, db, [choice])
             fact_table(t, db, r, [choice])
     elif view == "compare":
-        chosen = st.multiselect(
+        chosen = s.focus if comparing else st.multiselect(
             t("От двух до четырёх городов", "Two to four cities"),
             city_ids,
             default=s.focus if len(s.focus) > 1 else ids[:3],
@@ -538,6 +584,7 @@ with right:
             key="cmp" + str(s.revision),
         )
         if len(chosen) >= 2:
+            community_overview(t, db, chosen)
             fact_table(t, db, r, chosen)
     else:
         fact_table(t, db, r, ids + sorted(r["excluded"], key=name))

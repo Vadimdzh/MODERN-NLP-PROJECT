@@ -301,9 +301,10 @@
       "en": "musicals and theatre premieres"
     },
     "nature": {
-      "place": "Central Park",
-      "ru": "зелёный парк среди высоток",
-      "en": "green park among skyscrapers"
+      "place": "Pelham Bay Park",
+      "ru": "лесные тропы и побережье в Бронксе, в черте города",
+      "en": "woodland trails and shoreline in the Bronx, inside the city",
+      "url": "https://www.nycgovparks.org/parks/pelham-bay-park"
     }
   },
   "3702140": {
@@ -855,6 +856,2118 @@
       "place": "Saguaro National Park",
       "ru": "за городом пустыня с гигантскими кактусами",
       "en": "giant desert cacti outside town"
+    }
+  },
+  "3916000": {
+    "atmosphere": {
+      "place": "The Arcade (Cleveland)",
+      "ru": "историческая торговая галерея под стеклянной крышей",
+      "en": "historic shopping arcade under a glass roof"
+    },
+    "social": {
+      "place": "Rock and Roll Hall of Fame",
+      "ru": "музей рок-музыки и выставки",
+      "en": "rock music museum and exhibitions"
+    },
+    "nature": {
+      "place": "Cleveland Metroparks",
+      "ru": "лесные тропы и долины рек",
+      "en": "wooded trails and river valleys"
+    }
+  },
+  "5553000": {
+    "atmosphere": {
+      "place": "Historic Third Ward, Milwaukee",
+      "ru": "старые склады и кирпичные фасады",
+      "en": "historic warehouses and brick facades"
+    },
+    "social": {
+      "place": "Summerfest",
+      "ru": "фестиваль живой музыки у озера",
+      "en": "live music festival on the lake"
+    },
+    "nature": {
+      "place": "Lake Michigan",
+      "ru": "берег озера и песчаные пляжи",
+      "en": "lakefront and sandy beaches"
+    }
+  },
+  "3611000": {
+    "atmosphere": {
+      "place": "Buffalo City Hall",
+      "ru": "высотная архитектура ар-деко",
+      "en": "art deco skyscraper"
+    },
+    "social": {
+      "place": "Shea's Performing Arts Center",
+      "ru": "театр и гастрольные мюзиклы",
+      "en": "theatre and touring musicals"
+    },
+    "nature": {
+      "place": "Niagara Falls",
+      "ru": "за городом водопады на реке Ниагара",
+      "en": "waterfalls on the Niagara River outside town"
+    }
+  },
+  "3137000": {
+    "atmosphere": {
+      "place": "Old Market (Omaha, Nebraska)",
+      "ru": "мощеные улицы и старые кирпичные здания",
+      "en": "cobbled streets and historic brick buildings"
+    },
+    "social": {
+      "place": "College World Series",
+      "ru": "студенческий бейсбол и спортивные события",
+      "en": "college baseball and sporting events"
+    },
+    "nature": {
+      "place": "Fontenelle Forest",
+      "ru": "за городом лесные тропы вдоль Миссури",
+      "en": "forest trails near the Missouri River outside town"
+    }
+  },
+  "3663000": {
+    "atmosphere": {
+      "place": "Eastman Museum",
+      "ru": "исторический особняк и сады",
+      "en": "historic mansion and gardens"
+    },
+    "social": {
+      "place": "Rochester International Jazz Festival",
+      "ru": "джазовые концерты и музыкальный фестиваль",
+      "en": "jazz concerts and music festival"
+    },
+    "nature": {
+      "place": "High Falls (Rochester, New York)",
+      "ru": "водопад в черте города",
+      "en": "urban waterfall"
+    }
+  },
+  "1921000": {
+    "atmosphere": {
+      "place": "Iowa State Capitol",
+      "ru": "исторический капитолий с золотым куполом",
+      "en": "historic capitol with a golden dome"
+    },
+    "social": {
+      "place": "Iowa State Fair",
+      "ru": "ярмарка с концертами и выставками",
+      "en": "state fair with concerts and exhibitions"
+    },
+    "nature": {
+      "place": "Gray's Lake Park",
+      "ru": "прогулочная тропа у озера",
+      "en": "lakeside walking trail"
+    }
+  },
+  "3128000": {
+    "atmosphere": {
+      "place": "Nebraska State Capitol",
+      "ru": "башня капитолия с мозаиками",
+      "en": "capitol tower and mosaics"
+    },
+    "social": {
+      "place": "Memorial Stadium (Lincoln)",
+      "ru": "матчи студенческого американского футбола",
+      "en": "college football games"
+    },
+    "nature": {
+      "place": "Pioneers Park Nature Center",
+      "ru": "луга прерии и прогулочные тропы",
+      "en": "prairie grasslands and walking trails"
+    }
+  },
+  "2079000": {
+    "atmosphere": {
+      "place": "Old Cowtown Museum",
+      "ru": "исторические деревянные постройки и улицы",
+      "en": "historic wooden buildings and streets"
+    },
+    "social": {
+      "place": "Wichita Riverfest",
+      "ru": "городской фестиваль и музыка у реки",
+      "en": "city festival and music by the river",
+      "url": "https://wichitariverfest.com/"
+    },
+    "nature": {
+      "place": "Botanica, The Wichita Gardens",
+      "ru": "цветочные сады и прогулочные дорожки",
+      "en": "flower gardens and walking paths"
+    }
+  },
+  "4748000": {
+    "atmosphere": {
+      "place": "Victorian Village, Memphis",
+      "ru": "викторианские особняки и старинные дома",
+      "en": "Victorian mansions and historic homes"
+    },
+    "social": {
+      "place": "Beale Street",
+      "ru": "блюзовые клубы и живая музыка",
+      "en": "blues clubs and live music"
+    },
+    "nature": {
+      "place": "Shelby Farms",
+      "ru": "парк с озерами и веломаршрутами",
+      "en": "park with lakes and cycling trails"
+    }
+  },
+  "4075000": {
+    "atmosphere": {
+      "place": "Boston Avenue Methodist Church",
+      "ru": "церковь в стиле ар-деко",
+      "en": "art deco church"
+    },
+    "social": {
+      "place": "Cain's Ballroom",
+      "ru": "танцевальный зал и концерты",
+      "en": "dance hall and live concerts"
+    },
+    "nature": {
+      "place": "Gathering Place (Tulsa)",
+      "ru": "парк и сады на берегу реки Арканзас",
+      "en": "park and gardens by the Arkansas River",
+      "url": "https://www.gatheringplace.org/"
+    }
+  },
+  "3451000": {
+    "atmosphere": {
+      "place": "Newark, NJ",
+      "url": "https://en.wikipedia.org/wiki/Newark,_New_Jersey",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Newark, NJ",
+      "url": "https://en.wikipedia.org/wiki/Newark,_New_Jersey",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Newark, NJ",
+      "url": "https://en.wikipedia.org/wiki/Newark,_New_Jersey",
+      "ru": "парки и леса, водоёмы и побережье, рельеф и ландшафты",
+      "en": "parks and forests, lakes and rivers, landscapes"
+    }
+  },
+  "0137000": {
+    "atmosphere": {
+      "place": "Huntsville, AL",
+      "url": "https://en.wikivoyage.org/wiki/Huntsville_(Alabama)",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Huntsville, AL",
+      "url": "https://en.wikipedia.org/wiki/Huntsville,_Alabama",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Huntsville, AL",
+      "url": "https://en.wikipedia.org/wiki/Huntsville,_Alabama",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0541000": {
+    "atmosphere": {
+      "place": "Little Rock, AR",
+      "url": "https://en.wikivoyage.org/wiki/Little_Rock",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Little Rock, AR",
+      "url": "https://en.wikipedia.org/wiki/Little_Rock,_Arkansas",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Little Rock, AR",
+      "url": "https://en.wikipedia.org/wiki/Little_Rock,_Arkansas",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "4659020": {
+    "atmosphere": {
+      "place": "Sioux Falls, SD",
+      "url": "https://en.wikivoyage.org/wiki/Sioux_Falls",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Sioux Falls, SD",
+      "url": "https://en.wikipedia.org/wiki/Sioux_Falls,_South_Dakota",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Sioux Falls, SD",
+      "url": "https://en.wikivoyage.org/wiki/Sioux_Falls",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "2270000": {
+    "atmosphere": {
+      "place": "Shreveport, LA",
+      "url": "https://en.wikipedia.org/wiki/Shreveport,_Louisiana",
+      "ru": "архитектура, улицы и площади, городские кварталы",
+      "en": "architecture, streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Shreveport, LA",
+      "url": "https://en.wikipedia.org/wiki/Shreveport,_Louisiana",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Shreveport, LA",
+      "url": "https://en.wikivoyage.org/wiki/Shreveport",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "2836000": {
+    "atmosphere": {
+      "place": "Jackson, MS",
+      "url": "https://en.wikipedia.org/wiki/Jackson,_Mississippi",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Jackson, MS",
+      "url": "https://en.wikipedia.org/wiki/Jackson,_Mississippi",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Jackson, MS",
+      "url": "https://en.wikipedia.org/wiki/Jackson,_Mississippi",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0908000": {
+    "atmosphere": {
+      "place": "Bridgeport, CT",
+      "url": "https://en.wikipedia.org/wiki/Bridgeport,_Connecticut",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Bridgeport, CT",
+      "url": "https://en.wikipedia.org/wiki/Bridgeport,_Connecticut",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Bridgeport, CT",
+      "url": "https://en.wikipedia.org/wiki/Bridgeport,_Connecticut",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "3825700": {
+    "atmosphere": {
+      "place": "Fargo, ND",
+      "url": "https://en.wikipedia.org/wiki/Fargo,_North_Dakota",
+      "ru": "архитектура, исторические кварталы, городские кварталы",
+      "en": "architecture, historic districts, neighborhoods"
+    },
+    "social": {
+      "place": "Fargo, ND",
+      "url": "https://en.wikipedia.org/wiki/Fargo,_North_Dakota",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Fargo, ND",
+      "url": "https://en.wikipedia.org/wiki/Fargo,_North_Dakota",
+      "ru": "парки и леса, водоёмы и побережье, рельеф и ландшафты",
+      "en": "parks and forests, lakes and rivers, landscapes"
+    }
+  },
+  "3006550": {
+    "atmosphere": {
+      "place": "Billings, MT",
+      "url": "https://en.wikipedia.org/wiki/Billings,_Montana",
+      "ru": "архитектура, исторические кварталы, городские кварталы",
+      "en": "architecture, historic districts, neighborhoods"
+    },
+    "social": {
+      "place": "Billings, MT",
+      "url": "https://en.wikipedia.org/wiki/Billings,_Montana",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Billings, MT",
+      "url": "https://en.wikipedia.org/wiki/Billings,_Montana",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "3345140": {
+    "atmosphere": {
+      "place": "Manchester, NH",
+      "url": "https://en.wikipedia.org/wiki/Manchester,_New_Hampshire",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Manchester, NH",
+      "url": "https://en.wikivoyage.org/wiki/Manchester_(New_Hampshire)",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Manchester, NH",
+      "url": "https://en.wikipedia.org/wiki/Manchester,_New_Hampshire",
+      "ru": "парки и леса, водоёмы и побережье, рельеф и ландшафты",
+      "en": "parks and forests, lakes and rivers, landscapes"
+    }
+  },
+  "5613900": {
+    "atmosphere": {
+      "place": "Cheyenne, WY",
+      "url": "https://en.wikivoyage.org/wiki/Cheyenne",
+      "ru": "архитектура, исторические кварталы, городские кварталы",
+      "en": "architecture, historic districts, neighborhoods"
+    },
+    "social": {
+      "place": "Cheyenne, WY",
+      "url": "https://en.wikivoyage.org/wiki/Cheyenne",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Cheyenne, WY",
+      "url": "https://en.wikipedia.org/wiki/Cheyenne,_Wyoming",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "5439460": {
+    "atmosphere": {
+      "place": "Huntington, WV",
+      "url": "https://en.wikipedia.org/wiki/Huntington,_West_Virginia",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Huntington, WV",
+      "url": "https://en.wikipedia.org/wiki/Huntington,_West_Virginia",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Huntington, WV",
+      "url": "https://en.wikivoyage.org/wiki/Huntington_(West_Virginia)",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "4055000": {
+    "atmosphere": {
+      "place": "Oklahoma City, OK",
+      "url": "https://en.wikipedia.org/wiki/Oklahoma_City,_Oklahoma",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Oklahoma City, OK",
+      "url": "https://en.wikipedia.org/wiki/Oklahoma_City,_Oklahoma",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Oklahoma City, OK",
+      "url": "https://en.wikipedia.org/wiki/Oklahoma_City,_Oklahoma",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "4824000": {
+    "atmosphere": {
+      "place": "El Paso, TX",
+      "url": "https://en.wikipedia.org/wiki/El_Paso,_Texas",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "El Paso, TX",
+      "url": "https://en.wikipedia.org/wiki/El_Paso,_Texas",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "El Paso, TX",
+      "url": "https://en.wikipedia.org/wiki/El_Paso,_Texas",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0627000": {
+    "atmosphere": {
+      "place": "Fresno, CA",
+      "url": "https://en.wikipedia.org/wiki/Fresno,_California",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Fresno, CA",
+      "url": "https://en.wikipedia.org/wiki/Fresno,_California",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Fresno, CA",
+      "url": "https://en.wikipedia.org/wiki/Fresno,_California",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0446000": {
+    "atmosphere": {
+      "place": "Mesa, AZ",
+      "url": "https://en.wikivoyage.org/wiki/Mesa",
+      "ru": "улицы и площади, городские кварталы",
+      "en": "streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Mesa, AZ",
+      "url": "https://en.wikivoyage.org/wiki/Mesa",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Mesa, AZ",
+      "url": "https://en.wikivoyage.org/wiki/Mesa",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0643000": {
+    "atmosphere": {
+      "place": "Long Beach, CA",
+      "url": "https://en.wikivoyage.org/wiki/Long_Beach",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Long Beach, CA",
+      "url": "https://en.wikipedia.org/wiki/Long_Beach,_California",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Long Beach, CA",
+      "url": "https://en.wikipedia.org/wiki/Long_Beach,_California",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "5182000": {
+    "atmosphere": {
+      "place": "Virginia Beach, VA",
+      "url": "https://en.wikipedia.org/wiki/Virginia_Beach,_Virginia",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Virginia Beach, VA",
+      "url": "https://en.wikipedia.org/wiki/Virginia_Beach,_Virginia",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Virginia Beach, VA",
+      "url": "https://en.wikivoyage.org/wiki/Virginia_Beach",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0653000": {
+    "atmosphere": {
+      "place": "Oakland, CA",
+      "url": "https://en.wikivoyage.org/wiki/Oakland",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Oakland, CA",
+      "url": "https://en.wikipedia.org/wiki/Oakland,_California",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Oakland, CA",
+      "url": "https://en.wikivoyage.org/wiki/Oakland",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0603526": {
+    "atmosphere": {
+      "place": "Bakersfield, CA",
+      "url": "https://en.wikivoyage.org/wiki/Bakersfield",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Bakersfield, CA",
+      "url": "https://en.wikipedia.org/wiki/Bakersfield,_California",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Bakersfield, CA",
+      "url": "https://en.wikivoyage.org/wiki/Bakersfield",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "4804000": {
+    "atmosphere": {
+      "place": "Arlington, TX",
+      "url": "https://en.wikipedia.org/wiki/Arlington,_Texas",
+      "ru": "улицы и площади, городские кварталы",
+      "en": "streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Arlington, TX",
+      "url": "https://en.wikipedia.org/wiki/Arlington,_Texas",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Arlington, TX",
+      "url": "https://en.wikipedia.org/wiki/Arlington,_Texas",
+      "ru": "парки и леса, водоёмы и побережье, рельеф и ландшафты",
+      "en": "parks and forests, lakes and rivers, landscapes"
+    }
+  },
+  "0804000": {
+    "atmosphere": {
+      "place": "Aurora, CO",
+      "url": "https://en.wikipedia.org/wiki/Aurora,_Colorado",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Aurora, CO",
+      "url": "https://en.wikipedia.org/wiki/Aurora,_Colorado",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Aurora, CO",
+      "url": "https://en.wikipedia.org/wiki/Aurora,_Colorado",
+      "ru": "походы и велопрогулки, парки и леса, рельеф и ландшафты",
+      "en": "hiking and cycling, parks and forests, landscapes"
+    }
+  },
+  "0602000": {
+    "atmosphere": {
+      "place": "Anaheim, CA",
+      "url": "https://en.wikipedia.org/wiki/Anaheim,_California",
+      "ru": "исторические кварталы, улицы и площади, городские кварталы",
+      "en": "historic districts, streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Anaheim, CA",
+      "url": "https://en.wikivoyage.org/wiki/Anaheim",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Anaheim, CA",
+      "url": "https://en.wikipedia.org/wiki/Anaheim,_California",
+      "ru": "парки и леса, водоёмы и побережье, рельеф и ландшафты",
+      "en": "parks and forests, lakes and rivers, landscapes"
+    }
+  },
+  "0675000": {
+    "atmosphere": {
+      "place": "Stockton, CA",
+      "url": "https://en.wikipedia.org/wiki/Stockton,_California",
+      "ru": "архитектура, улицы и площади, городские кварталы",
+      "en": "architecture, streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Stockton, CA",
+      "url": "https://en.wikipedia.org/wiki/Stockton,_California",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Stockton, CA",
+      "url": "https://en.wikivoyage.org/wiki/Stockton_(California)",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "4817000": {
+    "atmosphere": {
+      "place": "Corpus Christi, TX",
+      "url": "https://en.wikipedia.org/wiki/Corpus_Christi,_Texas",
+      "ru": "архитектура, улицы и площади, городские кварталы",
+      "en": "architecture, streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Corpus Christi, TX",
+      "url": "https://en.wikivoyage.org/wiki/Corpus_Christi",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Corpus Christi, TX",
+      "url": "https://en.wikipedia.org/wiki/Corpus_Christi,_Texas",
+      "ru": "парки и леса, водоёмы и побережье",
+      "en": "parks and forests, lakes and rivers"
+    }
+  },
+  "3231900": {
+    "atmosphere": {
+      "place": "Henderson, NV",
+      "url": "https://en.wikipedia.org/wiki/Henderson,_Nevada",
+      "ru": "улицы и площади, городские кварталы",
+      "en": "streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Henderson, NV",
+      "url": "https://en.wikipedia.org/wiki/Henderson,_Nevada",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Henderson, NV",
+      "url": "https://en.wikipedia.org/wiki/Henderson,_Nevada",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0662000": {
+    "atmosphere": {
+      "place": "Riverside, CA",
+      "url": "https://en.wikipedia.org/wiki/Riverside,_California",
+      "ru": "архитектура, улицы и площади, городские кварталы",
+      "en": "architecture, streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Riverside, CA",
+      "url": "https://en.wikipedia.org/wiki/Riverside,_California",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Riverside, CA",
+      "url": "https://en.wikivoyage.org/wiki/Riverside",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0669000": {
+    "atmosphere": {
+      "place": "Santa Ana, CA",
+      "url": "https://en.wikivoyage.org/wiki/Santa_Ana_(California)",
+      "ru": "архитектура, улицы и площади, городские кварталы",
+      "en": "architecture, streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Santa Ana, CA",
+      "url": "https://en.wikipedia.org/wiki/Santa_Ana,_California",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Santa Ana, CA",
+      "url": "https://en.wikivoyage.org/wiki/Santa_Ana_(California)",
+      "ru": "парки и леса, водоёмы и побережье, рельеф и ландшафты",
+      "en": "parks and forests, lakes and rivers, landscapes"
+    }
+  },
+  "3915000": {
+    "atmosphere": {
+      "place": "Cincinnati, OH",
+      "url": "https://en.wikivoyage.org/wiki/Cincinnati",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Cincinnati, OH",
+      "url": "https://en.wikipedia.org/wiki/Cincinnati,_Ohio",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Cincinnati, OH",
+      "url": "https://en.wikivoyage.org/wiki/Cincinnati",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0636770": {
+    "atmosphere": {
+      "place": "Irvine, CA",
+      "url": "https://en.wikipedia.org/wiki/Irvine,_California",
+      "ru": "архитектура, улицы и площади, городские кварталы",
+      "en": "architecture, streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Irvine, CA",
+      "url": "https://en.wikivoyage.org/wiki/Irvine",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Irvine, CA",
+      "url": "https://en.wikivoyage.org/wiki/Irvine",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "3436000": {
+    "atmosphere": {
+      "place": "Jersey City, NJ",
+      "url": "https://en.wikivoyage.org/wiki/Jersey_City",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Jersey City, NJ",
+      "url": "https://en.wikipedia.org/wiki/Jersey_City,_New_Jersey",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Jersey City, NJ",
+      "url": "https://en.wikivoyage.org/wiki/Jersey_City",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "4858016": {
+    "atmosphere": {
+      "place": "Plano, TX",
+      "url": "https://en.wikipedia.org/wiki/Plano,_Texas",
+      "ru": "улицы и площади, городские кварталы",
+      "en": "streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Plano, TX",
+      "url": "https://en.wikipedia.org/wiki/Plano,_Texas",
+      "ru": "музыка и ночная жизнь, культура и искусство, кухня и рынки",
+      "en": "music and nightlife, arts and culture, food and markets"
+    },
+    "nature": {
+      "place": "Plano, TX",
+      "url": "https://en.wikivoyage.org/wiki/Plano",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "3719000": {
+    "atmosphere": {
+      "place": "Durham, NC",
+      "url": "https://en.wikivoyage.org/wiki/Durham_(North_Carolina)",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Durham, NC",
+      "url": "https://en.wikipedia.org/wiki/Durham,_North_Carolina",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Durham, NC",
+      "url": "https://en.wikivoyage.org/wiki/Durham_(North_Carolina)",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0412000": {
+    "atmosphere": {
+      "place": "Chandler, AZ",
+      "url": "https://en.wikipedia.org/wiki/Chandler,_Arizona",
+      "ru": "исторические кварталы, улицы и площади, городские кварталы",
+      "en": "historic districts, streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Chandler, AZ",
+      "url": "https://en.wikivoyage.org/wiki/Chandler_(Arizona)",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Chandler, AZ",
+      "url": "https://en.wikipedia.org/wiki/Chandler,_Arizona",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0613392": {
+    "atmosphere": {
+      "place": "Chula Vista, CA",
+      "url": "https://en.wikipedia.org/wiki/Chula_Vista,_California",
+      "ru": "улицы и площади, городские кварталы",
+      "en": "streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Chula Vista, CA",
+      "url": "https://en.wikivoyage.org/wiki/Chula_Vista",
+      "ru": "достопримечательности, культура и искусство, кухня и рынки",
+      "en": "attractions, arts and culture, food and markets"
+    },
+    "nature": {
+      "place": "Chula Vista, CA",
+      "url": "https://en.wikipedia.org/wiki/Chula_Vista,_California",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "3977000": {
+    "atmosphere": {
+      "place": "Toledo, OH",
+      "url": "https://en.wikivoyage.org/wiki/Toledo_(Ohio)",
+      "ru": "архитектура, исторические кварталы, городские кварталы",
+      "en": "architecture, historic districts, neighborhoods"
+    },
+    "social": {
+      "place": "Toledo, OH",
+      "url": "https://en.wikipedia.org/wiki/Toledo,_Ohio",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Toledo, OH",
+      "url": "https://en.wikivoyage.org/wiki/Toledo_(Ohio)",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0427400": {
+    "atmosphere": {
+      "place": "Gilbert, AZ",
+      "url": "https://en.wikipedia.org/wiki/Gilbert,_Arizona",
+      "ru": "архитектура",
+      "en": "architecture"
+    },
+    "social": {
+      "place": "Gilbert, AZ",
+      "url": "https://en.wikivoyage.org/wiki/Gilbert",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Gilbert, AZ",
+      "url": "https://en.wikipedia.org/wiki/Gilbert,_Arizona",
+      "ru": "парки и леса, водоёмы и побережье, рельеф и ландшафты",
+      "en": "parks and forests, lakes and rivers, landscapes"
+    }
+  },
+  "3260600": {
+    "atmosphere": {
+      "place": "Reno, NV",
+      "url": "https://en.wikivoyage.org/wiki/Reno",
+      "ru": "архитектура, улицы и площади, городские кварталы",
+      "en": "architecture, streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Reno, NV",
+      "url": "https://en.wikipedia.org/wiki/Reno,_Nevada",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Reno, NV",
+      "url": "https://en.wikivoyage.org/wiki/Reno",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "1825000": {
+    "atmosphere": {
+      "place": "Fort Wayne, IN",
+      "url": "https://en.wikipedia.org/wiki/Fort_Wayne,_Indiana",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Fort Wayne, IN",
+      "url": "https://en.wikivoyage.org/wiki/Fort_Wayne",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Fort Wayne, IN",
+      "url": "https://en.wikipedia.org/wiki/Fort_Wayne,_Indiana",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "3251800": {
+    "atmosphere": {
+      "place": "North Las Vegas, NV",
+      "url": "https://en.wikipedia.org/wiki/North_Las_Vegas,_Nevada",
+      "ru": "городские кварталы",
+      "en": "neighborhoods"
+    },
+    "social": {
+      "place": "North Las Vegas, NV",
+      "url": "https://en.wikivoyage.org/wiki/North_Las_Vegas",
+      "ru": "музыка и ночная жизнь, достопримечательности, кухня и рынки",
+      "en": "music and nightlife, attractions, food and markets"
+    },
+    "nature": {
+      "place": "North Las Vegas, NV",
+      "url": "https://en.wikipedia.org/wiki/North_Las_Vegas,_Nevada",
+      "ru": "походы и велопрогулки, парки и леса, рельеф и ландшафты",
+      "en": "hiking and cycling, parks and forests, landscapes"
+    }
+  },
+  "1263000": {
+    "atmosphere": {
+      "place": "St. Petersburg, FL",
+      "url": "https://en.wikipedia.org/wiki/St._Petersburg,_Florida",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "St. Petersburg, FL",
+      "url": "https://en.wikipedia.org/wiki/St._Petersburg,_Florida",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "St. Petersburg, FL",
+      "url": "https://en.wikipedia.org/wiki/St._Petersburg,_Florida",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "4845000": {
+    "atmosphere": {
+      "place": "Lubbock, TX",
+      "url": "https://en.wikivoyage.org/wiki/Lubbock",
+      "ru": "архитектура, улицы и площади, городские кварталы",
+      "en": "architecture, streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Lubbock, TX",
+      "url": "https://en.wikipedia.org/wiki/Lubbock,_Texas",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Lubbock, TX",
+      "url": "https://en.wikipedia.org/wiki/Lubbock,_Texas",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "4837000": {
+    "atmosphere": {
+      "place": "Irving, TX",
+      "url": "https://en.wikipedia.org/wiki/Irving,_Texas",
+      "ru": "улицы и площади, городские кварталы",
+      "en": "streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Irving, TX",
+      "url": "https://en.wikivoyage.org/wiki/Irving",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Irving, TX",
+      "url": "https://en.wikivoyage.org/wiki/Irving",
+      "ru": "походы и велопрогулки, водоёмы и побережье, рельеф и ландшафты",
+      "en": "hiking and cycling, lakes and rivers, landscapes"
+    }
+  },
+  "3775000": {
+    "atmosphere": {
+      "place": "Winston-Salem, NC",
+      "url": "https://en.wikipedia.org/wiki/Winston-Salem,_North_Carolina",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Winston-Salem, NC",
+      "url": "https://en.wikipedia.org/wiki/Winston-Salem,_North_Carolina",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Winston-Salem, NC",
+      "url": "https://en.wikipedia.org/wiki/Winston-Salem,_North_Carolina",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "5116000": {
+    "atmosphere": {
+      "place": "Chesapeake, VA",
+      "url": "https://en.wikipedia.org/wiki/Chesapeake,_Virginia",
+      "ru": "улицы и площади, городские кварталы",
+      "en": "streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Chesapeake, VA",
+      "url": "https://en.wikivoyage.org/wiki/Chesapeake",
+      "ru": "культура и искусство, спорт и мероприятия",
+      "en": "arts and culture, sports and events"
+    },
+    "nature": {
+      "place": "Chesapeake, VA",
+      "url": "https://en.wikipedia.org/wiki/Chesapeake,_Virginia",
+      "ru": "парки и леса, водоёмы и побережье",
+      "en": "parks and forests, lakes and rivers"
+    }
+  },
+  "0427820": {
+    "atmosphere": {
+      "place": "Glendale, AZ",
+      "url": "https://en.wikipedia.org/wiki/Glendale,_Arizona",
+      "ru": "городские кварталы",
+      "en": "neighborhoods"
+    },
+    "social": {
+      "place": "Glendale, AZ",
+      "url": "https://en.wikipedia.org/wiki/Glendale,_Arizona",
+      "ru": "музыка и ночная жизнь, достопримечательности, кухня и рынки",
+      "en": "music and nightlife, attractions, food and markets"
+    },
+    "nature": {
+      "place": "Glendale, AZ",
+      "url": "https://en.wikivoyage.org/wiki/Glendale_(Arizona)",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "4829000": {
+    "atmosphere": {
+      "place": "Garland, TX",
+      "url": "https://en.wikivoyage.org/wiki/Garland_(Texas)",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Garland, TX",
+      "url": "https://en.wikipedia.org/wiki/Garland,_Texas",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Garland, TX",
+      "url": "https://en.wikivoyage.org/wiki/Garland_(Texas)",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0465000": {
+    "atmosphere": {
+      "place": "Scottsdale, AZ",
+      "url": "https://en.wikivoyage.org/wiki/Scottsdale_(Arizona)",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Scottsdale, AZ",
+      "url": "https://en.wikipedia.org/wiki/Scottsdale,_Arizona",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Scottsdale, AZ",
+      "url": "https://en.wikipedia.org/wiki/Scottsdale,_Arizona",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "5157000": {
+    "atmosphere": {
+      "place": "Norfolk, VA",
+      "url": "https://en.wikivoyage.org/wiki/Norfolk_(Virginia)",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Norfolk, VA",
+      "url": "https://en.wikipedia.org/wiki/Norfolk,_Virginia",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Norfolk, VA",
+      "url": "https://en.wikipedia.org/wiki/Norfolk,_Virginia",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0669088": {
+    "atmosphere": {
+      "place": "Santa Clarita, CA",
+      "url": "https://en.wikipedia.org/wiki/Santa_Clarita,_California",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Santa Clarita, CA",
+      "url": "https://en.wikipedia.org/wiki/Santa_Clarita,_California",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Santa Clarita, CA",
+      "url": "https://en.wikipedia.org/wiki/Santa_Clarita,_California",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0626000": {
+    "atmosphere": {
+      "place": "Fremont, CA",
+      "url": "https://en.wikivoyage.org/wiki/Fremont",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Fremont, CA",
+      "url": "https://en.wikivoyage.org/wiki/Fremont",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Fremont, CA",
+      "url": "https://en.wikivoyage.org/wiki/Fremont",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "1230000": {
+    "atmosphere": {
+      "place": "Hialeah, FL",
+      "url": "https://en.wikipedia.org/wiki/Hialeah,_Florida",
+      "ru": "исторические кварталы, улицы и площади, городские кварталы",
+      "en": "historic districts, streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Hialeah, FL",
+      "url": "https://en.wikipedia.org/wiki/Hialeah,_Florida",
+      "ru": "музыка и ночная жизнь, достопримечательности, кухня и рынки",
+      "en": "music and nightlife, attractions, food and markets"
+    },
+    "nature": {
+      "place": "Hialeah, FL",
+      "url": "https://en.wikipedia.org/wiki/Hialeah,_Florida",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0665000": {
+    "atmosphere": {
+      "place": "San Bernardino, CA",
+      "url": "https://en.wikivoyage.org/wiki/San_Bernardino",
+      "ru": "улицы и площади, городские кварталы",
+      "en": "streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "San Bernardino, CA",
+      "url": "https://en.wikipedia.org/wiki/San_Bernardino,_California",
+      "ru": "достопримечательности, культура и искусство, кухня и рынки",
+      "en": "attractions, arts and culture, food and markets"
+    },
+    "nature": {
+      "place": "San Bernardino, CA",
+      "url": "https://en.wikipedia.org/wiki/San_Bernardino,_California",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "5370000": {
+    "atmosphere": {
+      "place": "Tacoma, WA",
+      "url": "https://en.wikipedia.org/wiki/Tacoma,_Washington",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Tacoma, WA",
+      "url": "https://en.wikipedia.org/wiki/Tacoma,_Washington",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Tacoma, WA",
+      "url": "https://en.wikipedia.org/wiki/Tacoma,_Washington",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0648354": {
+    "atmosphere": {
+      "place": "Modesto, CA",
+      "url": "https://en.wikipedia.org/wiki/Modesto,_California",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Modesto, CA",
+      "url": "https://en.wikipedia.org/wiki/Modesto,_California",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Modesto, CA",
+      "url": "https://en.wikipedia.org/wiki/Modesto,_California",
+      "ru": "парки и леса, водоёмы и побережье, рельеф и ландшафты",
+      "en": "parks and forests, lakes and rivers, landscapes"
+    }
+  },
+  "3684000": {
+    "atmosphere": {
+      "place": "Yonkers, NY",
+      "url": "https://en.wikipedia.org/wiki/Yonkers,_New_York",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Yonkers, NY",
+      "url": "https://en.wikivoyage.org/wiki/Yonkers",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Yonkers, NY",
+      "url": "https://en.wikivoyage.org/wiki/Yonkers",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0649270": {
+    "atmosphere": {
+      "place": "Moreno Valley, CA",
+      "url": "https://en.wikivoyage.org/wiki/Moreno_Valley",
+      "ru": "недостаточно описаний",
+      "en": "insufficient descriptions"
+    },
+    "social": {
+      "place": "Moreno Valley, CA",
+      "url": "https://en.wikipedia.org/wiki/Moreno_Valley,_California",
+      "ru": "достопримечательности, культура и искусство, университеты и технологии",
+      "en": "attractions, arts and culture, campus and technology"
+    },
+    "nature": {
+      "place": "Moreno Valley, CA",
+      "url": "https://en.wikipedia.org/wiki/Moreno_Valley,_California",
+      "ru": "походы и велопрогулки, рельеф и ландшафты",
+      "en": "hiking and cycling, landscapes"
+    }
+  },
+  "3722920": {
+    "atmosphere": {
+      "place": "Fayetteville, NC",
+      "url": "https://en.wikivoyage.org/wiki/Fayetteville_(North_Carolina)",
+      "ru": "архитектура, исторические кварталы, городские кварталы",
+      "en": "architecture, historic districts, neighborhoods"
+    },
+    "social": {
+      "place": "Fayetteville, NC",
+      "url": "https://en.wikivoyage.org/wiki/Fayetteville_(North_Carolina)",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Fayetteville, NC",
+      "url": "https://en.wikivoyage.org/wiki/Fayetteville_(North_Carolina)",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0624680": {
+    "atmosphere": {
+      "place": "Fontana, CA",
+      "url": "https://en.wikipedia.org/wiki/Fontana,_California",
+      "ru": "архитектура, улицы и площади, городские кварталы",
+      "en": "architecture, streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Fontana, CA",
+      "url": "https://en.wikipedia.org/wiki/Fontana,_California",
+      "ru": "музыка и ночная жизнь, культура и искусство, спорт и мероприятия",
+      "en": "music and nightlife, arts and culture, sports and events"
+    },
+    "nature": {
+      "place": "Fontana, CA",
+      "url": "https://en.wikipedia.org/wiki/Fontana,_California",
+      "ru": "походы и велопрогулки, парки и леса, рельеф и ландшафты",
+      "en": "hiking and cycling, parks and forests, landscapes"
+    }
+  },
+  "0150000": {
+    "atmosphere": {
+      "place": "Mobile, AL",
+      "url": "https://en.wikipedia.org/wiki/Mobile,_Alabama",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Mobile, AL",
+      "url": "https://en.wikipedia.org/wiki/Mobile,_Alabama",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Mobile, AL",
+      "url": "https://en.wikipedia.org/wiki/Mobile,_Alabama",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0654652": {
+    "atmosphere": {
+      "place": "Oxnard, CA",
+      "url": "https://en.wikipedia.org/wiki/Oxnard,_California",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Oxnard, CA",
+      "url": "https://en.wikivoyage.org/wiki/Oxnard",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Oxnard, CA",
+      "url": "https://en.wikivoyage.org/wiki/Oxnard",
+      "ru": "парки и леса, водоёмы и побережье, рельеф и ландшафты",
+      "en": "parks and forests, lakes and rivers, landscapes"
+    }
+  },
+  "0107000": {
+    "atmosphere": {
+      "place": "Birmingham, AL",
+      "url": "https://en.wikipedia.org/wiki/Birmingham,_Alabama",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Birmingham, AL",
+      "url": "https://en.wikipedia.org/wiki/Birmingham,_Alabama",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Birmingham, AL",
+      "url": "https://en.wikivoyage.org/wiki/Birmingham_(Alabama)",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0151000": {
+    "atmosphere": {
+      "place": "Montgomery, AL",
+      "url": "https://en.wikipedia.org/wiki/Montgomery,_Alabama",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Montgomery, AL",
+      "url": "https://en.wikipedia.org/wiki/Montgomery,_Alabama",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Montgomery, AL",
+      "url": "https://en.wikipedia.org/wiki/Montgomery,_Alabama",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "4827684": {
+    "atmosphere": {
+      "place": "Frisco, TX",
+      "url": "https://en.wikipedia.org/wiki/Frisco,_Texas",
+      "ru": "архитектура, улицы и площади, городские кварталы",
+      "en": "architecture, streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Frisco, TX",
+      "url": "https://en.wikipedia.org/wiki/Frisco,_Texas",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Frisco, TX",
+      "url": "https://en.wikipedia.org/wiki/Frisco,_Texas",
+      "ru": "парки и леса, рельеф и ландшафты",
+      "en": "parks and forests, landscapes"
+    }
+  },
+  "4803000": {
+    "atmosphere": {
+      "place": "Amarillo, TX",
+      "url": "https://en.wikivoyage.org/wiki/Amarillo",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Amarillo, TX",
+      "url": "https://en.wikipedia.org/wiki/Amarillo,_Texas",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Amarillo, TX",
+      "url": "https://en.wikivoyage.org/wiki/Amarillo",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "2634000": {
+    "atmosphere": {
+      "place": "Grand Rapids, MI",
+      "url": "https://en.wikipedia.org/wiki/Grand_Rapids,_Michigan",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Grand Rapids, MI",
+      "url": "https://en.wikipedia.org/wiki/Grand_Rapids,_Michigan",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Grand Rapids, MI",
+      "url": "https://en.wikipedia.org/wiki/Grand_Rapids,_Michigan",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0636000": {
+    "atmosphere": {
+      "place": "Huntington Beach, CA",
+      "url": "https://en.wikipedia.org/wiki/Huntington_Beach,_California",
+      "ru": "улицы и площади, городские кварталы",
+      "en": "streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Huntington Beach, CA",
+      "url": "https://en.wikipedia.org/wiki/Huntington_Beach,_California",
+      "ru": "музыка и ночная жизнь, культура и искусство, кухня и рынки",
+      "en": "music and nightlife, arts and culture, food and markets"
+    },
+    "nature": {
+      "place": "Huntington Beach, CA",
+      "url": "https://en.wikipedia.org/wiki/Huntington_Beach,_California",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "2053775": {
+    "atmosphere": {
+      "place": "Overland Park, KS",
+      "url": "https://en.wikipedia.org/wiki/Overland_Park,_Kansas",
+      "ru": "исторические кварталы, улицы и площади, городские кварталы",
+      "en": "historic districts, streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Overland Park, KS",
+      "url": "https://en.wikivoyage.org/wiki/Overland_Park",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Overland Park, KS",
+      "url": "https://en.wikipedia.org/wiki/Overland_Park,_Kansas",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "1270600": {
+    "atmosphere": {
+      "place": "Tallahassee, FL",
+      "url": "https://en.wikipedia.org/wiki/Tallahassee,_Florida",
+      "ru": "архитектура, городские кварталы",
+      "en": "architecture, neighborhoods"
+    },
+    "social": {
+      "place": "Tallahassee, FL",
+      "url": "https://en.wikipedia.org/wiki/Tallahassee,_Florida",
+      "ru": "музыка и ночная жизнь, культура и искусство, спорт и мероприятия",
+      "en": "music and nightlife, arts and culture, sports and events"
+    },
+    "nature": {
+      "place": "Tallahassee, FL",
+      "url": "https://en.wikipedia.org/wiki/Tallahassee,_Florida",
+      "ru": "парки и леса, водоёмы и побережье, рельеф и ландшафты",
+      "en": "parks and forests, lakes and rivers, landscapes"
+    }
+  },
+  "4830464": {
+    "atmosphere": {
+      "place": "Grand Prairie, TX",
+      "url": "https://en.wikipedia.org/wiki/Grand_Prairie",
+      "ru": "недостаточно описаний",
+      "en": "insufficient descriptions"
+    },
+    "social": {
+      "place": "Grand Prairie, TX",
+      "url": "https://en.wikipedia.org/wiki/Grand_Prairie",
+      "ru": "недостаточно описаний",
+      "en": "insufficient descriptions"
+    },
+    "nature": {
+      "place": "Grand Prairie, TX",
+      "url": "https://en.wikipedia.org/wiki/Grand_Prairie",
+      "ru": "водоёмы и побережье, рельеф и ландшафты",
+      "en": "lakes and rivers, landscapes"
+    }
+  },
+  "4845744": {
+    "atmosphere": {
+      "place": "McKinney, TX",
+      "url": "https://en.wikipedia.org/wiki/McKinney,_Texas",
+      "ru": "исторические кварталы, улицы и площади, городские кварталы",
+      "en": "historic districts, streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "McKinney, TX",
+      "url": "https://en.wikipedia.org/wiki/McKinney,_Texas",
+      "ru": "достопримечательности, культура и искусство, кухня и рынки",
+      "en": "attractions, arts and culture, food and markets"
+    },
+    "nature": {
+      "place": "McKinney, TX",
+      "url": "https://en.wikipedia.org/wiki/McKinney,_Texas",
+      "ru": "походы и велопрогулки, парки и леса, рельеф и ландшафты",
+      "en": "hiking and cycling, parks and forests, landscapes"
+    }
+  },
+  "0454050": {
+    "atmosphere": {
+      "place": "Peoria, AZ",
+      "url": "https://en.wikipedia.org/wiki/Peoria,_Arizona",
+      "ru": "архитектура, исторические кварталы, городские кварталы",
+      "en": "architecture, historic districts, neighborhoods"
+    },
+    "social": {
+      "place": "Peoria, AZ",
+      "url": "https://en.wikipedia.org/wiki/Peoria,_Arizona",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Peoria, AZ",
+      "url": "https://en.wikipedia.org/wiki/Peoria,_Arizona",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "5374060": {
+    "atmosphere": {
+      "place": "Vancouver, WA",
+      "url": "https://en.wikipedia.org/wiki/Vancouver,_Washington",
+      "ru": "архитектура, улицы и площади, городские кварталы",
+      "en": "architecture, streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Vancouver, WA",
+      "url": "https://en.wikipedia.org/wiki/Vancouver,_Washington",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Vancouver, WA",
+      "url": "https://en.wikivoyage.org/wiki/Vancouver_(Washington)",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "4740000": {
+    "atmosphere": {
+      "place": "Knoxville, TN",
+      "url": "https://en.wikipedia.org/wiki/Knoxville,_Tennessee",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Knoxville, TN",
+      "url": "https://en.wikivoyage.org/wiki/Knoxville",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Knoxville, TN",
+      "url": "https://en.wikivoyage.org/wiki/Knoxville",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "3901000": {
+    "atmosphere": {
+      "place": "Akron, OH",
+      "url": "https://en.wikipedia.org/wiki/Akron,_Ohio",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Akron, OH",
+      "url": "https://en.wikipedia.org/wiki/Akron,_Ohio",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Akron, OH",
+      "url": "https://en.wikipedia.org/wiki/Akron,_Ohio",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "4810768": {
+    "atmosphere": {
+      "place": "Brownsville, TX",
+      "url": "https://en.wikipedia.org/wiki/Brownsville,_Texas",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Brownsville, TX",
+      "url": "https://en.wikipedia.org/wiki/Brownsville,_Texas",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Brownsville, TX",
+      "url": "https://en.wikipedia.org/wiki/Brownsville,_Texas",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "5156000": {
+    "atmosphere": {
+      "place": "Newport News, VA",
+      "url": "https://en.wikipedia.org/wiki/Newport_News,_Virginia",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Newport News, VA",
+      "url": "https://en.wikipedia.org/wiki/Newport_News,_Virginia",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Newport News, VA",
+      "url": "https://en.wikipedia.org/wiki/Newport_News,_Virginia",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "1224000": {
+    "atmosphere": {
+      "place": "Fort Lauderdale, FL",
+      "url": "https://en.wikivoyage.org/wiki/Fort_Lauderdale",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Fort Lauderdale, FL",
+      "url": "https://en.wikipedia.org/wiki/Fort_Lauderdale,_Florida",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Fort Lauderdale, FL",
+      "url": "https://en.wikivoyage.org/wiki/Fort_Lauderdale",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0473000": {
+    "atmosphere": {
+      "place": "Tempe, AZ",
+      "url": "https://en.wikivoyage.org/wiki/Tempe",
+      "ru": "архитектура, улицы и площади, городские кварталы",
+      "en": "architecture, streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Tempe, AZ",
+      "url": "https://en.wikipedia.org/wiki/Tempe,_Arizona",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Tempe, AZ",
+      "url": "https://en.wikipedia.org/wiki/Tempe,_Arizona",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0670098": {
+    "atmosphere": {
+      "place": "Santa Rosa, CA",
+      "url": "https://en.wikipedia.org/wiki/Santa_Rosa,_California",
+      "ru": "архитектура, улицы и площади, городские кварталы",
+      "en": "architecture, streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Santa Rosa, CA",
+      "url": "https://en.wikipedia.org/wiki/Santa_Rosa,_California",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Santa Rosa, CA",
+      "url": "https://en.wikivoyage.org/wiki/Santa_Rosa_(California)",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0622020": {
+    "atmosphere": {
+      "place": "Elk Grove, CA",
+      "url": "https://en.wikipedia.org/wiki/Elk_Grove,_California",
+      "ru": "улицы и площади, городские кварталы",
+      "en": "streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Elk Grove, CA",
+      "url": "https://en.wikivoyage.org/wiki/Elk_Grove",
+      "ru": "достопримечательности, культура и искусство, кухня и рынки",
+      "en": "attractions, arts and culture, food and markets"
+    },
+    "nature": {
+      "place": "Elk Grove, CA",
+      "url": "https://en.wikipedia.org/wiki/Elk_Grove,_California",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "4164900": {
+    "atmosphere": {
+      "place": "Salem, OR",
+      "url": "https://en.wikivoyage.org/wiki/Salem_(Oregon)",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Salem, OR",
+      "url": "https://en.wikipedia.org/wiki/Salem,_Oregon",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Salem, OR",
+      "url": "https://en.wikipedia.org/wiki/Salem,_Oregon",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0653896": {
+    "atmosphere": {
+      "place": "Ontario, CA",
+      "url": "https://en.wikipedia.org/wiki/Ontario,_California",
+      "ru": "улицы и площади, городские кварталы",
+      "en": "streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Ontario, CA",
+      "url": "https://en.wikipedia.org/wiki/Ontario,_California",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Ontario, CA",
+      "url": "https://en.wikipedia.org/wiki/Ontario,_California",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "3710740": {
+    "atmosphere": {
+      "place": "Cary, NC",
+      "url": "https://en.wikipedia.org/wiki/Cary,_North_Carolina",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Cary, NC",
+      "url": "https://en.wikipedia.org/wiki/Cary,_North_Carolina",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Cary, NC",
+      "url": "https://en.wikivoyage.org/wiki/Cary",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0659451": {
+    "atmosphere": {
+      "place": "Rancho Cucamonga, CA",
+      "url": "https://en.wikipedia.org/wiki/Rancho_Cucamonga,_California",
+      "ru": "улицы и площади, городские кварталы",
+      "en": "streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Rancho Cucamonga, CA",
+      "url": "https://en.wikivoyage.org/wiki/Rancho_Cucamonga",
+      "ru": "музыка и ночная жизнь, культура и искусство, кухня и рынки",
+      "en": "music and nightlife, arts and culture, food and markets"
+    },
+    "nature": {
+      "place": "Rancho Cucamonga, CA",
+      "url": "https://en.wikivoyage.org/wiki/Rancho_Cucamonga",
+      "ru": "походы и велопрогулки, парки и леса, рельеф и ландшафты",
+      "en": "hiking and cycling, parks and forests, landscapes"
+    }
+  },
+  "0653322": {
+    "atmosphere": {
+      "place": "Oceanside, CA",
+      "url": "https://en.wikivoyage.org/wiki/Oceanside",
+      "ru": "архитектура, городские кварталы",
+      "en": "architecture, neighborhoods"
+    },
+    "social": {
+      "place": "Oceanside, CA",
+      "url": "https://en.wikivoyage.org/wiki/Oceanside",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Oceanside, CA",
+      "url": "https://en.wikivoyage.org/wiki/Oceanside",
+      "ru": "походы и велопрогулки, водоёмы и побережье",
+      "en": "hiking and cycling, lakes and rivers"
+    }
+  },
+  "0640130": {
+    "atmosphere": {
+      "place": "Lancaster, CA",
+      "url": "https://en.wikipedia.org/wiki/Lancaster,_California",
+      "ru": "архитектура, улицы и площади, городские кварталы",
+      "en": "architecture, streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Lancaster, CA",
+      "url": "https://en.wikipedia.org/wiki/Lancaster,_California",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Lancaster, CA",
+      "url": "https://en.wikipedia.org/wiki/Lancaster,_California",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0629000": {
+    "atmosphere": {
+      "place": "Garden Grove, CA",
+      "url": "https://en.wikipedia.org/wiki/Garden_Grove,_California",
+      "ru": "улицы и площади, городские кварталы",
+      "en": "streets and squares, neighborhoods"
+    },
+    "social": {
+      "place": "Garden Grove, CA",
+      "url": "https://en.wikipedia.org/wiki/Garden_Grove,_California",
+      "ru": "музыка и ночная жизнь, культура и искусство, кухня и рынки",
+      "en": "music and nightlife, arts and culture, food and markets"
+    },
+    "nature": {
+      "place": "Garden Grove, CA",
+      "url": "https://en.wikivoyage.org/wiki/Garden_Grove",
+      "ru": "парки и леса, водоёмы и побережье, рельеф и ландшафты",
+      "en": "parks and forests, lakes and rivers, landscapes"
+    }
+  },
+  "1255775": {
+    "atmosphere": {
+      "place": "Pembroke Pines, FL",
+      "url": "https://en.wikipedia.org/wiki/Pembroke_Pines,_Florida",
+      "ru": "улицы и площади",
+      "en": "streets and squares"
+    },
+    "social": {
+      "place": "Pembroke Pines, FL",
+      "url": "https://en.wikipedia.org/wiki/Pembroke_Pines,_Florida",
+      "ru": "культура и искусство",
+      "en": "arts and culture"
+    },
+    "nature": {
+      "place": "Pembroke Pines, FL",
+      "url": "https://en.wikipedia.org/wiki/Pembroke_Pines,_Florida",
+      "ru": "парки и леса",
+      "en": "parks and forests"
+    }
+  },
+  "0827425": {
+    "atmosphere": {
+      "place": "Fort Collins, CO",
+      "url": "https://en.wikivoyage.org/wiki/Fort_Collins",
+      "ru": "архитектура, исторические кварталы, улицы и площади",
+      "en": "architecture, historic districts, streets and squares"
+    },
+    "social": {
+      "place": "Fort Collins, CO",
+      "url": "https://en.wikipedia.org/wiki/Fort_Collins,_Colorado",
+      "ru": "музыка и ночная жизнь, достопримечательности, культура и искусство",
+      "en": "music and nightlife, attractions, arts and culture"
+    },
+    "nature": {
+      "place": "Fort Collins, CO",
+      "url": "https://en.wikivoyage.org/wiki/Fort_Collins",
+      "ru": "походы и велопрогулки, парки и леса, водоёмы и побережье",
+      "en": "hiking and cycling, parks and forests, lakes and rivers"
+    }
+  },
+  "0203000": {
+    "atmosphere": {
+      "place": "Downtown Anchorage",
+      "url": "https://en.wikivoyage.org/wiki/Anchorage",
+      "ru": "исторический центр у воды",
+      "en": "historic downtown by the waterfront"
+    },
+    "social": {
+      "place": "Anchorage Chamber Music Festival",
+      "url": "https://en.wikipedia.org/wiki/Anchorage,_Alaska",
+      "ru": "летние концерты камерной музыки",
+      "en": "summer chamber music concerts"
+    },
+    "nature": {
+      "place": "Chugach State Park",
+      "url": "https://en.wikivoyage.org/wiki/Anchorage",
+      "ru": "горные тропы и подъём на Флэттоп",
+      "en": "mountain trails and hikes up Flattop Mountain"
+    }
+  },
+  "0224230": {
+    "atmosphere": {
+      "place": "Golden Heart Park",
+      "url": "https://en.wikivoyage.org/wiki/Fairbanks",
+      "ru": "парк в центре города",
+      "en": "park in the downtown district"
+    },
+    "social": {
+      "place": "World Ice Art Championships",
+      "url": "https://en.wikivoyage.org/wiki/Fairbanks",
+      "ru": "соревнования по ледовой скульптуре",
+      "en": "ice carving competitions"
+    },
+    "nature": {
+      "place": "Chena River",
+      "url": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska",
+      "ru": "река Чена в долине Танана",
+      "en": "the Chena River in the Tanana Valley"
+    }
+  },
+  "0236400": {
+    "atmosphere": {
+      "place": "Mendenhall Valley",
+      "url": "https://en.wikivoyage.org/wiki/Juneau",
+      "ru": "жилые кварталы долины у ледника",
+      "en": "residential neighborhoods in a glacial valley"
+    },
+    "social": {
+      "place": "Perseverance Theatre",
+      "url": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+      "ru": "спектакли профессионального театра",
+      "en": "professional theater productions"
+    },
+    "nature": {
+      "place": "Mendenhall Glacier",
+      "url": "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+      "ru": "ледник Менденхолл и горы ледового поля Джуно",
+      "en": "glacier scenery in the mountains of the Juneau Icefield"
+    }
+  },
+  "1571550": {
+    "atmosphere": {
+      "place": "Kapiolani Boulevard",
+      "url": "https://en.wikivoyage.org/wiki/Honolulu",
+      "ru": "широкий бульвар с деревьями",
+      "en": "tree-lined city boulevard"
+    },
+    "social": {
+      "place": "Hawaii Theatre",
+      "url": "https://en.wikipedia.org/wiki/Honolulu,_Hawaii",
+      "ru": "концерты и музыкальные выступления",
+      "en": "concerts and live music"
+    },
+    "nature": {
+      "place": "Ala Moana Beach Park",
+      "url": "https://en.wikivoyage.org/wiki/Honolulu",
+      "ru": "парк у океана, пляж и маршруты для пробежек",
+      "en": "oceanfront beach park and jogging routes"
+    }
+  },
+  "1514650": {
+    "atmosphere": {
+      "place": "Liliʻuokalani Gardens",
+      "url": "https://en.wikivoyage.org/wiki/Hilo",
+      "ru": "сады и пешеходный мост к островку",
+      "en": "gardens and a footbridge to a small island"
+    },
+    "social": {
+      "place": "Merrie Monarch Festival",
+      "url": "https://en.wikipedia.org/wiki/Hilo,_Hawaii",
+      "ru": "фестиваль гавайского танца хула",
+      "en": "Hawaiian hula festival"
+    },
+    "nature": {
+      "place": "Boiling Pots",
+      "url": "https://en.wikivoyage.org/wiki/Hilo",
+      "ru": "речные пороги и пешие тропы",
+      "en": "river rapids and hiking trails"
+    }
+  },
+  "1077580": {
+    "atmosphere": {
+      "place": "Baynard Boulevard",
+      "url": "https://en.wikipedia.org/wiki/Wilmington,_Delaware",
+      "ru": "исторический квартал",
+      "en": "historic district"
+    },
+    "social": {
+      "place": "Riverfront Blues Festival",
+      "url": "https://en.wikipedia.org/wiki/Wilmington,_Delaware",
+      "ru": "блюз на набережной",
+      "en": "blues by the waterfront"
+    },
+    "nature": {
+      "place": "Wilmington State Parks",
+      "url": "https://en.wikipedia.org/wiki/Wilmington,_Delaware",
+      "ru": "парки вдоль реки Брендивайн",
+      "en": "parks along Brandywine Creek"
+    }
+  },
+  "2146027": {
+    "atmosphere": {
+      "place": "Gratz Park",
+      "url": "https://en.wikipedia.org/wiki/Lexington,_Kentucky",
+      "ru": "исторический квартал вокруг парка",
+      "en": "historic neighborhood around the park"
+    },
+    "social": {
+      "place": "Festival of the Bluegrass",
+      "url": "https://en.wikipedia.org/wiki/Lexington,_Kentucky",
+      "ru": "фестиваль музыки блюграсс",
+      "en": "bluegrass music festival"
+    },
+    "nature": {
+      "place": "Coldstream Park",
+      "url": "https://en.wikivoyage.org/wiki/Lexington_(Kentucky)",
+      "ru": "парк с выходом на прогулочную тропу",
+      "en": "park with a trailhead"
     }
   }
 }

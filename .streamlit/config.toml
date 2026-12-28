@@ -12,7 +12,7 @@ baseRadius="medium"
 headless=true
 address="127.0.0.1"
 port=8502
-fileWatcherType="none"
+fileWatcherType="poll"
 
 [browser]
 gatherUsageStats=false

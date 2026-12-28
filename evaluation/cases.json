@@ -16,7 +16,7 @@
     "expected": {
       "beds": 2,
       "cap": 1800,
-      "sort": "+bike_pct"
+      "sort": "+bike_network"
     }
   },
   {
@@ -96,7 +96,7 @@
     "expected": {
       "beds": 1,
       "cap": 1300,
-      "sort": "+bike_pct"
+      "sort": "+bike_network"
     }
   },
   {
@@ -161,8 +161,8 @@
   },
   {
     "id": "C1",
-    "ru": "Сравни Сиэтл, Бостон и Остин",
-    "en": "Compare Seattle, Boston and Austin",
+    "ru": "Сравни Сиэтл, Бостон и Остин (Техас)",
+    "en": "Compare Seattle, Boston and Austin, TX",
     "expected": {
       "compare": [
         "Seattle, WA",
@@ -278,22 +278,22 @@
   },
   {
     "id": "E5",
-    "ru": "Две спальни до $900",
-    "en": "Two bedrooms for up to $900",
+    "ru": "Две спальни до $750",
+    "en": "Two bedrooms for up to $750",
     "expected": {
       "beds": 2,
-      "cap": 900,
-      "empty": 1043
+      "cap": 750,
+      "empty": 751
     }
   },
   {
     "id": "E6",
-    "ru": "Одна спальня, строго дешевле $802",
-    "en": "One bedroom under $802",
+    "ru": "Одна спальня, строго дешевле $392",
+    "en": "One bedroom under $392",
     "expected": {
       "beds": 1,
-      "cap": 801,
-      "empty": 802
+      "cap": 391,
+      "empty": 392
     }
   },
   {
@@ -306,8 +306,8 @@
   },
   {
     "id": "E8",
-    "ru": "Похожий на Остин, но не решил по каким критериям",
-    "en": "Like Austin, undecided on the criteria",
+    "ru": "Похожий на Остин (Техас), но не решил по каким критериям",
+    "en": "Like Austin, TX, undecided on the criteria",
     "expected": {
       "ask": "preserve"
     }

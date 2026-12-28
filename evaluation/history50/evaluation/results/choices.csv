@@ -1,0 +1,1531 @@
+﻿profile,beds,cap,coast,goal,beach,bike,weight,ideal,leader_hit,robust_hit,none_ask,none_hit,none_ndcg,previous_ask,previous_hit,previous_ndcg,first_ask,first_hit,first_ndcg,adaptive_ask,adaptive_hit,adaptive_ndcg
+1,1,1400,,jan_f,,bike_network,equal,0477000 0455000 4123850,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,cycling,1,1.0
+1,1,1400,,jan_f,,bike_network,bike,2743000 4260000 4967000,0,0,,0,0.0,priority,1,1.0,cycling,0,0.0,cycling,0,0.0
+1,1,1400,,jan_f,,bike_network,other,0477000 0455000 1235000,1,1,,1,0.946768,priority,1,1.0,cycling,1,0.946768,cycling,1,0.946768
+1,1,1400,,jan_f,,bike_pct,equal,4123850 5010675 0477000,1,1,,1,0.479091,priority,1,0.479091,cycling,1,1.0,cycling,1,1.0
+1,1,1400,,jan_f,,bike_pct,bike,5010675 4123850 5548000,0,0,,0,0.159697,priority,0,0.0,cycling,1,0.789596,cycling,1,0.789596
+1,1,1400,,jan_f,,bike_pct,other,0455000 0477000 4123850,1,1,,1,0.842828,priority,1,0.789596,cycling,0,0.266162,cycling,0,0.266162
+1,1,1400,,jan_f,,park_bike,equal,0477000 4123850 4967000,1,1,,1,0.90495,priority,1,0.90495,cycling,1,1.0,cycling,1,1.0
+1,1,1400,,jan_f,,park_bike,bike,0477000 2743000 4967000,1,1,,1,0.745253,priority,0,0.372626,cycling,1,0.798485,cycling,1,0.798485
+1,1,1400,,jan_f,,park_bike,other,0477000 0455000 1235000,1,1,,1,0.946768,priority,1,1.0,cycling,1,0.745253,cycling,1,0.745253
+2,1,1400,,transit_pct,,bike_network,equal,2743000 4260000 4967000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,cycling,1,1.0
+2,1,1400,,transit_pct,,bike_network,bike,2743000 4260000 2622000,1,1,,1,0.946768,priority,1,1.0,cycling,1,0.946768,cycling,1,0.946768
+2,1,1400,,transit_pct,,bike_network,other,4260000 2743000 2404000,1,1,,1,0.789596,priority,1,1.0,cycling,1,0.789596,cycling,1,0.789596
+2,1,1400,,transit_pct,,bike_pct,equal,5010675 4123850 4260000,0,1,,0,0.067172,priority,0,0.067172,cycling,1,1.0,cycling,1,1.0
+2,1,1400,,transit_pct,,bike_pct,bike,5010675 4123850 5548000,0,0,,0,0.0,priority,0,0.0,cycling,1,0.946768,cycling,1,0.946768
+2,1,1400,,transit_pct,,bike_pct,other,1714000 4260000 5010675,0,1,,0,0.201515,priority,0,0.319394,cycling,0,0.266162,cycling,0,0.266162
+2,1,1400,,transit_pct,,park_bike,equal,4260000 2743000 5548000,1,1,,1,0.789596,priority,1,0.789596,cycling,1,1.0,cycling,1,1.0
+2,1,1400,,transit_pct,,park_bike,bike,2743000 4260000 5548000,1,1,,1,0.946768,priority,1,0.946768,cycling,1,0.842828,cycling,1,0.842828
+2,1,1400,,transit_pct,,park_bike,other,4260000 2743000 2404000,1,1,,1,0.789596,priority,1,1.0,cycling,1,0.946768,cycling,1,0.946768
+3,1,1400,,walk_pct,,bike_network,equal,5010675 2743000 5548000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+3,1,1400,,walk_pct,,bike_network,bike,2743000 5010675 4260000,1,1,,1,0.789596,priority,1,1.0,cycling,1,0.789596,priority,1,1.0
+3,1,1400,,walk_pct,,bike_network,other,5010675 4261000 2743000,1,1,,1,0.812424,priority,1,1.0,cycling,1,0.812424,priority,1,1.0
+3,1,1400,,walk_pct,,bike_pct,equal,5010675 4123850 5548000,1,1,,1,0.798485,priority,1,0.798485,cycling,1,1.0,priority,1,0.798485
+3,1,1400,,walk_pct,,bike_pct,bike,5010675 4123850 5548000,1,1,,1,0.798485,priority,1,0.470202,cycling,1,1.0,priority,1,0.470202
+3,1,1400,,walk_pct,,bike_pct,other,5010675 4261000 5548000,1,1,,1,0.798485,priority,1,0.946768,cycling,1,0.798485,priority,1,0.946768
+3,1,1400,,walk_pct,,park_bike,equal,5010675 2743000 5548000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+3,1,1400,,walk_pct,,park_bike,bike,2743000 5010675 5548000,1,1,,1,0.842828,priority,1,0.946768,cycling,1,0.842828,priority,1,0.946768
+3,1,1400,,walk_pct,,park_bike,other,5010675 4261000 5548000,1,1,,1,0.798485,priority,1,0.946768,cycling,1,0.798485,priority,1,0.946768
+4,1,1400,,population,,bike_network,equal,2743000 4260000 2622000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,cycling,1,1.0
+4,1,1400,,population,,bike_network,bike,2743000 4260000 2622000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,cycling,1,1.0
+4,1,1400,,population,,bike_network,other,4260000 2743000 2622000,1,1,,1,0.842828,priority,1,1.0,cycling,1,0.842828,cycling,1,0.842828
+4,1,1400,,population,,bike_pct,equal,5010675 4123850 5548000,0,0,,0,0.0,priority,0,0.0,cycling,1,1.0,cycling,1,1.0
+4,1,1400,,population,,bike_pct,bike,5010675 4123850 5548000,0,0,,0,0.0,priority,0,0.0,cycling,1,1.0,cycling,1,1.0
+4,1,1400,,population,,bike_pct,other,1714000 5010675 4260000,0,0,,0,0.067172,priority,0,0.106465,cycling,0,0.319394,cycling,0,0.319394
+4,1,1400,,population,,park_bike,equal,2743000 4260000 5548000,1,1,,1,0.946768,priority,1,0.946768,cycling,1,1.0,cycling,1,1.0
+4,1,1400,,population,,park_bike,bike,2743000 5548000 4967000,1,1,,1,0.745253,priority,1,0.745253,cycling,1,0.90495,cycling,1,0.90495
+4,1,1400,,population,,park_bike,other,4260000 2743000 2622000,1,1,,1,0.842828,priority,1,1.0,cycling,1,0.789596,cycling,1,0.789596
+5,1,1400,,hot_days,,bike_network,equal,2743000 2622000 5548000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+5,1,1400,,hot_days,,bike_network,bike,2743000 2622000 5548000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+5,1,1400,,hot_days,,bike_network,other,2743000 5548000 2622000,1,1,,1,0.972121,,1,0.972121,cycling,1,0.972121,cycling,1,0.972121
+5,1,1400,,hot_days,,bike_pct,equal,5010675 4123850 5548000,0,1,,0,0.053232,,0,0.053232,cycling,1,1.0,cycling,1,1.0
+5,1,1400,,hot_days,,bike_pct,bike,5010675 4123850 5548000,0,1,,0,0.053232,,0,0.053232,cycling,1,1.0,cycling,1,1.0
+5,1,1400,,hot_days,,bike_pct,other,5010675 4123850 5548000,0,1,,0,0.053232,,0,0.053232,cycling,1,1.0,cycling,1,1.0
+5,1,1400,,hot_days,,park_bike,equal,2743000 5548000 2622000,1,1,,1,0.972121,,1,0.972121,cycling,1,1.0,cycling,1,1.0
+5,1,1400,,hot_days,,park_bike,bike,2743000 5548000 2622000,1,1,,1,0.972121,,1,0.972121,cycling,1,1.0,cycling,1,1.0
+5,1,1400,,hot_days,,park_bike,other,2743000 5548000 2622000,1,1,,1,0.972121,,1,0.972121,cycling,1,1.0,cycling,1,1.0
+6,1,1400,any,jan_f,any,bike_network,equal,1235000 2743000 5548000,1,1,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+6,1,1400,any,jan_f,any,bike_network,bike,2743000 5548000 5010675,0,1,,1,0.629899,priority,1,1.0,beach,1,0.629899,beach,1,0.629899
+6,1,1400,any,jan_f,any,bike_network,other,1235000 2743000 5548000,1,1,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+6,1,1400,any,jan_f,any,bike_pct,equal,5010675 1235000 5548000,1,1,,0,0.372626,priority,0,0.372626,beach,0,0.372626,beach,0,0.372626
+6,1,1400,any,jan_f,any,bike_pct,bike,5010675 5548000 2743000,0,1,,0,0.226869,priority,1,0.680606,beach,0,0.226869,beach,0,0.226869
+6,1,1400,any,jan_f,any,bike_pct,other,1235000 5010675 1714000,1,0,,1,0.745253,priority,1,0.745253,beach,1,0.745253,beach,1,0.745253
+6,1,1400,any,jan_f,any,park_bike,equal,2743000 5548000 1235000,1,1,,1,0.736364,priority,1,0.736364,beach,1,0.736364,beach,1,0.736364
+6,1,1400,any,jan_f,any,park_bike,bike,2743000 5548000 5010675,0,1,,1,0.629899,priority,1,1.0,beach,1,0.629899,beach,1,0.629899
+6,1,1400,any,jan_f,any,park_bike,other,1235000 5548000 2743000,1,1,,1,0.972121,priority,1,0.972121,beach,1,0.972121,beach,1,0.972121
+6,1,1400,any,jan_f,ocean,bike_network,equal,1235000,1,0,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+6,1,1400,any,jan_f,ocean,bike_network,bike,1235000,1,0,,1,1.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+6,1,1400,any,jan_f,ocean,bike_network,other,1235000,1,0,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+6,1,1400,any,jan_f,ocean,bike_pct,equal,1235000,1,0,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+6,1,1400,any,jan_f,ocean,bike_pct,bike,1235000,1,0,,1,1.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+6,1,1400,any,jan_f,ocean,bike_pct,other,1235000,1,0,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+6,1,1400,any,jan_f,ocean,park_bike,equal,1235000,1,0,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+6,1,1400,any,jan_f,ocean,park_bike,bike,1235000,1,0,,1,1.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+6,1,1400,any,jan_f,ocean,park_bike,other,1235000,1,0,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+6,1,1400,any,jan_f,lake,bike_network,equal,2743000 5548000 5010675,0,1,,1,0.629899,priority,1,0.629899,beach,1,1.0,beach,1,1.0
+6,1,1400,any,jan_f,lake,bike_network,bike,2743000 5548000 5010675,0,1,,1,0.629899,priority,1,1.0,beach,1,1.0,beach,1,1.0
+6,1,1400,any,jan_f,lake,bike_network,other,2743000 5548000 5010675,0,1,,1,0.629899,priority,1,0.629899,beach,1,1.0,beach,1,1.0
+6,1,1400,any,jan_f,lake,bike_pct,equal,5010675 5548000 1714000,0,1,,0,0.159697,priority,0,0.159697,beach,1,0.574141,beach,1,0.574141
+6,1,1400,any,jan_f,lake,bike_pct,bike,5010675 5548000 2743000,0,1,,0,0.226869,priority,1,0.680606,beach,1,0.680606,beach,1,0.680606
+6,1,1400,any,jan_f,lake,bike_pct,other,5010675 1714000 5548000,0,1,,0,0.053232,priority,0,0.053232,beach,1,0.439798,beach,1,0.439798
+6,1,1400,any,jan_f,lake,park_bike,equal,2743000 5548000 5010675,0,1,,1,0.629899,priority,1,0.629899,beach,1,1.0,beach,1,1.0
+6,1,1400,any,jan_f,lake,park_bike,bike,2743000 5548000 5010675,0,1,,1,0.629899,priority,1,1.0,beach,1,1.0,beach,1,1.0
+6,1,1400,any,jan_f,lake,park_bike,other,5548000 2743000 5010675,0,1,,1,0.574141,priority,1,0.574141,beach,1,0.842828,beach,1,0.842828
+7,1,1400,any,transit_pct,any,bike_network,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+7,1,1400,any,transit_pct,any,bike_network,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+7,1,1400,any,transit_pct,any,bike_network,other,2743000 1714000 5548000,1,1,,1,0.812424,,1,0.812424,beach,1,0.812424,beach,1,0.812424
+7,1,1400,any,transit_pct,any,bike_pct,equal,5010675 5548000 1714000,0,1,,1,0.574141,,1,0.574141,beach,1,0.574141,beach,1,0.574141
+7,1,1400,any,transit_pct,any,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,beach,1,0.680606,beach,1,0.680606
+7,1,1400,any,transit_pct,any,bike_pct,other,1714000 5010675 5548000,0,1,,0,0.226869,,0,0.226869,beach,0,0.226869,beach,0,0.226869
+7,1,1400,any,transit_pct,any,park_bike,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+7,1,1400,any,transit_pct,any,park_bike,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+7,1,1400,any,transit_pct,any,park_bike,other,2743000 1714000 5548000,1,1,,1,0.812424,,1,0.812424,beach,1,0.812424,beach,1,0.812424
+7,1,1400,any,transit_pct,ocean,bike_network,equal,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+7,1,1400,any,transit_pct,ocean,bike_network,bike,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+7,1,1400,any,transit_pct,ocean,bike_network,other,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+7,1,1400,any,transit_pct,ocean,bike_pct,equal,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+7,1,1400,any,transit_pct,ocean,bike_pct,bike,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+7,1,1400,any,transit_pct,ocean,bike_pct,other,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+7,1,1400,any,transit_pct,ocean,park_bike,equal,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+7,1,1400,any,transit_pct,ocean,park_bike,bike,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+7,1,1400,any,transit_pct,ocean,park_bike,other,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+7,1,1400,any,transit_pct,lake,bike_network,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+7,1,1400,any,transit_pct,lake,bike_network,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+7,1,1400,any,transit_pct,lake,bike_network,other,2743000 1714000 5548000,1,1,,1,0.812424,,1,0.812424,beach,1,0.812424,beach,1,0.812424
+7,1,1400,any,transit_pct,lake,bike_pct,equal,5010675 5548000 1714000,0,1,,1,0.574141,,1,0.574141,beach,1,0.574141,beach,1,0.574141
+7,1,1400,any,transit_pct,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,beach,1,0.680606,beach,1,0.680606
+7,1,1400,any,transit_pct,lake,bike_pct,other,1714000 5010675 5548000,0,1,,0,0.226869,,0,0.226869,beach,0,0.226869,beach,0,0.226869
+7,1,1400,any,transit_pct,lake,park_bike,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+7,1,1400,any,transit_pct,lake,park_bike,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+7,1,1400,any,transit_pct,lake,park_bike,other,2743000 1714000 5548000,1,1,,1,0.812424,,1,0.812424,beach,1,0.812424,beach,1,0.812424
+8,1,1400,any,walk_pct,any,bike_network,equal,5010675 2743000 5548000,1,1,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+8,1,1400,any,walk_pct,any,bike_network,bike,2743000 5010675 5548000,1,1,,1,0.842828,priority,1,1.0,beach,1,0.842828,beach,1,0.842828
+8,1,1400,any,walk_pct,any,bike_network,other,5010675 2743000 5548000,1,1,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+8,1,1400,any,walk_pct,any,bike_pct,equal,5010675 5548000 2743000,1,1,,1,0.972121,priority,1,0.972121,beach,1,0.972121,beach,1,0.972121
+8,1,1400,any,walk_pct,any,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.972121,priority,1,0.736364,beach,1,0.972121,beach,1,0.972121
+8,1,1400,any,walk_pct,any,bike_pct,other,5010675 5548000 2743000,1,1,,1,0.972121,priority,1,0.972121,beach,1,0.972121,beach,1,0.972121
+8,1,1400,any,walk_pct,any,park_bike,equal,5010675 2743000 5548000,1,1,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+8,1,1400,any,walk_pct,any,park_bike,bike,2743000 5010675 5548000,1,1,,1,0.842828,priority,1,1.0,beach,1,0.842828,beach,1,0.842828
+8,1,1400,any,walk_pct,any,park_bike,other,5010675 5548000 2743000,1,1,,1,0.972121,priority,1,0.972121,beach,1,0.972121,beach,1,0.972121
+8,1,1400,any,walk_pct,ocean,bike_network,equal,1235000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+8,1,1400,any,walk_pct,ocean,bike_network,bike,1235000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+8,1,1400,any,walk_pct,ocean,bike_network,other,1235000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+8,1,1400,any,walk_pct,ocean,bike_pct,equal,1235000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+8,1,1400,any,walk_pct,ocean,bike_pct,bike,1235000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+8,1,1400,any,walk_pct,ocean,bike_pct,other,1235000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+8,1,1400,any,walk_pct,ocean,park_bike,equal,1235000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+8,1,1400,any,walk_pct,ocean,park_bike,bike,1235000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+8,1,1400,any,walk_pct,ocean,park_bike,other,1235000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+8,1,1400,any,walk_pct,lake,bike_network,equal,5010675 2743000 5548000,1,1,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+8,1,1400,any,walk_pct,lake,bike_network,bike,2743000 5010675 5548000,1,1,,1,0.842828,priority,1,1.0,beach,1,0.842828,beach,1,0.842828
+8,1,1400,any,walk_pct,lake,bike_network,other,5010675 2743000 5548000,1,1,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+8,1,1400,any,walk_pct,lake,bike_pct,equal,5010675 5548000 2743000,1,1,,1,0.972121,priority,1,0.972121,beach,1,0.972121,beach,1,0.972121
+8,1,1400,any,walk_pct,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.972121,priority,1,0.736364,beach,1,0.972121,beach,1,0.972121
+8,1,1400,any,walk_pct,lake,bike_pct,other,5010675 5548000 2743000,1,1,,1,0.972121,priority,1,0.972121,beach,1,0.972121,beach,1,0.972121
+8,1,1400,any,walk_pct,lake,park_bike,equal,5010675 2743000 5548000,1,1,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+8,1,1400,any,walk_pct,lake,park_bike,bike,2743000 5010675 5548000,1,1,,1,0.842828,priority,1,1.0,beach,1,0.842828,beach,1,0.842828
+8,1,1400,any,walk_pct,lake,park_bike,other,5010675 5548000 2743000,1,1,,1,0.972121,priority,1,0.972121,beach,1,0.972121,beach,1,0.972121
+9,1,1400,any,population,any,bike_network,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+9,1,1400,any,population,any,bike_network,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+9,1,1400,any,population,any,bike_network,other,2743000 1714000 5548000,1,1,,1,0.812424,,1,0.812424,beach,1,0.812424,beach,1,0.812424
+9,1,1400,any,population,any,bike_pct,equal,5010675 5548000 1714000,0,1,,1,0.574141,,1,0.574141,beach,1,0.574141,beach,1,0.574141
+9,1,1400,any,population,any,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,beach,1,0.680606,beach,1,0.680606
+9,1,1400,any,population,any,bike_pct,other,1714000 5010675 5548000,0,1,,0,0.226869,,0,0.226869,beach,0,0.226869,beach,0,0.226869
+9,1,1400,any,population,any,park_bike,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+9,1,1400,any,population,any,park_bike,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+9,1,1400,any,population,any,park_bike,other,2743000 5548000 1714000,1,1,,1,0.946768,,1,0.946768,beach,1,0.946768,beach,1,0.946768
+9,1,1400,any,population,ocean,bike_network,equal,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+9,1,1400,any,population,ocean,bike_network,bike,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+9,1,1400,any,population,ocean,bike_network,other,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+9,1,1400,any,population,ocean,bike_pct,equal,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+9,1,1400,any,population,ocean,bike_pct,bike,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+9,1,1400,any,population,ocean,bike_pct,other,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+9,1,1400,any,population,ocean,park_bike,equal,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+9,1,1400,any,population,ocean,park_bike,bike,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+9,1,1400,any,population,ocean,park_bike,other,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+9,1,1400,any,population,lake,bike_network,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+9,1,1400,any,population,lake,bike_network,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+9,1,1400,any,population,lake,bike_network,other,2743000 1714000 5548000,1,1,,1,0.812424,,1,0.812424,beach,1,0.812424,beach,1,0.812424
+9,1,1400,any,population,lake,bike_pct,equal,5010675 5548000 1714000,0,1,,1,0.574141,,1,0.574141,beach,1,0.574141,beach,1,0.574141
+9,1,1400,any,population,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,beach,1,0.680606,beach,1,0.680606
+9,1,1400,any,population,lake,bike_pct,other,1714000 5010675 5548000,0,1,,0,0.226869,,0,0.226869,beach,0,0.226869,beach,0,0.226869
+9,1,1400,any,population,lake,park_bike,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+9,1,1400,any,population,lake,park_bike,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+9,1,1400,any,population,lake,park_bike,other,2743000 5548000 1714000,1,1,,1,0.946768,,1,0.946768,beach,1,0.946768,beach,1,0.946768
+10,1,1400,any,hot_days,any,bike_network,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+10,1,1400,any,hot_days,any,bike_network,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+10,1,1400,any,hot_days,any,bike_network,other,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+10,1,1400,any,hot_days,any,bike_pct,equal,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,beach,1,0.680606,beach,1,0.680606
+10,1,1400,any,hot_days,any,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,beach,1,0.680606,beach,1,0.680606
+10,1,1400,any,hot_days,any,bike_pct,other,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,beach,1,0.680606,beach,1,0.680606
+10,1,1400,any,hot_days,any,park_bike,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+10,1,1400,any,hot_days,any,park_bike,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+10,1,1400,any,hot_days,any,park_bike,other,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+10,1,1400,any,hot_days,ocean,bike_network,equal,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+10,1,1400,any,hot_days,ocean,bike_network,bike,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+10,1,1400,any,hot_days,ocean,bike_network,other,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+10,1,1400,any,hot_days,ocean,bike_pct,equal,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+10,1,1400,any,hot_days,ocean,bike_pct,bike,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+10,1,1400,any,hot_days,ocean,bike_pct,other,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+10,1,1400,any,hot_days,ocean,park_bike,equal,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+10,1,1400,any,hot_days,ocean,park_bike,bike,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+10,1,1400,any,hot_days,ocean,park_bike,other,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+10,1,1400,any,hot_days,lake,bike_network,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+10,1,1400,any,hot_days,lake,bike_network,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+10,1,1400,any,hot_days,lake,bike_network,other,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+10,1,1400,any,hot_days,lake,bike_pct,equal,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,beach,1,0.680606,beach,1,0.680606
+10,1,1400,any,hot_days,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,beach,1,0.680606,beach,1,0.680606
+10,1,1400,any,hot_days,lake,bike_pct,other,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,beach,1,0.680606,beach,1,0.680606
+10,1,1400,any,hot_days,lake,park_bike,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+10,1,1400,any,hot_days,lake,park_bike,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+10,1,1400,any,hot_days,lake,park_bike,other,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+16,1,1400,lake,jan_f,lake,bike_network,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+16,1,1400,lake,jan_f,lake,bike_network,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+16,1,1400,lake,jan_f,lake,bike_network,other,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+16,1,1400,lake,jan_f,lake,bike_pct,equal,5010675 5548000 1714000,0,1,,1,0.574141,,1,0.574141,cycling,1,1.0,cycling,1,1.0
+16,1,1400,lake,jan_f,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,0.946768,cycling,1,0.946768
+16,1,1400,lake,jan_f,lake,bike_pct,other,5010675 1714000 5548000,0,1,,1,0.439798,,1,0.439798,cycling,1,0.972121,cycling,1,0.972121
+16,1,1400,lake,jan_f,lake,park_bike,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+16,1,1400,lake,jan_f,lake,park_bike,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+16,1,1400,lake,jan_f,lake,park_bike,other,5548000 2743000 5010675,1,1,,1,0.842828,,1,0.842828,cycling,1,0.842828,cycling,1,0.842828
+17,1,1400,lake,transit_pct,lake,bike_network,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+17,1,1400,lake,transit_pct,lake,bike_network,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+17,1,1400,lake,transit_pct,lake,bike_network,other,2743000 1714000 5548000,1,1,,1,0.812424,,1,0.812424,cycling,1,0.812424,cycling,1,0.812424
+17,1,1400,lake,transit_pct,lake,bike_pct,equal,5010675 5548000 1714000,0,1,,1,0.574141,,1,0.574141,cycling,1,1.0,cycling,1,1.0
+17,1,1400,lake,transit_pct,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,0.946768,cycling,1,0.946768
+17,1,1400,lake,transit_pct,lake,bike_pct,other,1714000 5010675 5548000,0,1,,0,0.226869,,0,0.226869,cycling,1,0.759192,cycling,1,0.759192
+17,1,1400,lake,transit_pct,lake,park_bike,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+17,1,1400,lake,transit_pct,lake,park_bike,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+17,1,1400,lake,transit_pct,lake,park_bike,other,2743000 1714000 5548000,1,1,,1,0.812424,,1,0.812424,cycling,1,0.812424,cycling,1,0.812424
+18,1,1400,lake,walk_pct,lake,bike_network,equal,5010675 2743000 5548000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+18,1,1400,lake,walk_pct,lake,bike_network,bike,2743000 5010675 5548000,1,1,,1,0.842828,priority,1,1.0,cycling,1,0.842828,priority,1,1.0
+18,1,1400,lake,walk_pct,lake,bike_network,other,5010675 2743000 5548000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+18,1,1400,lake,walk_pct,lake,bike_pct,equal,5010675 5548000 2743000,1,1,,1,0.972121,priority,1,0.972121,cycling,1,1.0,priority,1,0.972121
+18,1,1400,lake,walk_pct,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.972121,priority,1,0.736364,cycling,1,1.0,priority,1,0.736364
+18,1,1400,lake,walk_pct,lake,bike_pct,other,5010675 5548000 2743000,1,1,,1,0.972121,priority,1,0.972121,cycling,1,1.0,priority,1,0.972121
+18,1,1400,lake,walk_pct,lake,park_bike,equal,5010675 2743000 5548000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+18,1,1400,lake,walk_pct,lake,park_bike,bike,2743000 5010675 5548000,1,1,,1,0.842828,priority,1,1.0,cycling,1,0.842828,priority,1,1.0
+18,1,1400,lake,walk_pct,lake,park_bike,other,5010675 5548000 2743000,1,1,,1,0.972121,priority,1,0.972121,cycling,1,0.972121,priority,1,0.972121
+19,1,1400,lake,population,lake,bike_network,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+19,1,1400,lake,population,lake,bike_network,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+19,1,1400,lake,population,lake,bike_network,other,2743000 1714000 5548000,1,1,,1,0.812424,,1,0.812424,cycling,1,0.812424,cycling,1,0.812424
+19,1,1400,lake,population,lake,bike_pct,equal,5010675 5548000 1714000,0,1,,1,0.574141,,1,0.574141,cycling,1,1.0,cycling,1,1.0
+19,1,1400,lake,population,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,0.946768,cycling,1,0.946768
+19,1,1400,lake,population,lake,bike_pct,other,1714000 5010675 5548000,0,1,,0,0.226869,,0,0.226869,cycling,1,0.759192,cycling,1,0.759192
+19,1,1400,lake,population,lake,park_bike,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+19,1,1400,lake,population,lake,park_bike,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+19,1,1400,lake,population,lake,park_bike,other,2743000 5548000 1714000,1,1,,1,0.946768,,1,0.946768,cycling,1,0.946768,cycling,1,0.946768
+20,1,1400,lake,hot_days,lake,bike_network,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+20,1,1400,lake,hot_days,lake,bike_network,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+20,1,1400,lake,hot_days,lake,bike_network,other,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+20,1,1400,lake,hot_days,lake,bike_pct,equal,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,1.0,cycling,1,1.0
+20,1,1400,lake,hot_days,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,1.0,cycling,1,1.0
+20,1,1400,lake,hot_days,lake,bike_pct,other,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,1.0,cycling,1,1.0
+20,1,1400,lake,hot_days,lake,park_bike,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+20,1,1400,lake,hot_days,lake,park_bike,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+20,1,1400,lake,hot_days,lake,park_bike,other,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+21,1,1800,,jan_f,,bike_network,equal,1271000 1253000 1245000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+21,1,1800,,jan_f,,bike_network,bike,2743000 3651000 4159000,0,0,,0,0.0,priority,1,1.0,cycling,0,0.0,priority,1,1.0
+21,1,1800,,jan_f,,bike_network,other,1245000 1271000 1253000,1,1,,1,0.759192,priority,1,1.0,cycling,1,0.759192,priority,1,1.0
+21,1,1800,,jan_f,,bike_pct,equal,4123850 4159000 1245000,0,1,,0,0.053232,priority,0,0.053232,cycling,1,1.0,priority,0,0.053232
+21,1,1800,,jan_f,,bike_pct,bike,5010675 4123850 4159000,0,0,,0,0.0,priority,0,0.053232,cycling,0,0.386566,priority,0,0.053232
+21,1,1800,,jan_f,,bike_pct,other,1245000 1271000 1253000,1,1,,1,0.759192,priority,1,1.0,cycling,1,0.372626,priority,1,1.0
+21,1,1800,,jan_f,,park_bike,equal,0477000 1253000 1271000,1,0,,0,0.30798,priority,0,0.30798,cycling,1,1.0,priority,0,0.30798
+21,1,1800,,jan_f,,park_bike,bike,4159000 0477000 2743000,0,0,,0,0.0,priority,1,0.479091,cycling,0,0.319394,priority,1,0.479091
+21,1,1800,,jan_f,,park_bike,other,1245000 1271000 1253000,1,1,,1,0.759192,priority,1,1.0,cycling,0,0.226869,priority,1,1.0
+22,1,1800,,transit_pct,,bike_network,equal,3651000 2743000 4260000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+22,1,1800,,transit_pct,,bike_network,bike,3651000 2743000 4260000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+22,1,1800,,transit_pct,,bike_network,other,3651000 4260000 2743000,1,1,,1,0.972121,,1,0.972121,cycling,1,0.972121,cycling,1,0.972121
+22,1,1800,,transit_pct,,bike_pct,equal,3651000 5010675 4159000,1,1,,1,0.745253,,1,0.745253,cycling,1,1.0,cycling,1,1.0
+22,1,1800,,transit_pct,,bike_pct,bike,5010675 4123850 4159000,0,0,,0,0.0,,0,0.0,cycling,1,0.523434,cycling,1,0.523434
+22,1,1800,,transit_pct,,bike_pct,other,3651000 1714000 4260000,1,1,,1,0.798485,,1,0.798485,cycling,1,0.745253,cycling,1,0.745253
+22,1,1800,,transit_pct,,park_bike,equal,3651000 4260000 2743000,1,1,,1,0.972121,,1,0.972121,cycling,1,1.0,cycling,1,1.0
+22,1,1800,,transit_pct,,park_bike,bike,3651000 2743000 4260000,1,1,,1,1.0,,1,1.0,cycling,1,0.972121,cycling,1,0.972121
+22,1,1800,,transit_pct,,park_bike,other,3651000 4260000 2743000,1,1,,1,0.972121,,1,0.972121,cycling,1,1.0,cycling,1,1.0
+23,1,1800,,walk_pct,,bike_network,equal,5010675 3651000 2743000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+23,1,1800,,walk_pct,,bike_network,bike,2743000 3651000 5010675,1,1,,1,0.680606,priority,1,1.0,cycling,1,0.680606,priority,1,1.0
+23,1,1800,,walk_pct,,bike_network,other,5010675 2360545 3651000,1,1,,1,0.812424,priority,1,1.0,cycling,1,0.812424,priority,1,1.0
+23,1,1800,,walk_pct,,bike_pct,equal,5010675 4123850 5548000,1,1,,1,0.745253,priority,1,0.745253,cycling,1,1.0,priority,1,0.745253
+23,1,1800,,walk_pct,,bike_pct,bike,5010675 4123850 4159000,1,1,,1,0.745253,priority,1,0.372626,cycling,1,0.946768,priority,1,0.372626
+23,1,1800,,walk_pct,,bike_pct,other,5010675 2360545 4261000,1,1,,1,0.745253,priority,1,0.946768,cycling,1,0.745253,priority,1,0.946768
+23,1,1800,,walk_pct,,park_bike,equal,5010675 3651000 2360545,1,1,,1,0.946768,priority,1,0.946768,cycling,1,1.0,priority,1,0.946768
+23,1,1800,,walk_pct,,park_bike,bike,2743000 3651000 5010675,1,1,,1,0.680606,priority,1,1.0,cycling,0,0.30798,priority,1,1.0
+23,1,1800,,walk_pct,,park_bike,other,5010675 2360545 3651000,1,1,,1,0.812424,priority,1,1.0,cycling,1,0.972121,priority,1,1.0
+24,1,1800,,population,,bike_network,equal,3651000 2743000 4260000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+24,1,1800,,population,,bike_network,bike,3651000 2743000 4260000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+24,1,1800,,population,,bike_network,other,3651000 0644000 4260000,1,1,,1,0.798485,,1,0.798485,cycling,1,0.798485,cycling,1,0.798485
+24,1,1800,,population,,bike_pct,equal,3651000 5010675 4123850,1,1,,1,0.745253,,1,0.745253,cycling,1,1.0,cycling,1,1.0
+24,1,1800,,population,,bike_pct,bike,5010675 4123850 4159000,0,0,,0,0.0,,0,0.0,cycling,1,0.629899,cycling,1,0.629899
+24,1,1800,,population,,bike_pct,other,3651000 0644000 1714000,1,1,,1,0.745253,,1,0.745253,cycling,1,0.745253,cycling,1,0.745253
+24,1,1800,,population,,park_bike,equal,3651000 2743000 4260000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+24,1,1800,,population,,park_bike,bike,3651000 2743000 5548000,1,1,,1,0.946768,,1,0.946768,cycling,1,0.946768,cycling,1,0.946768
+24,1,1800,,population,,park_bike,other,3651000 0644000 4260000,1,1,,1,0.798485,,1,0.798485,cycling,1,0.798485,cycling,1,0.798485
+25,1,1800,,hot_days,,bike_network,equal,2743000 3651000 4159000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+25,1,1800,,hot_days,,bike_network,bike,2743000 3651000 4159000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+25,1,1800,,hot_days,,bike_network,other,2743000 5548000 3651000,1,0,,1,0.812424,,1,0.812424,cycling,1,0.812424,cycling,1,0.812424
+25,1,1800,,hot_days,,bike_pct,equal,5010675 4123850 4159000,0,1,,0,0.053232,,0,0.053232,cycling,1,1.0,cycling,1,1.0
+25,1,1800,,hot_days,,bike_pct,bike,5010675 4123850 4159000,0,1,,0,0.053232,,0,0.053232,cycling,1,1.0,cycling,1,1.0
+25,1,1800,,hot_days,,bike_pct,other,5010675 4123850 4159000,0,1,,0,0.053232,,0,0.053232,cycling,1,1.0,cycling,1,1.0
+25,1,1800,,hot_days,,park_bike,equal,2743000 5548000 4159000,1,1,,1,0.798485,,1,0.798485,cycling,1,1.0,cycling,1,1.0
+25,1,1800,,hot_days,,park_bike,bike,2743000 5548000 3651000,1,0,,1,0.812424,,1,0.812424,cycling,1,0.946768,cycling,1,0.946768
+25,1,1800,,hot_days,,park_bike,other,2743000 5548000 4159000,1,1,,1,0.798485,,1,0.798485,cycling,1,1.0,cycling,1,1.0
+26,1,1800,any,jan_f,any,bike_network,equal,1271000 1245000 4159000,1,1,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,any,bike_network,bike,2743000 3651000 4159000,0,1,,0,0.053232,priority,1,1.0,beach,0,0.053232,beach,0,0.053232
+26,1,1800,any,jan_f,any,bike_network,other,1245000 1271000 0644000,1,0,,1,0.789596,priority,1,1.0,beach,1,0.789596,beach,1,0.789596
+26,1,1800,any,jan_f,any,bike_pct,equal,4159000 1245000 5010675,0,1,,1,0.574141,priority,1,0.574141,beach,1,0.574141,beach,1,0.574141
+26,1,1800,any,jan_f,any,bike_pct,bike,5010675 4159000 5548000,0,1,,0,0.159697,priority,0,0.159697,beach,0,0.159697,beach,0,0.159697
+26,1,1800,any,jan_f,any,bike_pct,other,1245000 1271000 0644000,1,0,,1,0.789596,priority,1,1.0,beach,1,0.789596,beach,1,0.789596
+26,1,1800,any,jan_f,any,park_bike,equal,1271000 4159000 1245000,1,1,,1,0.972121,priority,1,0.972121,beach,1,0.972121,beach,1,0.972121
+26,1,1800,any,jan_f,any,park_bike,bike,4159000 2743000 3651000,0,1,,1,0.372626,priority,1,0.759192,beach,1,0.372626,beach,1,0.372626
+26,1,1800,any,jan_f,any,park_bike,other,1245000 1271000 0644000,1,0,,1,0.789596,priority,1,1.0,beach,1,0.789596,beach,1,0.789596
+26,1,1800,any,jan_f,ocean,bike_network,equal,1245000 3651000 0644000,0,0,,1,0.470202,priority,1,0.470202,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,ocean,bike_network,bike,3651000 0644000 1245000,0,0,,0,0.067172,priority,1,0.470202,beach,1,0.736364,beach,1,0.736364
+26,1,1800,any,jan_f,ocean,bike_network,other,1245000 0644000 1235000,0,0,,1,0.470202,priority,1,0.90495,beach,1,0.90495,beach,1,0.90495
+26,1,1800,any,jan_f,ocean,bike_pct,equal,1245000 0644000 1235000,0,0,,1,0.470202,priority,1,0.470202,beach,1,0.90495,beach,1,0.90495
+26,1,1800,any,jan_f,ocean,bike_pct,bike,1245000 3651000 0644000,0,0,,1,0.470202,priority,0,0.201515,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,ocean,bike_pct,other,1245000 0644000 1235000,0,0,,1,0.470202,priority,1,0.90495,beach,1,0.90495,beach,1,0.90495
+26,1,1800,any,jan_f,ocean,park_bike,equal,1245000 3651000 0644000,0,0,,1,0.470202,priority,1,0.470202,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,ocean,park_bike,bike,3651000 1245000 0644000,0,0,,0,0.201515,priority,1,0.470202,beach,1,0.842828,beach,1,0.842828
+26,1,1800,any,jan_f,ocean,park_bike,other,1245000 0644000 1235000,0,0,,1,0.470202,priority,1,0.90495,beach,1,0.90495,beach,1,0.90495
+26,1,1800,any,jan_f,lake,bike_network,equal,2743000 5548000 5010675,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,lake,bike_network,bike,2743000 5548000 5010675,0,0,,0,0.0,priority,1,0.745253,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,lake,bike_network,other,2743000 5548000 5010675,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,lake,bike_pct,equal,5010675 5548000 1714000,0,0,,0,0.0,priority,0,0.0,beach,1,0.574141,beach,1,0.574141
+26,1,1800,any,jan_f,lake,bike_pct,bike,5010675 5548000 2743000,0,0,,0,0.0,priority,0,0.106465,beach,1,0.680606,beach,1,0.680606
+26,1,1800,any,jan_f,lake,bike_pct,other,5010675 1714000 5548000,0,0,,0,0.0,priority,0,0.0,beach,1,0.439798,beach,1,0.439798
+26,1,1800,any,jan_f,lake,park_bike,equal,2743000 5548000 5010675,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,lake,park_bike,bike,2743000 5548000 5010675,0,0,,0,0.0,priority,1,0.745253,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,lake,park_bike,other,5548000 2743000 5010675,0,0,,0,0.0,priority,0,0.0,beach,1,0.842828,beach,1,0.842828
+26,1,1800,any,jan_f,bay,bike_network,equal,1271000 2360545,1,0,,1,0.787155,priority,1,0.787155,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,bay,bike_network,bike,1271000 2360545,1,0,,1,0.787155,priority,0,0.0,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,bay,bike_network,other,1271000 2360545,1,0,,1,0.787155,priority,1,0.496639,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,bay,bike_pct,equal,1271000 2360545,1,0,,1,0.787155,priority,1,0.787155,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,bay,bike_pct,bike,1271000 2360545,1,0,,1,0.787155,priority,0,0.0,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,bay,bike_pct,other,1271000 2360545,1,0,,1,0.787155,priority,1,0.496639,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,bay,park_bike,equal,1271000 2360545,1,0,,1,0.787155,priority,1,0.787155,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,bay,park_bike,bike,1271000 2360545,1,0,,1,0.787155,priority,0,0.0,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,bay,park_bike,other,1271000 2360545,1,0,,1,0.787155,priority,1,0.496639,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,river,bike_network,equal,4159000,0,1,,1,0.5,priority,1,0.5,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,river,bike_network,bike,4159000,0,1,,1,0.5,priority,1,0.5,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,river,bike_network,other,4159000,0,1,,1,0.5,priority,0,0.0,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,river,bike_pct,equal,4159000,0,1,,1,0.5,priority,1,0.5,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,river,bike_pct,bike,4159000,0,1,,1,0.5,priority,1,0.5,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,river,bike_pct,other,4159000,0,1,,1,0.5,priority,0,0.0,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,river,park_bike,equal,4159000,0,1,,1,0.5,priority,1,0.5,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,river,park_bike,bike,4159000,0,1,,1,0.5,priority,1,0.5,beach,1,1.0,beach,1,1.0
+26,1,1800,any,jan_f,river,park_bike,other,4159000,0,1,,1,0.5,priority,0,0.0,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,any,bike_network,equal,3651000 2743000 4159000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,any,bike_network,bike,3651000 2743000 4159000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,any,bike_network,other,3651000 2743000 1714000,1,1,,1,0.946768,,1,0.946768,beach,1,0.946768,beach,1,0.946768
+27,1,1800,any,transit_pct,any,bike_pct,equal,3651000 5010675 4159000,1,1,,1,0.798485,,1,0.798485,beach,1,0.798485,beach,1,0.798485
+27,1,1800,any,transit_pct,any,bike_pct,bike,5010675 4159000 5548000,0,0,,0,0.159697,,0,0.159697,beach,0,0.159697,beach,0,0.159697
+27,1,1800,any,transit_pct,any,bike_pct,other,3651000 1714000 5010675,1,1,,1,0.745253,,1,0.745253,beach,1,0.745253,beach,1,0.745253
+27,1,1800,any,transit_pct,any,park_bike,equal,3651000 2743000 4159000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,any,park_bike,bike,3651000 2743000 5548000,1,1,,1,0.946768,,1,0.946768,beach,1,0.946768,beach,1,0.946768
+27,1,1800,any,transit_pct,any,park_bike,other,3651000 2743000 4159000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,ocean,bike_network,equal,3651000 0644000 1245000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,ocean,bike_network,bike,3651000 0644000 1245000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,ocean,bike_network,other,3651000 0644000 1245000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,ocean,bike_pct,equal,3651000 1245000 0644000,1,1,,1,0.745253,,1,0.745253,beach,1,0.972121,beach,1,0.972121
+27,1,1800,any,transit_pct,ocean,bike_pct,bike,3651000 1245000 0644000,1,1,,1,0.745253,,1,0.745253,beach,1,0.972121,beach,1,0.972121
+27,1,1800,any,transit_pct,ocean,bike_pct,other,3651000 1245000 0644000,1,1,,1,0.745253,,1,0.745253,beach,1,0.972121,beach,1,0.972121
+27,1,1800,any,transit_pct,ocean,park_bike,equal,3651000 0644000 1245000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,ocean,park_bike,bike,3651000 0644000 1245000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,ocean,park_bike,other,3651000 0644000 1245000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,lake,bike_network,equal,2743000 5548000 5010675,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,lake,bike_network,bike,2743000 5548000 5010675,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,lake,bike_network,other,2743000 1714000 5548000,0,0,,1,0.470202,,1,0.470202,beach,1,0.812424,beach,1,0.812424
+27,1,1800,any,transit_pct,lake,bike_pct,equal,5010675 5548000 1714000,0,0,,0,0.0,,0,0.0,beach,1,0.574141,beach,1,0.574141
+27,1,1800,any,transit_pct,lake,bike_pct,bike,5010675 5548000 2743000,0,0,,0,0.067172,,0,0.067172,beach,1,0.680606,beach,1,0.680606
+27,1,1800,any,transit_pct,lake,bike_pct,other,1714000 5010675 5548000,0,0,,0,0.0,,0,0.0,beach,0,0.226869,beach,0,0.226869
+27,1,1800,any,transit_pct,lake,park_bike,equal,2743000 5548000 5010675,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,lake,park_bike,bike,2743000 5548000 5010675,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,lake,park_bike,other,2743000 1714000 5548000,0,0,,1,0.470202,,1,0.470202,beach,1,0.812424,beach,1,0.812424
+27,1,1800,any,transit_pct,bay,bike_network,equal,1271000 2360545,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,bay,bike_network,bike,1271000 2360545,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,bay,bike_network,other,1271000 2360545,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,bay,bike_pct,equal,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,0.833991,beach,1,0.833991
+27,1,1800,any,transit_pct,bay,bike_pct,bike,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,0.833991,beach,1,0.833991
+27,1,1800,any,transit_pct,bay,bike_pct,other,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,0.833991,beach,1,0.833991
+27,1,1800,any,transit_pct,bay,park_bike,equal,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,0.833991,beach,1,0.833991
+27,1,1800,any,transit_pct,bay,park_bike,bike,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,0.833991,beach,1,0.833991
+27,1,1800,any,transit_pct,bay,park_bike,other,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,0.833991,beach,1,0.833991
+27,1,1800,any,transit_pct,river,bike_network,equal,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,river,bike_network,bike,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,river,bike_network,other,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,river,bike_pct,equal,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,river,bike_pct,bike,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,river,bike_pct,other,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,river,park_bike,equal,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,river,park_bike,bike,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+27,1,1800,any,transit_pct,river,park_bike,other,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,any,bike_network,equal,5010675 3651000 2743000,1,1,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,any,bike_network,bike,2743000 3651000 5010675,1,1,,1,0.680606,priority,1,1.0,beach,1,0.680606,beach,1,0.680606
+28,1,1800,any,walk_pct,any,bike_network,other,5010675 2360545 3651000,1,1,,1,0.812424,priority,1,1.0,beach,1,0.812424,beach,1,0.812424
+28,1,1800,any,walk_pct,any,bike_pct,equal,5010675 5548000 4159000,1,1,,1,0.745253,priority,1,0.745253,beach,1,0.745253,beach,1,0.745253
+28,1,1800,any,walk_pct,any,bike_pct,bike,5010675 4159000 5548000,1,1,,1,0.745253,priority,1,0.372626,beach,1,0.745253,beach,1,0.745253
+28,1,1800,any,walk_pct,any,bike_pct,other,5010675 2360545 5548000,1,1,,1,0.745253,priority,1,0.946768,beach,1,0.745253,beach,1,0.745253
+28,1,1800,any,walk_pct,any,park_bike,equal,5010675 3651000 2360545,1,1,,1,0.946768,priority,1,0.946768,beach,1,0.946768,beach,1,0.946768
+28,1,1800,any,walk_pct,any,park_bike,bike,2743000 3651000 5010675,1,1,,1,0.680606,priority,1,1.0,beach,1,0.680606,beach,1,0.680606
+28,1,1800,any,walk_pct,any,park_bike,other,5010675 2360545 3651000,1,1,,1,0.812424,priority,1,1.0,beach,1,0.812424,beach,1,0.812424
+28,1,1800,any,walk_pct,ocean,bike_network,equal,3651000 1245000 0644000,0,0,,1,0.470202,priority,1,0.470202,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,ocean,bike_network,bike,3651000 0644000 1245000,0,0,,1,0.470202,priority,1,0.470202,beach,1,0.972121,beach,1,0.972121
+28,1,1800,any,walk_pct,ocean,bike_network,other,3651000 1245000 0644000,0,0,,1,0.470202,priority,1,0.372626,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,ocean,bike_pct,equal,3651000 1245000 0644000,0,0,,1,0.470202,priority,1,0.470202,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,ocean,bike_pct,bike,3651000 1245000 0644000,0,0,,1,0.470202,priority,1,0.470202,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,ocean,bike_pct,other,3651000 1245000 0644000,0,0,,1,0.470202,priority,1,0.372626,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,ocean,park_bike,equal,3651000 1245000 0644000,0,0,,1,0.470202,priority,1,0.470202,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,ocean,park_bike,bike,3651000 0644000 1245000,0,0,,1,0.470202,priority,1,0.470202,beach,1,0.972121,beach,1,0.972121
+28,1,1800,any,walk_pct,ocean,park_bike,other,3651000 1245000 0644000,0,0,,1,0.470202,priority,1,0.372626,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,lake,bike_network,equal,5010675 2743000 5548000,1,1,,1,0.90495,priority,1,0.90495,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,lake,bike_network,bike,2743000 5010675 5548000,1,1,,1,0.69202,priority,1,0.90495,beach,1,0.842828,beach,1,0.842828
+28,1,1800,any,walk_pct,lake,bike_network,other,5010675 2743000 5548000,1,1,,1,0.90495,priority,1,0.745253,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,lake,bike_pct,equal,5010675 5548000 2743000,1,1,,1,0.798485,priority,1,0.798485,beach,1,0.972121,beach,1,0.972121
+28,1,1800,any,walk_pct,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.798485,priority,1,0.479091,beach,1,0.972121,beach,1,0.972121
+28,1,1800,any,walk_pct,lake,bike_pct,other,5010675 5548000 2743000,1,1,,1,0.798485,priority,1,0.745253,beach,1,0.972121,beach,1,0.972121
+28,1,1800,any,walk_pct,lake,park_bike,equal,5010675 2743000 5548000,1,1,,1,0.90495,priority,1,0.90495,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,lake,park_bike,bike,2743000 5010675 5548000,1,1,,1,0.69202,priority,1,0.90495,beach,1,0.842828,beach,1,0.842828
+28,1,1800,any,walk_pct,lake,park_bike,other,5010675 5548000 2743000,1,1,,1,0.798485,priority,1,0.745253,beach,1,0.972121,beach,1,0.972121
+28,1,1800,any,walk_pct,bay,bike_network,equal,2360545 1271000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,bay,bike_network,bike,2360545 1271000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,bay,bike_network,other,2360545 1271000,0,0,,0,0.0,priority,1,0.496639,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,bay,bike_pct,equal,2360545 1271000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,bay,bike_pct,bike,2360545 1271000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,bay,bike_pct,other,2360545 1271000,0,0,,0,0.0,priority,1,0.496639,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,bay,park_bike,equal,2360545 1271000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,bay,park_bike,bike,2360545 1271000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,bay,park_bike,other,2360545 1271000,0,0,,0,0.0,priority,1,0.496639,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,river,bike_network,equal,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,river,bike_network,bike,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,river,bike_network,other,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,river,bike_pct,equal,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,river,bike_pct,bike,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,river,bike_pct,other,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,river,park_bike,equal,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,river,park_bike,bike,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+28,1,1800,any,walk_pct,river,park_bike,other,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,any,bike_network,equal,3651000 2743000 4159000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,any,bike_network,bike,3651000 2743000 4159000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,any,bike_network,other,3651000 0644000 2743000,1,1,,1,0.812424,,1,0.812424,beach,1,0.812424,beach,1,0.812424
+29,1,1800,any,population,any,bike_pct,equal,3651000 5010675 4159000,1,1,,1,0.798485,,1,0.798485,beach,1,0.798485,beach,1,0.798485
+29,1,1800,any,population,any,bike_pct,bike,5010675 4159000 3651000,1,1,,0,0.266162,,0,0.266162,beach,0,0.266162,beach,0,0.266162
+29,1,1800,any,population,any,bike_pct,other,3651000 0644000 1714000,1,1,,1,0.745253,,1,0.745253,beach,1,0.745253,beach,1,0.745253
+29,1,1800,any,population,any,park_bike,equal,3651000 2743000 4159000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,any,park_bike,bike,3651000 2743000 5548000,1,1,,1,0.946768,,1,0.946768,beach,1,0.946768,beach,1,0.946768
+29,1,1800,any,population,any,park_bike,other,3651000 0644000 2743000,1,1,,1,0.812424,,1,0.812424,beach,1,0.812424,beach,1,0.812424
+29,1,1800,any,population,ocean,bike_network,equal,3651000 0644000 1235000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,ocean,bike_network,bike,3651000 0644000 1235000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,ocean,bike_network,other,3651000 0644000 1235000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,ocean,bike_pct,equal,3651000 0644000 1245000,1,1,,1,0.745253,,1,0.745253,beach,1,0.946768,beach,1,0.946768
+29,1,1800,any,population,ocean,bike_pct,bike,3651000 0644000 1245000,1,1,,1,0.745253,,1,0.745253,beach,1,0.946768,beach,1,0.946768
+29,1,1800,any,population,ocean,bike_pct,other,3651000 0644000 1235000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,ocean,park_bike,equal,3651000 0644000 1235000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,ocean,park_bike,bike,3651000 0644000 1235000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,ocean,park_bike,other,3651000 0644000 1235000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,lake,bike_network,equal,2743000 5548000 5010675,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,lake,bike_network,bike,2743000 5548000 5010675,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,lake,bike_network,other,2743000 1714000 5548000,0,0,,1,0.470202,,1,0.470202,beach,1,0.812424,beach,1,0.812424
+29,1,1800,any,population,lake,bike_pct,equal,5010675 5548000 1714000,0,0,,0,0.0,,0,0.0,beach,1,0.574141,beach,1,0.574141
+29,1,1800,any,population,lake,bike_pct,bike,5010675 5548000 2743000,0,0,,0,0.067172,,0,0.067172,beach,1,0.680606,beach,1,0.680606
+29,1,1800,any,population,lake,bike_pct,other,1714000 5010675 5548000,0,0,,0,0.0,,0,0.0,beach,0,0.226869,beach,0,0.226869
+29,1,1800,any,population,lake,park_bike,equal,2743000 5548000 5010675,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,lake,park_bike,bike,2743000 5548000 5010675,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,lake,park_bike,other,2743000 5548000 1714000,0,0,,1,0.470202,,1,0.470202,beach,1,0.946768,beach,1,0.946768
+29,1,1800,any,population,bay,bike_network,equal,1271000 2360545,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,bay,bike_network,bike,1271000 2360545,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,bay,bike_network,other,1271000 2360545,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,bay,bike_pct,equal,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,0.833991,beach,1,0.833991
+29,1,1800,any,population,bay,bike_pct,bike,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,0.833991,beach,1,0.833991
+29,1,1800,any,population,bay,bike_pct,other,1271000 2360545,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,bay,park_bike,equal,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,0.833991,beach,1,0.833991
+29,1,1800,any,population,bay,park_bike,bike,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,0.833991,beach,1,0.833991
+29,1,1800,any,population,bay,park_bike,other,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,0.833991,beach,1,0.833991
+29,1,1800,any,population,river,bike_network,equal,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,river,bike_network,bike,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,river,bike_network,other,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,river,bike_pct,equal,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,river,bike_pct,bike,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,river,bike_pct,other,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,river,park_bike,equal,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,river,park_bike,bike,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+29,1,1800,any,population,river,park_bike,other,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,any,bike_network,equal,2743000 3651000 4159000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,any,bike_network,bike,2743000 3651000 4159000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,any,bike_network,other,2743000 5548000 3651000,1,0,,1,0.812424,,1,0.812424,beach,1,0.812424,beach,1,0.812424
+30,1,1800,any,hot_days,any,bike_pct,equal,5010675 4159000 5548000,0,1,,0,0.159697,,0,0.159697,beach,0,0.159697,beach,0,0.159697
+30,1,1800,any,hot_days,any,bike_pct,bike,5010675 4159000 5548000,0,1,,0,0.159697,,0,0.159697,beach,0,0.159697,beach,0,0.159697
+30,1,1800,any,hot_days,any,bike_pct,other,5010675 4159000 5548000,0,1,,0,0.159697,,0,0.159697,beach,0,0.159697,beach,0,0.159697
+30,1,1800,any,hot_days,any,park_bike,equal,2743000 5548000 4159000,1,1,,1,0.798485,,1,0.798485,beach,1,0.798485,beach,1,0.798485
+30,1,1800,any,hot_days,any,park_bike,bike,2743000 5548000 3651000,1,0,,1,0.812424,,1,0.812424,beach,1,0.812424,beach,1,0.812424
+30,1,1800,any,hot_days,any,park_bike,other,2743000 5548000 4159000,1,1,,1,0.798485,,1,0.798485,beach,1,0.798485,beach,1,0.798485
+30,1,1800,any,hot_days,ocean,bike_network,equal,3651000 0644000 1235000,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,ocean,bike_network,bike,3651000 0644000 1235000,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,ocean,bike_network,other,3651000 0644000 1235000,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,ocean,bike_pct,equal,3651000 0644000 1245000,0,0,,1,0.470202,,1,0.470202,beach,1,0.946768,beach,1,0.946768
+30,1,1800,any,hot_days,ocean,bike_pct,bike,3651000 0644000 1245000,0,0,,1,0.470202,,1,0.470202,beach,1,0.946768,beach,1,0.946768
+30,1,1800,any,hot_days,ocean,bike_pct,other,0644000 3651000 1235000,0,0,,0,0.201515,,0,0.201515,beach,1,0.842828,beach,1,0.842828
+30,1,1800,any,hot_days,ocean,park_bike,equal,3651000 0644000 1235000,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,ocean,park_bike,bike,3651000 0644000 1235000,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,ocean,park_bike,other,3651000 0644000 1235000,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,lake,bike_network,equal,2743000 5548000 5010675,1,0,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,lake,bike_network,bike,2743000 5548000 5010675,1,0,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,lake,bike_network,other,2743000 5548000 5010675,1,0,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,lake,bike_pct,equal,5010675 5548000 2743000,1,0,,0,0.106465,,0,0.106465,beach,1,0.680606,beach,1,0.680606
+30,1,1800,any,hot_days,lake,bike_pct,bike,5010675 5548000 2743000,1,0,,0,0.106465,,0,0.106465,beach,1,0.680606,beach,1,0.680606
+30,1,1800,any,hot_days,lake,bike_pct,other,5010675 5548000 2743000,1,0,,0,0.106465,,0,0.106465,beach,1,0.680606,beach,1,0.680606
+30,1,1800,any,hot_days,lake,park_bike,equal,2743000 5548000 5010675,1,0,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,lake,park_bike,bike,2743000 5548000 5010675,1,0,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,lake,park_bike,other,2743000 5548000 5010675,1,0,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,bay,bike_network,equal,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,bay,bike_network,bike,1271000 2360545,0,0,,0,0.0,,0,0.0,beach,1,0.833991,beach,1,0.833991
+30,1,1800,any,hot_days,bay,bike_network,other,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,bay,bike_pct,equal,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,bay,bike_pct,bike,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,bay,bike_pct,other,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,bay,park_bike,equal,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,bay,park_bike,bike,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,bay,park_bike,other,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,river,bike_network,equal,4159000,0,1,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,river,bike_network,bike,4159000,0,1,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,river,bike_network,other,4159000,0,1,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,river,bike_pct,equal,4159000,0,1,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,river,bike_pct,bike,4159000,0,1,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,river,bike_pct,other,4159000,0,1,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,river,park_bike,equal,4159000,0,1,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,river,park_bike,bike,4159000,0,1,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+30,1,1800,any,hot_days,river,park_bike,other,4159000,0,1,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+31,1,1800,ocean,jan_f,ocean,bike_network,equal,1245000 3651000 0644000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+31,1,1800,ocean,jan_f,ocean,bike_network,bike,3651000 0644000 1245000,1,1,,1,0.736364,priority,1,1.0,cycling,1,0.736364,priority,1,1.0
+31,1,1800,ocean,jan_f,ocean,bike_network,other,1245000 0644000 1235000,1,1,,1,0.90495,priority,1,1.0,cycling,1,0.90495,priority,1,1.0
+31,1,1800,ocean,jan_f,ocean,bike_pct,equal,1245000 0644000 1235000,1,1,,1,0.90495,priority,1,0.90495,cycling,1,1.0,priority,1,0.90495
+31,1,1800,ocean,jan_f,ocean,bike_pct,bike,1245000 3651000 0644000,1,1,,1,1.0,priority,1,0.759192,cycling,1,0.812424,priority,1,0.759192
+31,1,1800,ocean,jan_f,ocean,bike_pct,other,1245000 0644000 1235000,1,1,,1,0.90495,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+31,1,1800,ocean,jan_f,ocean,park_bike,equal,1245000 3651000 0644000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+31,1,1800,ocean,jan_f,ocean,park_bike,bike,3651000 1245000 0644000,1,1,,1,0.842828,priority,1,0.972121,cycling,1,0.842828,priority,1,0.972121
+31,1,1800,ocean,jan_f,ocean,park_bike,other,1245000 0644000 1235000,1,1,,1,0.90495,priority,1,1.0,cycling,1,0.90495,priority,1,1.0
+32,1,1800,ocean,transit_pct,ocean,bike_network,equal,3651000 0644000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+32,1,1800,ocean,transit_pct,ocean,bike_network,bike,3651000 0644000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+32,1,1800,ocean,transit_pct,ocean,bike_network,other,3651000 0644000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+32,1,1800,ocean,transit_pct,ocean,bike_pct,equal,3651000 1245000 0644000,1,1,,1,0.972121,,1,0.972121,cycling,1,1.0,,1,0.972121
+32,1,1800,ocean,transit_pct,ocean,bike_pct,bike,3651000 1245000 0644000,1,1,,1,0.972121,,1,0.972121,cycling,1,1.0,,1,0.972121
+32,1,1800,ocean,transit_pct,ocean,bike_pct,other,3651000 1245000 0644000,1,1,,1,0.972121,,1,0.972121,cycling,1,1.0,,1,0.972121
+32,1,1800,ocean,transit_pct,ocean,park_bike,equal,3651000 0644000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+32,1,1800,ocean,transit_pct,ocean,park_bike,bike,3651000 0644000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+32,1,1800,ocean,transit_pct,ocean,park_bike,other,3651000 0644000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+33,1,1800,ocean,walk_pct,ocean,bike_network,equal,3651000 1245000 0644000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+33,1,1800,ocean,walk_pct,ocean,bike_network,bike,3651000 0644000 1245000,1,1,,1,0.972121,,1,0.972121,cycling,1,0.972121,,1,0.972121
+33,1,1800,ocean,walk_pct,ocean,bike_network,other,3651000 1245000 0644000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+33,1,1800,ocean,walk_pct,ocean,bike_pct,equal,3651000 1245000 0644000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+33,1,1800,ocean,walk_pct,ocean,bike_pct,bike,3651000 1245000 0644000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+33,1,1800,ocean,walk_pct,ocean,bike_pct,other,3651000 1245000 0644000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+33,1,1800,ocean,walk_pct,ocean,park_bike,equal,3651000 1245000 0644000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+33,1,1800,ocean,walk_pct,ocean,park_bike,bike,3651000 0644000 1245000,1,1,,1,0.972121,,1,0.972121,cycling,1,0.972121,,1,0.972121
+33,1,1800,ocean,walk_pct,ocean,park_bike,other,3651000 1245000 0644000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+34,1,1800,ocean,population,ocean,bike_network,equal,3651000 0644000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+34,1,1800,ocean,population,ocean,bike_network,bike,3651000 0644000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+34,1,1800,ocean,population,ocean,bike_network,other,3651000 0644000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+34,1,1800,ocean,population,ocean,bike_pct,equal,3651000 0644000 1245000,1,1,,1,0.946768,,1,0.946768,cycling,1,1.0,,1,0.946768
+34,1,1800,ocean,population,ocean,bike_pct,bike,3651000 0644000 1245000,1,1,,1,0.946768,,1,0.946768,cycling,1,1.0,,1,0.946768
+34,1,1800,ocean,population,ocean,bike_pct,other,3651000 0644000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,0.946768,,1,1.0
+34,1,1800,ocean,population,ocean,park_bike,equal,3651000 0644000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+34,1,1800,ocean,population,ocean,park_bike,bike,3651000 0644000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+34,1,1800,ocean,population,ocean,park_bike,other,3651000 0644000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+35,1,1800,ocean,hot_days,ocean,bike_network,equal,3651000 0644000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+35,1,1800,ocean,hot_days,ocean,bike_network,bike,3651000 0644000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+35,1,1800,ocean,hot_days,ocean,bike_network,other,3651000 0644000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+35,1,1800,ocean,hot_days,ocean,bike_pct,equal,3651000 0644000 1245000,1,1,,1,0.946768,,1,0.946768,cycling,1,1.0,cycling,1,1.0
+35,1,1800,ocean,hot_days,ocean,bike_pct,bike,3651000 0644000 1245000,1,1,,1,0.946768,,1,0.946768,cycling,1,1.0,cycling,1,1.0
+35,1,1800,ocean,hot_days,ocean,bike_pct,other,0644000 3651000 1235000,1,1,,1,0.842828,,1,0.842828,cycling,1,0.789596,cycling,1,0.789596
+35,1,1800,ocean,hot_days,ocean,park_bike,equal,3651000 0644000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+35,1,1800,ocean,hot_days,ocean,park_bike,bike,3651000 0644000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+35,1,1800,ocean,hot_days,ocean,park_bike,other,3651000 0644000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+36,1,1800,lake,jan_f,lake,bike_network,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+36,1,1800,lake,jan_f,lake,bike_network,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+36,1,1800,lake,jan_f,lake,bike_network,other,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+36,1,1800,lake,jan_f,lake,bike_pct,equal,5010675 5548000 1714000,0,1,,1,0.574141,,1,0.574141,cycling,1,1.0,cycling,1,1.0
+36,1,1800,lake,jan_f,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,0.946768,cycling,1,0.946768
+36,1,1800,lake,jan_f,lake,bike_pct,other,5010675 1714000 5548000,0,1,,1,0.439798,,1,0.439798,cycling,1,0.972121,cycling,1,0.972121
+36,1,1800,lake,jan_f,lake,park_bike,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+36,1,1800,lake,jan_f,lake,park_bike,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+36,1,1800,lake,jan_f,lake,park_bike,other,5548000 2743000 5010675,1,1,,1,0.842828,,1,0.842828,cycling,1,0.842828,cycling,1,0.842828
+37,1,1800,lake,transit_pct,lake,bike_network,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+37,1,1800,lake,transit_pct,lake,bike_network,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+37,1,1800,lake,transit_pct,lake,bike_network,other,2743000 1714000 5548000,1,1,,1,0.812424,,1,0.812424,cycling,1,0.812424,cycling,1,0.812424
+37,1,1800,lake,transit_pct,lake,bike_pct,equal,5010675 5548000 1714000,0,1,,1,0.574141,,1,0.574141,cycling,1,1.0,cycling,1,1.0
+37,1,1800,lake,transit_pct,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,0.946768,cycling,1,0.946768
+37,1,1800,lake,transit_pct,lake,bike_pct,other,1714000 5010675 5548000,0,1,,0,0.226869,,0,0.226869,cycling,1,0.759192,cycling,1,0.759192
+37,1,1800,lake,transit_pct,lake,park_bike,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+37,1,1800,lake,transit_pct,lake,park_bike,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+37,1,1800,lake,transit_pct,lake,park_bike,other,2743000 1714000 5548000,1,1,,1,0.812424,,1,0.812424,cycling,1,0.812424,cycling,1,0.812424
+38,1,1800,lake,walk_pct,lake,bike_network,equal,5010675 2743000 5548000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+38,1,1800,lake,walk_pct,lake,bike_network,bike,2743000 5010675 5548000,1,1,,1,0.842828,priority,1,1.0,cycling,1,0.842828,priority,1,1.0
+38,1,1800,lake,walk_pct,lake,bike_network,other,5010675 2743000 5548000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+38,1,1800,lake,walk_pct,lake,bike_pct,equal,5010675 5548000 2743000,1,1,,1,0.972121,priority,1,0.972121,cycling,1,1.0,priority,1,0.972121
+38,1,1800,lake,walk_pct,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.972121,priority,1,0.736364,cycling,1,1.0,priority,1,0.736364
+38,1,1800,lake,walk_pct,lake,bike_pct,other,5010675 5548000 2743000,1,1,,1,0.972121,priority,1,0.972121,cycling,1,1.0,priority,1,0.972121
+38,1,1800,lake,walk_pct,lake,park_bike,equal,5010675 2743000 5548000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+38,1,1800,lake,walk_pct,lake,park_bike,bike,2743000 5010675 5548000,1,1,,1,0.842828,priority,1,1.0,cycling,1,0.842828,priority,1,1.0
+38,1,1800,lake,walk_pct,lake,park_bike,other,5010675 5548000 2743000,1,1,,1,0.972121,priority,1,0.972121,cycling,1,0.972121,priority,1,0.972121
+39,1,1800,lake,population,lake,bike_network,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+39,1,1800,lake,population,lake,bike_network,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+39,1,1800,lake,population,lake,bike_network,other,2743000 1714000 5548000,1,1,,1,0.812424,,1,0.812424,cycling,1,0.812424,cycling,1,0.812424
+39,1,1800,lake,population,lake,bike_pct,equal,5010675 5548000 1714000,0,1,,1,0.574141,,1,0.574141,cycling,1,1.0,cycling,1,1.0
+39,1,1800,lake,population,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,0.946768,cycling,1,0.946768
+39,1,1800,lake,population,lake,bike_pct,other,1714000 5010675 5548000,0,1,,0,0.226869,,0,0.226869,cycling,1,0.759192,cycling,1,0.759192
+39,1,1800,lake,population,lake,park_bike,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+39,1,1800,lake,population,lake,park_bike,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+39,1,1800,lake,population,lake,park_bike,other,2743000 5548000 1714000,1,1,,1,0.946768,,1,0.946768,cycling,1,0.946768,cycling,1,0.946768
+40,1,1800,lake,hot_days,lake,bike_network,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+40,1,1800,lake,hot_days,lake,bike_network,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+40,1,1800,lake,hot_days,lake,bike_network,other,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+40,1,1800,lake,hot_days,lake,bike_pct,equal,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,1.0,cycling,1,1.0
+40,1,1800,lake,hot_days,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,1.0,cycling,1,1.0
+40,1,1800,lake,hot_days,lake,bike_pct,other,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,1.0,cycling,1,1.0
+40,1,1800,lake,hot_days,lake,park_bike,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+40,1,1800,lake,hot_days,lake,park_bike,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+40,1,1800,lake,hot_days,lake,park_bike,other,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+41,2,1700,,jan_f,,bike_network,equal,0477000 0455000 4123850,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,cycling,1,1.0
+41,2,1700,,jan_f,,bike_network,bike,2743000 4260000 4967000,0,0,,0,0.0,priority,1,1.0,cycling,0,0.0,cycling,0,0.0
+41,2,1700,,jan_f,,bike_network,other,0477000 0455000 1235000,1,1,,1,0.946768,priority,1,1.0,cycling,1,0.946768,cycling,1,0.946768
+41,2,1700,,jan_f,,bike_pct,equal,4123850 0477000 0455000,1,1,,1,0.759192,priority,1,0.759192,cycling,1,1.0,cycling,1,1.0
+41,2,1700,,jan_f,,bike_pct,bike,4123850 5548000 1608830,0,0,,1,0.372626,priority,0,0.0,cycling,1,0.745253,cycling,1,0.745253
+41,2,1700,,jan_f,,bike_pct,other,0455000 0477000 4123850,1,1,,1,0.842828,priority,1,0.789596,cycling,1,0.680606,cycling,1,0.680606
+41,2,1700,,jan_f,,park_bike,equal,0477000 4123850 4967000,1,1,,1,0.90495,priority,1,0.90495,cycling,1,1.0,cycling,1,1.0
+41,2,1700,,jan_f,,park_bike,bike,0477000 2743000 4967000,1,1,,1,0.745253,priority,0,0.372626,cycling,1,0.798485,cycling,1,0.798485
+41,2,1700,,jan_f,,park_bike,other,0477000 0455000 1235000,1,1,,1,0.946768,priority,1,1.0,cycling,1,0.745253,cycling,1,0.745253
+42,2,1700,,transit_pct,,bike_network,equal,2743000 4260000 4967000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,cycling,1,1.0
+42,2,1700,,transit_pct,,bike_network,bike,2743000 4260000 2622000,1,1,,1,0.946768,priority,1,1.0,cycling,1,0.946768,cycling,1,0.946768
+42,2,1700,,transit_pct,,bike_network,other,4260000 2743000 2404000,1,1,,1,0.789596,priority,1,1.0,cycling,1,0.789596,cycling,1,0.789596
+42,2,1700,,transit_pct,,bike_pct,equal,4123850 4260000 5548000,0,1,,0,0.201515,priority,0,0.201515,cycling,1,1.0,cycling,1,1.0
+42,2,1700,,transit_pct,,bike_pct,bike,4123850 5548000 2743000,1,0,,0,0.106465,priority,0,0.106465,cycling,1,0.90495,cycling,1,0.90495
+42,2,1700,,transit_pct,,bike_pct,other,1714000 4260000 4261000,0,1,,0,0.201515,priority,0,0.319394,cycling,0,0.201515,cycling,0,0.201515
+42,2,1700,,transit_pct,,park_bike,equal,4260000 2743000 5548000,1,1,,1,0.789596,priority,1,0.789596,cycling,1,1.0,cycling,1,1.0
+42,2,1700,,transit_pct,,park_bike,bike,2743000 4260000 5548000,1,1,,1,0.946768,priority,1,0.946768,cycling,1,0.842828,cycling,1,0.842828
+42,2,1700,,transit_pct,,park_bike,other,4260000 2743000 2404000,1,1,,1,0.789596,priority,1,1.0,cycling,1,0.946768,cycling,1,0.946768
+43,2,1700,,walk_pct,,bike_network,equal,2743000 5548000 4260000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+43,2,1700,,walk_pct,,bike_network,bike,2743000 4260000 5548000,1,1,,1,0.972121,priority,1,1.0,cycling,1,0.972121,priority,1,1.0
+43,2,1700,,walk_pct,,bike_network,other,4261000 2743000 5548000,1,1,,0,0.386566,priority,1,1.0,cycling,0,0.386566,priority,1,1.0
+43,2,1700,,walk_pct,,bike_pct,equal,4123850 5548000 4261000,0,1,,0,0.201515,priority,0,0.201515,cycling,1,1.0,priority,0,0.201515
+43,2,1700,,walk_pct,,bike_pct,bike,4123850 5548000 2743000,1,1,,0,0.30798,priority,0,0.266162,cycling,1,0.946768,priority,0,0.266162
+43,2,1700,,walk_pct,,bike_pct,other,4261000 5548000 4123850,0,1,,0,0.201515,priority,1,0.90495,cycling,1,0.680606,priority,1,0.90495
+43,2,1700,,walk_pct,,park_bike,equal,2743000 5548000 4260000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+43,2,1700,,walk_pct,,park_bike,bike,2743000 5548000 4967000,1,1,,1,0.946768,priority,1,0.90495,cycling,1,0.946768,priority,1,0.90495
+43,2,1700,,walk_pct,,park_bike,other,4261000 5548000 2743000,1,1,,0,0.30798,priority,1,0.972121,cycling,0,0.30798,priority,1,0.972121
+44,2,1700,,population,,bike_network,equal,2743000 4260000 2622000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,cycling,1,1.0
+44,2,1700,,population,,bike_network,bike,2743000 4260000 2622000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,cycling,1,1.0
+44,2,1700,,population,,bike_network,other,4260000 2743000 2622000,1,1,,1,0.842828,priority,1,1.0,cycling,1,0.842828,cycling,1,0.842828
+44,2,1700,,population,,bike_pct,equal,4123850 5548000 1714000,0,0,,0,0.0,priority,0,0.0,cycling,1,1.0,cycling,1,1.0
+44,2,1700,,population,,bike_pct,bike,4123850 5548000 2743000,1,1,,0,0.106465,priority,0,0.106465,cycling,1,0.946768,cycling,1,0.946768
+44,2,1700,,population,,bike_pct,other,1714000 4260000 4123850,0,0,,0,0.201515,priority,0,0.319394,cycling,1,0.479091,cycling,1,0.479091
+44,2,1700,,population,,park_bike,equal,2743000 4260000 5548000,1,1,,1,0.946768,priority,1,0.946768,cycling,1,1.0,cycling,1,1.0
+44,2,1700,,population,,park_bike,bike,2743000 5548000 4967000,1,1,,1,0.745253,priority,1,0.745253,cycling,1,0.90495,cycling,1,0.90495
+44,2,1700,,population,,park_bike,other,4260000 2743000 2622000,1,1,,1,0.842828,priority,1,1.0,cycling,1,0.789596,cycling,1,0.789596
+45,2,1700,,hot_days,,bike_network,equal,2743000 2622000 5548000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+45,2,1700,,hot_days,,bike_network,bike,2743000 2622000 5548000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+45,2,1700,,hot_days,,bike_network,other,2743000 5548000 2622000,1,1,,1,0.972121,,1,0.972121,cycling,1,0.972121,cycling,1,0.972121
+45,2,1700,,hot_days,,bike_pct,equal,4123850 5548000 2743000,1,1,,0,0.266162,,0,0.266162,cycling,1,1.0,cycling,1,1.0
+45,2,1700,,hot_days,,bike_pct,bike,4123850 5548000 2743000,1,1,,0,0.266162,,0,0.266162,cycling,1,1.0,cycling,1,1.0
+45,2,1700,,hot_days,,bike_pct,other,4123850 5548000 2743000,1,1,,0,0.266162,,0,0.266162,cycling,1,1.0,cycling,1,1.0
+45,2,1700,,hot_days,,park_bike,equal,2743000 5548000 2622000,1,1,,1,0.972121,,1,0.972121,cycling,1,1.0,cycling,1,1.0
+45,2,1700,,hot_days,,park_bike,bike,2743000 5548000 2622000,1,1,,1,0.972121,,1,0.972121,cycling,1,1.0,cycling,1,1.0
+45,2,1700,,hot_days,,park_bike,other,2743000 5548000 2622000,1,1,,1,0.972121,,1,0.972121,cycling,1,1.0,cycling,1,1.0
+46,2,1700,any,jan_f,any,bike_network,equal,1235000 2743000 5548000,1,1,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+46,2,1700,any,jan_f,any,bike_network,bike,2743000 5548000 1235000,1,1,,1,0.736364,priority,1,1.0,beach,1,0.736364,beach,1,0.736364
+46,2,1700,any,jan_f,any,bike_network,other,1235000 2743000 5548000,1,1,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+46,2,1700,any,jan_f,any,bike_pct,equal,1235000 5548000 1714000,1,1,,1,0.90495,priority,1,0.90495,beach,1,0.90495,beach,1,0.90495
+46,2,1700,any,jan_f,any,bike_pct,bike,5548000 2743000 1714000,0,1,,1,0.574141,priority,1,0.789596,beach,1,0.574141,beach,1,0.574141
+46,2,1700,any,jan_f,any,bike_pct,other,1235000 1714000 5548000,1,1,,1,0.798485,priority,1,0.798485,beach,1,0.798485,beach,1,0.798485
+46,2,1700,any,jan_f,any,park_bike,equal,2743000 5548000 1235000,1,1,,1,0.736364,priority,1,0.736364,beach,1,0.736364,beach,1,0.736364
+46,2,1700,any,jan_f,any,park_bike,bike,2743000 5548000 1235000,1,1,,1,0.736364,priority,1,1.0,beach,1,0.736364,beach,1,0.736364
+46,2,1700,any,jan_f,any,park_bike,other,1235000 5548000 2743000,1,1,,1,0.972121,priority,1,0.972121,beach,1,0.972121,beach,1,0.972121
+46,2,1700,any,jan_f,ocean,bike_network,equal,1235000,1,0,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+46,2,1700,any,jan_f,ocean,bike_network,bike,1235000,1,0,,1,1.0,priority,1,0.5,beach,1,1.0,beach,1,1.0
+46,2,1700,any,jan_f,ocean,bike_network,other,1235000,1,0,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+46,2,1700,any,jan_f,ocean,bike_pct,equal,1235000,1,0,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+46,2,1700,any,jan_f,ocean,bike_pct,bike,1235000,1,0,,1,1.0,priority,1,0.5,beach,1,1.0,beach,1,1.0
+46,2,1700,any,jan_f,ocean,bike_pct,other,1235000,1,0,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+46,2,1700,any,jan_f,ocean,park_bike,equal,1235000,1,0,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+46,2,1700,any,jan_f,ocean,park_bike,bike,1235000,1,0,,1,1.0,priority,1,0.5,beach,1,1.0,beach,1,1.0
+46,2,1700,any,jan_f,ocean,park_bike,other,1235000,1,0,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+46,2,1700,any,jan_f,lake,bike_network,equal,2743000 5548000 1714000,0,1,,1,0.629899,priority,1,0.629899,beach,1,1.0,beach,1,1.0
+46,2,1700,any,jan_f,lake,bike_network,bike,2743000 5548000 1714000,0,1,,1,0.629899,priority,1,0.946768,beach,1,1.0,beach,1,1.0
+46,2,1700,any,jan_f,lake,bike_network,other,2743000 5548000 1714000,0,1,,1,0.629899,priority,1,0.629899,beach,1,1.0,beach,1,1.0
+46,2,1700,any,jan_f,lake,bike_pct,equal,5548000 1714000 2743000,0,1,,1,0.439798,priority,1,0.439798,beach,1,0.736364,beach,1,0.736364
+46,2,1700,any,jan_f,lake,bike_pct,bike,5548000 2743000 1714000,0,1,,1,0.574141,priority,1,0.789596,beach,1,0.842828,beach,1,0.842828
+46,2,1700,any,jan_f,lake,bike_pct,other,1714000 5548000 2743000,0,1,,0,0.226869,priority,0,0.226869,beach,1,0.680606,beach,1,0.680606
+46,2,1700,any,jan_f,lake,park_bike,equal,2743000 5548000 1714000,0,1,,1,0.629899,priority,1,0.629899,beach,1,1.0,beach,1,1.0
+46,2,1700,any,jan_f,lake,park_bike,bike,2743000 5548000 1714000,0,1,,1,0.629899,priority,1,0.946768,beach,1,1.0,beach,1,1.0
+46,2,1700,any,jan_f,lake,park_bike,other,5548000 2743000 1714000,0,1,,1,0.574141,priority,1,0.574141,beach,1,0.842828,beach,1,0.842828
+47,2,1700,any,transit_pct,any,bike_network,equal,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+47,2,1700,any,transit_pct,any,bike_network,bike,2743000 5548000 1235000,1,1,,1,0.946768,,1,0.946768,beach,1,0.946768,beach,1,0.946768
+47,2,1700,any,transit_pct,any,bike_network,other,2743000 1714000 5548000,1,1,,1,0.972121,,1,0.972121,beach,1,0.972121,beach,1,0.972121
+47,2,1700,any,transit_pct,any,bike_pct,equal,5548000 1714000 2743000,1,1,,1,0.736364,,1,0.736364,beach,1,0.736364,beach,1,0.736364
+47,2,1700,any,transit_pct,any,bike_pct,bike,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,beach,1,0.842828,beach,1,0.842828
+47,2,1700,any,transit_pct,any,bike_pct,other,1714000 5548000 2743000,1,1,,1,0.680606,,1,0.680606,beach,1,0.680606,beach,1,0.680606
+47,2,1700,any,transit_pct,any,park_bike,equal,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+47,2,1700,any,transit_pct,any,park_bike,bike,2743000 5548000 1235000,1,1,,1,0.946768,,1,0.946768,beach,1,0.946768,beach,1,0.946768
+47,2,1700,any,transit_pct,any,park_bike,other,2743000 1714000 5548000,1,1,,1,0.972121,,1,0.972121,beach,1,0.972121,beach,1,0.972121
+47,2,1700,any,transit_pct,ocean,bike_network,equal,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+47,2,1700,any,transit_pct,ocean,bike_network,bike,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+47,2,1700,any,transit_pct,ocean,bike_network,other,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+47,2,1700,any,transit_pct,ocean,bike_pct,equal,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+47,2,1700,any,transit_pct,ocean,bike_pct,bike,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+47,2,1700,any,transit_pct,ocean,bike_pct,other,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+47,2,1700,any,transit_pct,ocean,park_bike,equal,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+47,2,1700,any,transit_pct,ocean,park_bike,bike,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+47,2,1700,any,transit_pct,ocean,park_bike,other,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+47,2,1700,any,transit_pct,lake,bike_network,equal,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+47,2,1700,any,transit_pct,lake,bike_network,bike,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+47,2,1700,any,transit_pct,lake,bike_network,other,2743000 1714000 5548000,1,1,,1,0.972121,,1,0.972121,beach,1,0.972121,beach,1,0.972121
+47,2,1700,any,transit_pct,lake,bike_pct,equal,5548000 1714000 2743000,1,1,,1,0.736364,,1,0.736364,beach,1,0.736364,beach,1,0.736364
+47,2,1700,any,transit_pct,lake,bike_pct,bike,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,beach,1,0.842828,beach,1,0.842828
+47,2,1700,any,transit_pct,lake,bike_pct,other,1714000 5548000 2743000,1,1,,1,0.680606,,1,0.680606,beach,1,0.680606,beach,1,0.680606
+47,2,1700,any,transit_pct,lake,park_bike,equal,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+47,2,1700,any,transit_pct,lake,park_bike,bike,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+47,2,1700,any,transit_pct,lake,park_bike,other,2743000 1714000 5548000,1,1,,1,0.972121,,1,0.972121,beach,1,0.972121,beach,1,0.972121
+48,2,1700,any,walk_pct,any,bike_network,equal,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+48,2,1700,any,walk_pct,any,bike_network,bike,2743000 5548000 1235000,1,1,,1,0.946768,,1,0.946768,beach,1,0.946768,beach,1,0.946768
+48,2,1700,any,walk_pct,any,bike_network,other,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+48,2,1700,any,walk_pct,any,bike_pct,equal,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,beach,1,0.842828,beach,1,0.842828
+48,2,1700,any,walk_pct,any,bike_pct,bike,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,beach,1,0.842828,beach,1,0.842828
+48,2,1700,any,walk_pct,any,bike_pct,other,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,beach,1,0.842828,beach,1,0.842828
+48,2,1700,any,walk_pct,any,park_bike,equal,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+48,2,1700,any,walk_pct,any,park_bike,bike,2743000 5548000 1235000,1,1,,1,0.946768,,1,0.946768,beach,1,0.946768,beach,1,0.946768
+48,2,1700,any,walk_pct,any,park_bike,other,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,beach,1,0.842828,beach,1,0.842828
+48,2,1700,any,walk_pct,ocean,bike_network,equal,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+48,2,1700,any,walk_pct,ocean,bike_network,bike,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+48,2,1700,any,walk_pct,ocean,bike_network,other,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+48,2,1700,any,walk_pct,ocean,bike_pct,equal,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+48,2,1700,any,walk_pct,ocean,bike_pct,bike,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+48,2,1700,any,walk_pct,ocean,bike_pct,other,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+48,2,1700,any,walk_pct,ocean,park_bike,equal,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+48,2,1700,any,walk_pct,ocean,park_bike,bike,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+48,2,1700,any,walk_pct,ocean,park_bike,other,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+48,2,1700,any,walk_pct,lake,bike_network,equal,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+48,2,1700,any,walk_pct,lake,bike_network,bike,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+48,2,1700,any,walk_pct,lake,bike_network,other,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+48,2,1700,any,walk_pct,lake,bike_pct,equal,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,beach,1,0.842828,beach,1,0.842828
+48,2,1700,any,walk_pct,lake,bike_pct,bike,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,beach,1,0.842828,beach,1,0.842828
+48,2,1700,any,walk_pct,lake,bike_pct,other,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,beach,1,0.842828,beach,1,0.842828
+48,2,1700,any,walk_pct,lake,park_bike,equal,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+48,2,1700,any,walk_pct,lake,park_bike,bike,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+48,2,1700,any,walk_pct,lake,park_bike,other,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,beach,1,0.842828,beach,1,0.842828
+49,2,1700,any,population,any,bike_network,equal,2743000 5548000 1235000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+49,2,1700,any,population,any,bike_network,bike,2743000 5548000 1235000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+49,2,1700,any,population,any,bike_network,other,2743000 1714000 5548000,1,1,,1,0.812424,,1,0.812424,beach,1,0.812424,beach,1,0.812424
+49,2,1700,any,population,any,bike_pct,equal,5548000 1714000 2743000,1,1,,1,0.576667,,1,0.576667,beach,1,0.576667,beach,1,0.576667
+49,2,1700,any,population,any,bike_pct,bike,5548000 2743000 1714000,1,1,,1,0.789596,,1,0.789596,beach,1,0.789596,beach,1,0.789596
+49,2,1700,any,population,any,bike_pct,other,1714000 5548000 2743000,1,1,,0,0.30798,,0,0.30798,beach,0,0.30798,beach,0,0.30798
+49,2,1700,any,population,any,park_bike,equal,2743000 5548000 1235000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+49,2,1700,any,population,any,park_bike,bike,2743000 5548000 1235000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+49,2,1700,any,population,any,park_bike,other,2743000 5548000 1714000,1,1,,1,0.946768,,1,0.946768,beach,1,0.946768,beach,1,0.946768
+49,2,1700,any,population,ocean,bike_network,equal,1235000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+49,2,1700,any,population,ocean,bike_network,bike,1235000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+49,2,1700,any,population,ocean,bike_network,other,1235000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+49,2,1700,any,population,ocean,bike_pct,equal,1235000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+49,2,1700,any,population,ocean,bike_pct,bike,1235000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+49,2,1700,any,population,ocean,bike_pct,other,1235000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+49,2,1700,any,population,ocean,park_bike,equal,1235000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+49,2,1700,any,population,ocean,park_bike,bike,1235000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+49,2,1700,any,population,ocean,park_bike,other,1235000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+49,2,1700,any,population,lake,bike_network,equal,2743000 5548000 1714000,1,1,,1,0.946768,,1,0.946768,beach,1,1.0,beach,1,1.0
+49,2,1700,any,population,lake,bike_network,bike,2743000 5548000 1714000,1,1,,1,0.946768,,1,0.946768,beach,1,1.0,beach,1,1.0
+49,2,1700,any,population,lake,bike_network,other,2743000 1714000 5548000,1,1,,1,0.812424,,1,0.812424,beach,1,0.972121,beach,1,0.972121
+49,2,1700,any,population,lake,bike_pct,equal,5548000 1714000 2743000,1,1,,1,0.576667,,1,0.576667,beach,1,0.736364,beach,1,0.736364
+49,2,1700,any,population,lake,bike_pct,bike,5548000 2743000 1714000,1,1,,1,0.789596,,1,0.789596,beach,1,0.842828,beach,1,0.842828
+49,2,1700,any,population,lake,bike_pct,other,1714000 5548000 2743000,1,1,,0,0.30798,,0,0.30798,beach,1,0.680606,beach,1,0.680606
+49,2,1700,any,population,lake,park_bike,equal,2743000 5548000 1714000,1,1,,1,0.946768,,1,0.946768,beach,1,1.0,beach,1,1.0
+49,2,1700,any,population,lake,park_bike,bike,2743000 5548000 1714000,1,1,,1,0.946768,,1,0.946768,beach,1,1.0,beach,1,1.0
+49,2,1700,any,population,lake,park_bike,other,2743000 5548000 1714000,1,1,,1,0.946768,,1,0.946768,beach,1,1.0,beach,1,1.0
+50,2,1700,any,hot_days,any,bike_network,equal,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+50,2,1700,any,hot_days,any,bike_network,bike,2743000 5548000 1235000,1,1,,1,0.946768,,1,0.946768,beach,1,0.946768,beach,1,0.946768
+50,2,1700,any,hot_days,any,bike_network,other,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+50,2,1700,any,hot_days,any,bike_pct,equal,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,beach,1,0.842828,beach,1,0.842828
+50,2,1700,any,hot_days,any,bike_pct,bike,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,beach,1,0.842828,beach,1,0.842828
+50,2,1700,any,hot_days,any,bike_pct,other,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,beach,1,0.842828,beach,1,0.842828
+50,2,1700,any,hot_days,any,park_bike,equal,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+50,2,1700,any,hot_days,any,park_bike,bike,2743000 5548000 1235000,1,1,,1,0.946768,,1,0.946768,beach,1,0.946768,beach,1,0.946768
+50,2,1700,any,hot_days,any,park_bike,other,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+50,2,1700,any,hot_days,ocean,bike_network,equal,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+50,2,1700,any,hot_days,ocean,bike_network,bike,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+50,2,1700,any,hot_days,ocean,bike_network,other,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+50,2,1700,any,hot_days,ocean,bike_pct,equal,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+50,2,1700,any,hot_days,ocean,bike_pct,bike,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+50,2,1700,any,hot_days,ocean,bike_pct,other,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+50,2,1700,any,hot_days,ocean,park_bike,equal,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+50,2,1700,any,hot_days,ocean,park_bike,bike,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+50,2,1700,any,hot_days,ocean,park_bike,other,1235000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+50,2,1700,any,hot_days,lake,bike_network,equal,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+50,2,1700,any,hot_days,lake,bike_network,bike,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+50,2,1700,any,hot_days,lake,bike_network,other,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+50,2,1700,any,hot_days,lake,bike_pct,equal,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,beach,1,0.842828,beach,1,0.842828
+50,2,1700,any,hot_days,lake,bike_pct,bike,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,beach,1,0.842828,beach,1,0.842828
+50,2,1700,any,hot_days,lake,bike_pct,other,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,beach,1,0.842828,beach,1,0.842828
+50,2,1700,any,hot_days,lake,park_bike,equal,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+50,2,1700,any,hot_days,lake,park_bike,bike,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+50,2,1700,any,hot_days,lake,park_bike,other,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+56,2,1700,lake,jan_f,lake,bike_network,equal,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+56,2,1700,lake,jan_f,lake,bike_network,bike,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+56,2,1700,lake,jan_f,lake,bike_network,other,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+56,2,1700,lake,jan_f,lake,bike_pct,equal,5548000 1714000 2743000,1,1,,1,0.736364,,1,0.736364,cycling,1,1.0,cycling,1,1.0
+56,2,1700,lake,jan_f,lake,bike_pct,bike,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,cycling,1,0.972121,cycling,1,0.972121
+56,2,1700,lake,jan_f,lake,bike_pct,other,1714000 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,0.842828,cycling,1,0.842828
+56,2,1700,lake,jan_f,lake,park_bike,equal,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+56,2,1700,lake,jan_f,lake,park_bike,bike,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+56,2,1700,lake,jan_f,lake,park_bike,other,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,cycling,1,0.842828,cycling,1,0.842828
+57,2,1700,lake,transit_pct,lake,bike_network,equal,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+57,2,1700,lake,transit_pct,lake,bike_network,bike,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+57,2,1700,lake,transit_pct,lake,bike_network,other,2743000 1714000 5548000,1,1,,1,0.972121,,1,0.972121,cycling,1,0.972121,cycling,1,0.972121
+57,2,1700,lake,transit_pct,lake,bike_pct,equal,5548000 1714000 2743000,1,1,,1,0.736364,,1,0.736364,cycling,1,1.0,cycling,1,1.0
+57,2,1700,lake,transit_pct,lake,bike_pct,bike,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,cycling,1,0.972121,cycling,1,0.972121
+57,2,1700,lake,transit_pct,lake,bike_pct,other,1714000 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,0.842828,cycling,1,0.842828
+57,2,1700,lake,transit_pct,lake,park_bike,equal,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+57,2,1700,lake,transit_pct,lake,park_bike,bike,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+57,2,1700,lake,transit_pct,lake,park_bike,other,2743000 1714000 5548000,1,1,,1,0.972121,,1,0.972121,cycling,1,0.972121,cycling,1,0.972121
+58,2,1700,lake,walk_pct,lake,bike_network,equal,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+58,2,1700,lake,walk_pct,lake,bike_network,bike,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+58,2,1700,lake,walk_pct,lake,bike_network,other,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+58,2,1700,lake,walk_pct,lake,bike_pct,equal,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,cycling,1,1.0,cycling,1,1.0
+58,2,1700,lake,walk_pct,lake,bike_pct,bike,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,cycling,1,1.0,cycling,1,1.0
+58,2,1700,lake,walk_pct,lake,bike_pct,other,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,cycling,1,1.0,cycling,1,1.0
+58,2,1700,lake,walk_pct,lake,park_bike,equal,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+58,2,1700,lake,walk_pct,lake,park_bike,bike,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+58,2,1700,lake,walk_pct,lake,park_bike,other,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,cycling,1,0.842828,cycling,1,0.842828
+59,2,1700,lake,population,lake,bike_network,equal,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+59,2,1700,lake,population,lake,bike_network,bike,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+59,2,1700,lake,population,lake,bike_network,other,2743000 1714000 5548000,1,1,,1,0.972121,,1,0.972121,cycling,1,0.972121,cycling,1,0.972121
+59,2,1700,lake,population,lake,bike_pct,equal,5548000 1714000 2743000,1,1,,1,0.736364,,1,0.736364,cycling,1,1.0,cycling,1,1.0
+59,2,1700,lake,population,lake,bike_pct,bike,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,cycling,1,0.972121,cycling,1,0.972121
+59,2,1700,lake,population,lake,bike_pct,other,1714000 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,0.842828,cycling,1,0.842828
+59,2,1700,lake,population,lake,park_bike,equal,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+59,2,1700,lake,population,lake,park_bike,bike,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+59,2,1700,lake,population,lake,park_bike,other,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+60,2,1700,lake,hot_days,lake,bike_network,equal,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+60,2,1700,lake,hot_days,lake,bike_network,bike,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+60,2,1700,lake,hot_days,lake,bike_network,other,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+60,2,1700,lake,hot_days,lake,bike_pct,equal,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,cycling,1,1.0,cycling,1,1.0
+60,2,1700,lake,hot_days,lake,bike_pct,bike,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,cycling,1,1.0,cycling,1,1.0
+60,2,1700,lake,hot_days,lake,bike_pct,other,5548000 2743000 1714000,1,1,,1,0.842828,,1,0.842828,cycling,1,1.0,cycling,1,1.0
+60,2,1700,lake,hot_days,lake,park_bike,equal,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+60,2,1700,lake,hot_days,lake,park_bike,bike,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+60,2,1700,lake,hot_days,lake,park_bike,other,2743000 5548000 1714000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+61,2,2200,,jan_f,,bike_network,equal,1271000 1253000 1245000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+61,2,2200,,jan_f,,bike_network,bike,2743000 3651000 4159000,0,0,,0,0.0,priority,1,1.0,cycling,0,0.0,priority,1,1.0
+61,2,2200,,jan_f,,bike_network,other,1245000 1271000 1253000,1,1,,1,0.759192,priority,1,1.0,cycling,1,0.759192,priority,1,1.0
+61,2,2200,,jan_f,,bike_pct,equal,4123850 4159000 1150000,0,0,,0,0.0,priority,0,0.0,cycling,1,1.0,priority,0,0.0
+61,2,2200,,jan_f,,bike_pct,bike,5010675 4123850 4159000,0,0,,0,0.0,priority,0,0.053232,cycling,0,0.386566,priority,0,0.053232
+61,2,2200,,jan_f,,bike_pct,other,1245000 1271000 1253000,1,1,,1,0.759192,priority,1,1.0,cycling,0,0.0,priority,1,1.0
+61,2,2200,,jan_f,,park_bike,equal,0477000 1253000 1271000,1,1,,0,0.30798,priority,0,0.30798,cycling,1,1.0,priority,0,0.30798
+61,2,2200,,jan_f,,park_bike,bike,4159000 0477000 2743000,0,0,,0,0.0,priority,1,0.479091,cycling,0,0.319394,priority,1,0.479091
+61,2,2200,,jan_f,,park_bike,other,1245000 1271000 1253000,1,1,,1,0.759192,priority,1,1.0,cycling,0,0.226869,priority,1,1.0
+62,2,2200,,transit_pct,,bike_network,equal,3651000 1150000 2743000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+62,2,2200,,transit_pct,,bike_network,bike,3651000 2743000 4260000,1,1,,1,0.90495,,1,0.90495,cycling,1,0.90495,cycling,1,0.90495
+62,2,2200,,transit_pct,,bike_network,other,3651000 1150000 4260000,1,1,,1,0.946768,,1,0.946768,cycling,1,0.946768,cycling,1,0.946768
+62,2,2200,,transit_pct,,bike_pct,equal,1150000 3651000 5010675,1,1,,1,0.789596,,1,0.789596,cycling,1,1.0,cycling,1,1.0
+62,2,2200,,transit_pct,,bike_pct,bike,5010675 1150000 4123850,0,0,,0,0.201515,,0,0.201515,cycling,1,0.69202,cycling,1,0.69202
+62,2,2200,,transit_pct,,bike_pct,other,3651000 1150000 1714000,1,1,,1,0.946768,,1,0.946768,cycling,1,0.789596,cycling,1,0.789596
+62,2,2200,,transit_pct,,park_bike,equal,3651000 1150000 4260000,1,1,,1,0.946768,,1,0.946768,cycling,1,1.0,cycling,1,1.0
+62,2,2200,,transit_pct,,park_bike,bike,3651000 2743000 1150000,1,1,,1,0.972121,,1,0.972121,cycling,1,0.812424,cycling,1,0.812424
+62,2,2200,,transit_pct,,park_bike,other,3651000 1150000 4260000,1,1,,1,0.946768,,1,0.946768,cycling,1,1.0,cycling,1,1.0
+63,2,2200,,walk_pct,,bike_network,equal,5010675 3651000 2743000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+63,2,2200,,walk_pct,,bike_network,bike,2743000 3651000 5010675,1,1,,1,0.680606,priority,1,1.0,cycling,1,0.680606,priority,1,1.0
+63,2,2200,,walk_pct,,bike_network,other,5010675 1150000 2360545,1,1,,1,0.745253,priority,1,1.0,cycling,1,0.745253,priority,1,1.0
+63,2,2200,,walk_pct,,bike_pct,equal,5010675 1150000 4123850,1,1,,1,0.745253,priority,1,0.745253,cycling,1,1.0,priority,1,0.745253
+63,2,2200,,walk_pct,,bike_pct,bike,5010675 1150000 4123850,1,1,,1,0.745253,priority,1,0.372626,cycling,1,1.0,priority,1,0.372626
+63,2,2200,,walk_pct,,bike_pct,other,5010675 1150000 2360545,1,1,,1,0.745253,priority,1,1.0,cycling,1,0.946768,priority,1,1.0
+63,2,2200,,walk_pct,,park_bike,equal,5010675 1150000 3651000,1,1,,1,0.812424,priority,1,0.812424,cycling,1,1.0,priority,1,0.812424
+63,2,2200,,walk_pct,,park_bike,bike,2743000 1150000 3651000,0,0,,1,0.439798,priority,1,0.812424,cycling,0,0.254747,priority,1,0.812424
+63,2,2200,,walk_pct,,park_bike,other,5010675 1150000 2360545,1,1,,1,0.745253,priority,1,1.0,cycling,1,0.946768,priority,1,1.0
+64,2,2200,,population,,bike_network,equal,3651000 2743000 4260000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+64,2,2200,,population,,bike_network,bike,3651000 2743000 4260000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+64,2,2200,,population,,bike_network,other,3651000 4260000 2743000,1,1,,1,0.972121,,1,0.972121,cycling,1,0.972121,cycling,1,0.972121
+64,2,2200,,population,,bike_pct,equal,3651000 5010675 1150000,1,1,,1,0.745253,,1,0.745253,cycling,1,1.0,cycling,1,1.0
+64,2,2200,,population,,bike_pct,bike,5010675 4123850 1150000,0,0,,0,0.0,,0,0.0,cycling,1,0.523434,cycling,1,0.523434
+64,2,2200,,population,,bike_pct,other,3651000 1714000 1150000,1,1,,1,0.745253,,1,0.745253,cycling,1,0.798485,cycling,1,0.798485
+64,2,2200,,population,,park_bike,equal,3651000 2743000 4260000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+64,2,2200,,population,,park_bike,bike,3651000 2743000 5548000,1,1,,1,0.946768,,1,0.946768,cycling,1,0.946768,cycling,1,0.946768
+64,2,2200,,population,,park_bike,other,3651000 4260000 2743000,1,1,,1,0.972121,,1,0.972121,cycling,1,0.972121,cycling,1,0.972121
+65,2,2200,,hot_days,,bike_network,equal,2743000 3651000 4159000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+65,2,2200,,hot_days,,bike_network,bike,2743000 3651000 4159000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+65,2,2200,,hot_days,,bike_network,other,2743000 5548000 3651000,1,0,,1,0.812424,,1,0.812424,cycling,1,0.812424,cycling,1,0.812424
+65,2,2200,,hot_days,,bike_pct,equal,5010675 4123850 4159000,0,1,,0,0.053232,,0,0.053232,cycling,1,1.0,cycling,1,1.0
+65,2,2200,,hot_days,,bike_pct,bike,5010675 4123850 4159000,0,1,,0,0.053232,,0,0.053232,cycling,1,1.0,cycling,1,1.0
+65,2,2200,,hot_days,,bike_pct,other,5010675 4123850 4159000,0,1,,0,0.053232,,0,0.053232,cycling,1,1.0,cycling,1,1.0
+65,2,2200,,hot_days,,park_bike,equal,2743000 5548000 4159000,1,1,,1,0.798485,,1,0.798485,cycling,1,1.0,cycling,1,1.0
+65,2,2200,,hot_days,,park_bike,bike,2743000 5548000 3651000,1,0,,1,0.812424,,1,0.812424,cycling,1,0.946768,cycling,1,0.946768
+65,2,2200,,hot_days,,park_bike,other,2743000 5548000 4159000,1,1,,1,0.798485,,1,0.798485,cycling,1,1.0,cycling,1,1.0
+66,2,2200,any,jan_f,any,bike_network,equal,1271000 1245000 4159000,1,1,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,any,bike_network,bike,2743000 3651000 4159000,0,1,,0,0.053232,priority,1,1.0,beach,0,0.053232,beach,0,0.053232
+66,2,2200,any,jan_f,any,bike_network,other,1245000 1271000 1235000,1,0,,1,0.789596,priority,1,1.0,beach,1,0.789596,beach,1,0.789596
+66,2,2200,any,jan_f,any,bike_pct,equal,4159000 1245000 5010675,0,1,,1,0.574141,priority,1,0.574141,beach,1,0.574141,beach,1,0.574141
+66,2,2200,any,jan_f,any,bike_pct,bike,5010675 4159000 5548000,0,1,,0,0.159697,priority,0,0.159697,beach,0,0.159697,beach,0,0.159697
+66,2,2200,any,jan_f,any,bike_pct,other,1245000 1271000 4159000,1,1,,1,0.842828,priority,1,0.946768,beach,1,0.842828,beach,1,0.842828
+66,2,2200,any,jan_f,any,park_bike,equal,1271000 4159000 1245000,1,1,,1,0.972121,priority,1,0.972121,beach,1,0.972121,beach,1,0.972121
+66,2,2200,any,jan_f,any,park_bike,bike,4159000 2743000 3651000,0,1,,1,0.372626,priority,1,0.759192,beach,1,0.372626,beach,1,0.372626
+66,2,2200,any,jan_f,any,park_bike,other,1245000 1271000 1235000,1,0,,1,0.789596,priority,1,1.0,beach,1,0.789596,beach,1,0.789596
+66,2,2200,any,jan_f,ocean,bike_network,equal,1245000 3651000 1235000,0,0,,1,0.470202,priority,1,0.470202,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,ocean,bike_network,bike,3651000 1245000 1235000,0,0,,0,0.201515,priority,1,0.470202,beach,1,0.842828,beach,1,0.842828
+66,2,2200,any,jan_f,ocean,bike_network,other,1245000 1235000 3651000,0,0,,1,0.470202,priority,1,0.90495,beach,1,0.972121,beach,1,0.972121
+66,2,2200,any,jan_f,ocean,bike_pct,equal,1245000 1235000 3651000,0,0,,1,0.470202,priority,1,0.470202,beach,1,0.972121,beach,1,0.972121
+66,2,2200,any,jan_f,ocean,bike_pct,bike,1245000 3651000 1235000,0,0,,1,0.470202,priority,0,0.201515,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,ocean,bike_pct,other,1245000 1235000 3651000,0,0,,1,0.470202,priority,1,0.90495,beach,1,0.972121,beach,1,0.972121
+66,2,2200,any,jan_f,ocean,park_bike,equal,1245000 3651000 1235000,0,0,,1,0.470202,priority,1,0.470202,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,ocean,park_bike,bike,3651000 1245000 1235000,0,0,,0,0.201515,priority,1,0.470202,beach,1,0.842828,beach,1,0.842828
+66,2,2200,any,jan_f,ocean,park_bike,other,1245000 1235000 3651000,0,0,,1,0.470202,priority,1,0.90495,beach,1,0.972121,beach,1,0.972121
+66,2,2200,any,jan_f,lake,bike_network,equal,2743000 5548000 5010675,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,lake,bike_network,bike,2743000 5548000 5010675,0,0,,0,0.0,priority,1,0.745253,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,lake,bike_network,other,2743000 5548000 5010675,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,lake,bike_pct,equal,5010675 5548000 1714000,0,0,,0,0.0,priority,0,0.0,beach,1,0.574141,beach,1,0.574141
+66,2,2200,any,jan_f,lake,bike_pct,bike,5010675 5548000 2743000,0,0,,0,0.0,priority,0,0.106465,beach,1,0.680606,beach,1,0.680606
+66,2,2200,any,jan_f,lake,bike_pct,other,5010675 1714000 5548000,0,0,,0,0.0,priority,0,0.0,beach,1,0.439798,beach,1,0.439798
+66,2,2200,any,jan_f,lake,park_bike,equal,2743000 5548000 5010675,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,lake,park_bike,bike,2743000 5548000 5010675,0,0,,0,0.0,priority,1,0.745253,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,lake,park_bike,other,5548000 2743000 5010675,0,0,,0,0.0,priority,0,0.0,beach,1,0.842828,beach,1,0.842828
+66,2,2200,any,jan_f,bay,bike_network,equal,1271000 2360545,1,0,,1,0.787155,priority,1,0.787155,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,bay,bike_network,bike,1271000 2360545,1,0,,1,0.787155,priority,0,0.0,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,bay,bike_network,other,1271000 2360545,1,0,,1,0.787155,priority,1,0.496639,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,bay,bike_pct,equal,1271000 2360545,1,0,,1,0.787155,priority,1,0.787155,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,bay,bike_pct,bike,1271000 2360545,1,0,,1,0.787155,priority,0,0.0,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,bay,bike_pct,other,1271000 2360545,1,0,,1,0.787155,priority,1,0.496639,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,bay,park_bike,equal,1271000 2360545,1,0,,1,0.787155,priority,1,0.787155,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,bay,park_bike,bike,1271000 2360545,1,0,,1,0.787155,priority,0,0.0,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,bay,park_bike,other,1271000 2360545,1,0,,1,0.787155,priority,1,0.496639,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,river,bike_network,equal,4159000,0,1,,1,0.5,priority,1,0.5,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,river,bike_network,bike,4159000,0,1,,1,0.5,priority,1,0.5,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,river,bike_network,other,4159000,0,1,,1,0.5,priority,0,0.0,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,river,bike_pct,equal,4159000,0,1,,1,0.5,priority,1,0.5,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,river,bike_pct,bike,4159000,0,1,,1,0.5,priority,1,0.5,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,river,bike_pct,other,4159000,0,1,,1,0.5,priority,0,0.0,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,river,park_bike,equal,4159000,0,1,,1,0.5,priority,1,0.5,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,river,park_bike,bike,4159000,0,1,,1,0.5,priority,1,0.5,beach,1,1.0,beach,1,1.0
+66,2,2200,any,jan_f,river,park_bike,other,4159000,0,1,,1,0.5,priority,0,0.0,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,any,bike_network,equal,3651000 2743000 4159000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,any,bike_network,bike,3651000 2743000 4159000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,any,bike_network,other,3651000 2743000 1714000,1,1,,1,0.946768,,1,0.946768,beach,1,0.946768,beach,1,0.946768
+67,2,2200,any,transit_pct,any,bike_pct,equal,3651000 5010675 4159000,1,1,,1,0.798485,,1,0.798485,beach,1,0.798485,beach,1,0.798485
+67,2,2200,any,transit_pct,any,bike_pct,bike,5010675 4159000 5548000,0,0,,0,0.159697,,0,0.159697,beach,0,0.159697,beach,0,0.159697
+67,2,2200,any,transit_pct,any,bike_pct,other,3651000 1714000 5010675,1,1,,1,0.745253,,1,0.745253,beach,1,0.745253,beach,1,0.745253
+67,2,2200,any,transit_pct,any,park_bike,equal,3651000 2743000 4159000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,any,park_bike,bike,3651000 2743000 5548000,1,1,,1,0.946768,,1,0.946768,beach,1,0.946768,beach,1,0.946768
+67,2,2200,any,transit_pct,any,park_bike,other,3651000 2743000 4159000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,ocean,bike_network,equal,3651000 1245000 1235000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,ocean,bike_network,bike,3651000 1245000 1235000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,ocean,bike_network,other,3651000 1245000 1235000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,ocean,bike_pct,equal,3651000 1245000 1235000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,ocean,bike_pct,bike,3651000 1245000 1235000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,ocean,bike_pct,other,3651000 1245000 1235000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,ocean,park_bike,equal,3651000 1245000 1235000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,ocean,park_bike,bike,3651000 1245000 1235000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,ocean,park_bike,other,3651000 1245000 1235000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,lake,bike_network,equal,2743000 5548000 5010675,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,lake,bike_network,bike,2743000 5548000 5010675,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,lake,bike_network,other,2743000 1714000 5548000,0,0,,1,0.470202,,1,0.470202,beach,1,0.812424,beach,1,0.812424
+67,2,2200,any,transit_pct,lake,bike_pct,equal,5010675 5548000 1714000,0,0,,0,0.0,,0,0.0,beach,1,0.574141,beach,1,0.574141
+67,2,2200,any,transit_pct,lake,bike_pct,bike,5010675 5548000 2743000,0,0,,0,0.067172,,0,0.067172,beach,1,0.680606,beach,1,0.680606
+67,2,2200,any,transit_pct,lake,bike_pct,other,1714000 5010675 5548000,0,0,,0,0.0,,0,0.0,beach,0,0.226869,beach,0,0.226869
+67,2,2200,any,transit_pct,lake,park_bike,equal,2743000 5548000 5010675,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,lake,park_bike,bike,2743000 5548000 5010675,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,lake,park_bike,other,2743000 1714000 5548000,0,0,,1,0.470202,,1,0.470202,beach,1,0.812424,beach,1,0.812424
+67,2,2200,any,transit_pct,bay,bike_network,equal,1271000 2360545,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,bay,bike_network,bike,1271000 2360545,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,bay,bike_network,other,1271000 2360545,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,bay,bike_pct,equal,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,0.833991,beach,1,0.833991
+67,2,2200,any,transit_pct,bay,bike_pct,bike,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,0.833991,beach,1,0.833991
+67,2,2200,any,transit_pct,bay,bike_pct,other,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,0.833991,beach,1,0.833991
+67,2,2200,any,transit_pct,bay,park_bike,equal,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,0.833991,beach,1,0.833991
+67,2,2200,any,transit_pct,bay,park_bike,bike,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,0.833991,beach,1,0.833991
+67,2,2200,any,transit_pct,bay,park_bike,other,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,0.833991,beach,1,0.833991
+67,2,2200,any,transit_pct,river,bike_network,equal,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,river,bike_network,bike,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,river,bike_network,other,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,river,bike_pct,equal,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,river,bike_pct,bike,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,river,bike_pct,other,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,river,park_bike,equal,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,river,park_bike,bike,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+67,2,2200,any,transit_pct,river,park_bike,other,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,any,bike_network,equal,5010675 3651000 2743000,1,1,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,any,bike_network,bike,2743000 3651000 5010675,1,1,,1,0.680606,priority,1,1.0,beach,1,0.680606,beach,1,0.680606
+68,2,2200,any,walk_pct,any,bike_network,other,5010675 2360545 3651000,1,1,,1,0.812424,priority,1,1.0,beach,1,0.812424,beach,1,0.812424
+68,2,2200,any,walk_pct,any,bike_pct,equal,5010675 5548000 4159000,1,1,,1,0.745253,priority,1,0.745253,beach,1,0.745253,beach,1,0.745253
+68,2,2200,any,walk_pct,any,bike_pct,bike,5010675 4159000 5548000,1,1,,1,0.745253,priority,1,0.372626,beach,1,0.745253,beach,1,0.745253
+68,2,2200,any,walk_pct,any,bike_pct,other,5010675 2360545 5548000,1,1,,1,0.745253,priority,1,0.946768,beach,1,0.745253,beach,1,0.745253
+68,2,2200,any,walk_pct,any,park_bike,equal,5010675 3651000 2360545,1,1,,1,0.946768,priority,1,0.946768,beach,1,0.946768,beach,1,0.946768
+68,2,2200,any,walk_pct,any,park_bike,bike,2743000 3651000 5010675,1,1,,1,0.680606,priority,1,1.0,beach,1,0.680606,beach,1,0.680606
+68,2,2200,any,walk_pct,any,park_bike,other,5010675 2360545 3651000,1,1,,1,0.812424,priority,1,1.0,beach,1,0.812424,beach,1,0.812424
+68,2,2200,any,walk_pct,ocean,bike_network,equal,3651000 1245000 1235000,0,0,,1,0.470202,priority,1,0.470202,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,ocean,bike_network,bike,3651000 1245000 1235000,0,0,,1,0.470202,priority,1,0.470202,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,ocean,bike_network,other,3651000 1245000 1235000,0,0,,1,0.470202,priority,1,0.372626,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,ocean,bike_pct,equal,3651000 1245000 1235000,0,0,,1,0.470202,priority,1,0.470202,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,ocean,bike_pct,bike,3651000 1245000 1235000,0,0,,1,0.470202,priority,1,0.470202,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,ocean,bike_pct,other,3651000 1245000 1235000,0,0,,1,0.470202,priority,1,0.372626,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,ocean,park_bike,equal,3651000 1245000 1235000,0,0,,1,0.470202,priority,1,0.470202,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,ocean,park_bike,bike,3651000 1245000 1235000,0,0,,1,0.470202,priority,1,0.470202,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,ocean,park_bike,other,3651000 1245000 1235000,0,0,,1,0.470202,priority,1,0.372626,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,lake,bike_network,equal,5010675 2743000 5548000,1,1,,1,0.90495,priority,1,0.90495,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,lake,bike_network,bike,2743000 5010675 5548000,1,1,,1,0.69202,priority,1,0.90495,beach,1,0.842828,beach,1,0.842828
+68,2,2200,any,walk_pct,lake,bike_network,other,5010675 2743000 5548000,1,1,,1,0.90495,priority,1,0.745253,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,lake,bike_pct,equal,5010675 5548000 2743000,1,1,,1,0.798485,priority,1,0.798485,beach,1,0.972121,beach,1,0.972121
+68,2,2200,any,walk_pct,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.798485,priority,1,0.479091,beach,1,0.972121,beach,1,0.972121
+68,2,2200,any,walk_pct,lake,bike_pct,other,5010675 5548000 2743000,1,1,,1,0.798485,priority,1,0.745253,beach,1,0.972121,beach,1,0.972121
+68,2,2200,any,walk_pct,lake,park_bike,equal,5010675 2743000 5548000,1,1,,1,0.90495,priority,1,0.90495,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,lake,park_bike,bike,2743000 5010675 5548000,1,1,,1,0.69202,priority,1,0.90495,beach,1,0.842828,beach,1,0.842828
+68,2,2200,any,walk_pct,lake,park_bike,other,5010675 5548000 2743000,1,1,,1,0.798485,priority,1,0.745253,beach,1,0.972121,beach,1,0.972121
+68,2,2200,any,walk_pct,bay,bike_network,equal,2360545 1271000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,bay,bike_network,bike,2360545 1271000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,bay,bike_network,other,2360545 1271000,0,0,,0,0.0,priority,1,0.496639,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,bay,bike_pct,equal,2360545 1271000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,bay,bike_pct,bike,2360545 1271000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,bay,bike_pct,other,2360545 1271000,0,0,,0,0.0,priority,1,0.496639,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,bay,park_bike,equal,2360545 1271000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,bay,park_bike,bike,2360545 1271000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,bay,park_bike,other,2360545 1271000,0,0,,0,0.0,priority,1,0.496639,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,river,bike_network,equal,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,river,bike_network,bike,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,river,bike_network,other,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,river,bike_pct,equal,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,river,bike_pct,bike,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,river,bike_pct,other,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,river,park_bike,equal,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,river,park_bike,bike,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+68,2,2200,any,walk_pct,river,park_bike,other,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,any,bike_network,equal,3651000 2743000 4159000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,any,bike_network,bike,3651000 2743000 4159000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,any,bike_network,other,3651000 2743000 4159000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,any,bike_pct,equal,3651000 5010675 4159000,1,1,,1,0.798485,,1,0.798485,beach,1,0.798485,beach,1,0.798485
+69,2,2200,any,population,any,bike_pct,bike,5010675 4159000 3651000,1,1,,0,0.266162,,0,0.266162,beach,0,0.266162,beach,0,0.266162
+69,2,2200,any,population,any,bike_pct,other,3651000 1714000 5010675,1,1,,1,0.745253,,1,0.745253,beach,1,0.745253,beach,1,0.745253
+69,2,2200,any,population,any,park_bike,equal,3651000 2743000 4159000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,any,park_bike,bike,3651000 2743000 5548000,1,1,,1,0.946768,,1,0.946768,beach,1,0.946768,beach,1,0.946768
+69,2,2200,any,population,any,park_bike,other,3651000 2743000 4159000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,ocean,bike_network,equal,3651000 1235000 1245000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,ocean,bike_network,bike,3651000 1235000 1245000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,ocean,bike_network,other,3651000 1235000 1245000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,ocean,bike_pct,equal,3651000 1245000 1235000,1,1,,1,0.745253,,1,0.745253,beach,1,0.972121,beach,1,0.972121
+69,2,2200,any,population,ocean,bike_pct,bike,3651000 1245000 1235000,1,1,,1,0.745253,,1,0.745253,beach,1,0.972121,beach,1,0.972121
+69,2,2200,any,population,ocean,bike_pct,other,3651000 1235000 1245000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,ocean,park_bike,equal,3651000 1235000 1245000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,ocean,park_bike,bike,3651000 1235000 1245000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,ocean,park_bike,other,3651000 1235000 1245000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,lake,bike_network,equal,2743000 5548000 5010675,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,lake,bike_network,bike,2743000 5548000 5010675,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,lake,bike_network,other,2743000 1714000 5548000,0,0,,1,0.470202,,1,0.470202,beach,1,0.812424,beach,1,0.812424
+69,2,2200,any,population,lake,bike_pct,equal,5010675 5548000 1714000,0,0,,0,0.0,,0,0.0,beach,1,0.574141,beach,1,0.574141
+69,2,2200,any,population,lake,bike_pct,bike,5010675 5548000 2743000,0,0,,0,0.067172,,0,0.067172,beach,1,0.680606,beach,1,0.680606
+69,2,2200,any,population,lake,bike_pct,other,1714000 5010675 5548000,0,0,,0,0.0,,0,0.0,beach,0,0.226869,beach,0,0.226869
+69,2,2200,any,population,lake,park_bike,equal,2743000 5548000 5010675,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,lake,park_bike,bike,2743000 5548000 5010675,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,lake,park_bike,other,2743000 5548000 1714000,0,0,,1,0.470202,,1,0.470202,beach,1,0.946768,beach,1,0.946768
+69,2,2200,any,population,bay,bike_network,equal,1271000 2360545,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,bay,bike_network,bike,1271000 2360545,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,bay,bike_network,other,1271000 2360545,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,bay,bike_pct,equal,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,0.833991,beach,1,0.833991
+69,2,2200,any,population,bay,bike_pct,bike,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,0.833991,beach,1,0.833991
+69,2,2200,any,population,bay,bike_pct,other,1271000 2360545,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,bay,park_bike,equal,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,0.833991,beach,1,0.833991
+69,2,2200,any,population,bay,park_bike,bike,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,0.833991,beach,1,0.833991
+69,2,2200,any,population,bay,park_bike,other,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,0.833991,beach,1,0.833991
+69,2,2200,any,population,river,bike_network,equal,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,river,bike_network,bike,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,river,bike_network,other,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,river,bike_pct,equal,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,river,bike_pct,bike,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,river,bike_pct,other,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,river,park_bike,equal,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,river,park_bike,bike,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+69,2,2200,any,population,river,park_bike,other,4159000,0,0,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,any,bike_network,equal,2743000 3651000 4159000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,any,bike_network,bike,2743000 3651000 4159000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,any,bike_network,other,2743000 5548000 3651000,1,0,,1,0.812424,,1,0.812424,beach,1,0.812424,beach,1,0.812424
+70,2,2200,any,hot_days,any,bike_pct,equal,5010675 4159000 5548000,0,1,,0,0.159697,,0,0.159697,beach,0,0.159697,beach,0,0.159697
+70,2,2200,any,hot_days,any,bike_pct,bike,5010675 4159000 5548000,0,1,,0,0.159697,,0,0.159697,beach,0,0.159697,beach,0,0.159697
+70,2,2200,any,hot_days,any,bike_pct,other,5010675 4159000 5548000,0,1,,0,0.159697,,0,0.159697,beach,0,0.159697,beach,0,0.159697
+70,2,2200,any,hot_days,any,park_bike,equal,2743000 5548000 4159000,1,1,,1,0.798485,,1,0.798485,beach,1,0.798485,beach,1,0.798485
+70,2,2200,any,hot_days,any,park_bike,bike,2743000 5548000 3651000,1,0,,1,0.812424,,1,0.812424,beach,1,0.812424,beach,1,0.812424
+70,2,2200,any,hot_days,any,park_bike,other,2743000 5548000 4159000,1,1,,1,0.798485,,1,0.798485,beach,1,0.798485,beach,1,0.798485
+70,2,2200,any,hot_days,ocean,bike_network,equal,3651000 1235000 1245000,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,ocean,bike_network,bike,3651000 1235000 1245000,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,ocean,bike_network,other,3651000 1235000 1245000,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,ocean,bike_pct,equal,3651000 1245000 1235000,0,0,,1,0.470202,,1,0.470202,beach,1,0.972121,beach,1,0.972121
+70,2,2200,any,hot_days,ocean,bike_pct,bike,3651000 1245000 1235000,0,0,,1,0.470202,,1,0.470202,beach,1,0.972121,beach,1,0.972121
+70,2,2200,any,hot_days,ocean,bike_pct,other,3651000 1235000 1245000,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,ocean,park_bike,equal,3651000 1235000 1245000,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,ocean,park_bike,bike,3651000 1235000 1245000,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,ocean,park_bike,other,3651000 1235000 1245000,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,lake,bike_network,equal,2743000 5548000 5010675,1,0,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,lake,bike_network,bike,2743000 5548000 5010675,1,0,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,lake,bike_network,other,2743000 5548000 5010675,1,0,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,lake,bike_pct,equal,5010675 5548000 2743000,1,0,,0,0.106465,,0,0.106465,beach,1,0.680606,beach,1,0.680606
+70,2,2200,any,hot_days,lake,bike_pct,bike,5010675 5548000 2743000,1,0,,0,0.106465,,0,0.106465,beach,1,0.680606,beach,1,0.680606
+70,2,2200,any,hot_days,lake,bike_pct,other,5010675 5548000 2743000,1,0,,0,0.106465,,0,0.106465,beach,1,0.680606,beach,1,0.680606
+70,2,2200,any,hot_days,lake,park_bike,equal,2743000 5548000 5010675,1,0,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,lake,park_bike,bike,2743000 5548000 5010675,1,0,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,lake,park_bike,other,2743000 5548000 5010675,1,0,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,bay,bike_network,equal,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,bay,bike_network,bike,1271000 2360545,0,0,,0,0.0,,0,0.0,beach,1,0.833991,beach,1,0.833991
+70,2,2200,any,hot_days,bay,bike_network,other,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,bay,bike_pct,equal,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,bay,bike_pct,bike,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,bay,bike_pct,other,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,bay,park_bike,equal,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,bay,park_bike,bike,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,bay,park_bike,other,2360545 1271000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,river,bike_network,equal,4159000,0,1,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,river,bike_network,bike,4159000,0,1,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,river,bike_network,other,4159000,0,1,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,river,bike_pct,equal,4159000,0,1,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,river,bike_pct,bike,4159000,0,1,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,river,bike_pct,other,4159000,0,1,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,river,park_bike,equal,4159000,0,1,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,river,park_bike,bike,4159000,0,1,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+70,2,2200,any,hot_days,river,park_bike,other,4159000,0,1,,1,0.5,,1,0.5,beach,1,1.0,beach,1,1.0
+71,2,2200,ocean,jan_f,ocean,bike_network,equal,1245000 3651000 1235000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+71,2,2200,ocean,jan_f,ocean,bike_network,bike,3651000 1245000 1235000,1,1,,1,0.842828,priority,1,1.0,cycling,1,0.842828,priority,1,1.0
+71,2,2200,ocean,jan_f,ocean,bike_network,other,1245000 1235000 3651000,1,1,,1,0.972121,priority,1,1.0,cycling,1,0.972121,priority,1,1.0
+71,2,2200,ocean,jan_f,ocean,bike_pct,equal,1245000 1235000 3651000,1,1,,1,0.972121,priority,1,0.972121,cycling,1,1.0,priority,1,0.972121
+71,2,2200,ocean,jan_f,ocean,bike_pct,bike,1245000 3651000 1235000,1,1,,1,1.0,priority,1,0.842828,cycling,1,0.972121,priority,1,0.842828
+71,2,2200,ocean,jan_f,ocean,bike_pct,other,1245000 1235000 3651000,1,1,,1,0.972121,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+71,2,2200,ocean,jan_f,ocean,park_bike,equal,1245000 3651000 1235000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+71,2,2200,ocean,jan_f,ocean,park_bike,bike,3651000 1245000 1235000,1,1,,1,0.842828,priority,1,1.0,cycling,1,0.842828,priority,1,1.0
+71,2,2200,ocean,jan_f,ocean,park_bike,other,1245000 1235000 3651000,1,1,,1,0.972121,priority,1,1.0,cycling,1,0.972121,priority,1,1.0
+72,2,2200,ocean,transit_pct,ocean,bike_network,equal,3651000 1245000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+72,2,2200,ocean,transit_pct,ocean,bike_network,bike,3651000 1245000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+72,2,2200,ocean,transit_pct,ocean,bike_network,other,3651000 1245000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+72,2,2200,ocean,transit_pct,ocean,bike_pct,equal,3651000 1245000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+72,2,2200,ocean,transit_pct,ocean,bike_pct,bike,3651000 1245000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+72,2,2200,ocean,transit_pct,ocean,bike_pct,other,3651000 1245000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+72,2,2200,ocean,transit_pct,ocean,park_bike,equal,3651000 1245000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+72,2,2200,ocean,transit_pct,ocean,park_bike,bike,3651000 1245000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+72,2,2200,ocean,transit_pct,ocean,park_bike,other,3651000 1245000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+73,2,2200,ocean,walk_pct,ocean,bike_network,equal,3651000 1245000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+73,2,2200,ocean,walk_pct,ocean,bike_network,bike,3651000 1245000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+73,2,2200,ocean,walk_pct,ocean,bike_network,other,3651000 1245000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+73,2,2200,ocean,walk_pct,ocean,bike_pct,equal,3651000 1245000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+73,2,2200,ocean,walk_pct,ocean,bike_pct,bike,3651000 1245000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+73,2,2200,ocean,walk_pct,ocean,bike_pct,other,3651000 1245000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+73,2,2200,ocean,walk_pct,ocean,park_bike,equal,3651000 1245000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+73,2,2200,ocean,walk_pct,ocean,park_bike,bike,3651000 1245000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+73,2,2200,ocean,walk_pct,ocean,park_bike,other,3651000 1245000 1235000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+74,2,2200,ocean,population,ocean,bike_network,equal,3651000 1235000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+74,2,2200,ocean,population,ocean,bike_network,bike,3651000 1235000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+74,2,2200,ocean,population,ocean,bike_network,other,3651000 1235000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+74,2,2200,ocean,population,ocean,bike_pct,equal,3651000 1245000 1235000,1,1,,1,0.972121,,1,0.972121,cycling,1,1.0,,1,0.972121
+74,2,2200,ocean,population,ocean,bike_pct,bike,3651000 1245000 1235000,1,1,,1,0.972121,,1,0.972121,cycling,1,1.0,,1,0.972121
+74,2,2200,ocean,population,ocean,bike_pct,other,3651000 1235000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,0.972121,,1,1.0
+74,2,2200,ocean,population,ocean,park_bike,equal,3651000 1235000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+74,2,2200,ocean,population,ocean,park_bike,bike,3651000 1235000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+74,2,2200,ocean,population,ocean,park_bike,other,3651000 1235000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+75,2,2200,ocean,hot_days,ocean,bike_network,equal,3651000 1235000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+75,2,2200,ocean,hot_days,ocean,bike_network,bike,3651000 1235000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+75,2,2200,ocean,hot_days,ocean,bike_network,other,3651000 1235000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+75,2,2200,ocean,hot_days,ocean,bike_pct,equal,3651000 1245000 1235000,1,1,,1,0.972121,,1,0.972121,cycling,1,1.0,,1,0.972121
+75,2,2200,ocean,hot_days,ocean,bike_pct,bike,3651000 1245000 1235000,1,1,,1,0.972121,,1,0.972121,cycling,1,1.0,,1,0.972121
+75,2,2200,ocean,hot_days,ocean,bike_pct,other,3651000 1235000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,0.972121,,1,1.0
+75,2,2200,ocean,hot_days,ocean,park_bike,equal,3651000 1235000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+75,2,2200,ocean,hot_days,ocean,park_bike,bike,3651000 1235000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+75,2,2200,ocean,hot_days,ocean,park_bike,other,3651000 1235000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+76,2,2200,lake,jan_f,lake,bike_network,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+76,2,2200,lake,jan_f,lake,bike_network,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+76,2,2200,lake,jan_f,lake,bike_network,other,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+76,2,2200,lake,jan_f,lake,bike_pct,equal,5010675 5548000 1714000,0,1,,1,0.574141,,1,0.574141,cycling,1,1.0,cycling,1,1.0
+76,2,2200,lake,jan_f,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,0.946768,cycling,1,0.946768
+76,2,2200,lake,jan_f,lake,bike_pct,other,5010675 1714000 5548000,0,1,,1,0.439798,,1,0.439798,cycling,1,0.972121,cycling,1,0.972121
+76,2,2200,lake,jan_f,lake,park_bike,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+76,2,2200,lake,jan_f,lake,park_bike,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+76,2,2200,lake,jan_f,lake,park_bike,other,5548000 2743000 5010675,1,1,,1,0.842828,,1,0.842828,cycling,1,0.842828,cycling,1,0.842828
+77,2,2200,lake,transit_pct,lake,bike_network,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+77,2,2200,lake,transit_pct,lake,bike_network,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+77,2,2200,lake,transit_pct,lake,bike_network,other,2743000 1714000 5548000,1,1,,1,0.812424,,1,0.812424,cycling,1,0.812424,cycling,1,0.812424
+77,2,2200,lake,transit_pct,lake,bike_pct,equal,5010675 5548000 1714000,0,1,,1,0.574141,,1,0.574141,cycling,1,1.0,cycling,1,1.0
+77,2,2200,lake,transit_pct,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,0.946768,cycling,1,0.946768
+77,2,2200,lake,transit_pct,lake,bike_pct,other,1714000 5010675 5548000,0,1,,0,0.226869,,0,0.226869,cycling,1,0.759192,cycling,1,0.759192
+77,2,2200,lake,transit_pct,lake,park_bike,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+77,2,2200,lake,transit_pct,lake,park_bike,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+77,2,2200,lake,transit_pct,lake,park_bike,other,2743000 1714000 5548000,1,1,,1,0.812424,,1,0.812424,cycling,1,0.812424,cycling,1,0.812424
+78,2,2200,lake,walk_pct,lake,bike_network,equal,5010675 2743000 5548000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+78,2,2200,lake,walk_pct,lake,bike_network,bike,2743000 5010675 5548000,1,1,,1,0.842828,priority,1,1.0,cycling,1,0.842828,priority,1,1.0
+78,2,2200,lake,walk_pct,lake,bike_network,other,5010675 2743000 5548000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+78,2,2200,lake,walk_pct,lake,bike_pct,equal,5010675 5548000 2743000,1,1,,1,0.972121,priority,1,0.972121,cycling,1,1.0,priority,1,0.972121
+78,2,2200,lake,walk_pct,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.972121,priority,1,0.736364,cycling,1,1.0,priority,1,0.736364
+78,2,2200,lake,walk_pct,lake,bike_pct,other,5010675 5548000 2743000,1,1,,1,0.972121,priority,1,0.972121,cycling,1,1.0,priority,1,0.972121
+78,2,2200,lake,walk_pct,lake,park_bike,equal,5010675 2743000 5548000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+78,2,2200,lake,walk_pct,lake,park_bike,bike,2743000 5010675 5548000,1,1,,1,0.842828,priority,1,1.0,cycling,1,0.842828,priority,1,1.0
+78,2,2200,lake,walk_pct,lake,park_bike,other,5010675 5548000 2743000,1,1,,1,0.972121,priority,1,0.972121,cycling,1,0.972121,priority,1,0.972121
+79,2,2200,lake,population,lake,bike_network,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+79,2,2200,lake,population,lake,bike_network,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+79,2,2200,lake,population,lake,bike_network,other,2743000 1714000 5548000,1,1,,1,0.812424,,1,0.812424,cycling,1,0.812424,cycling,1,0.812424
+79,2,2200,lake,population,lake,bike_pct,equal,5010675 5548000 1714000,0,1,,1,0.574141,,1,0.574141,cycling,1,1.0,cycling,1,1.0
+79,2,2200,lake,population,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,0.946768,cycling,1,0.946768
+79,2,2200,lake,population,lake,bike_pct,other,1714000 5010675 5548000,0,1,,0,0.226869,,0,0.226869,cycling,1,0.759192,cycling,1,0.759192
+79,2,2200,lake,population,lake,park_bike,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+79,2,2200,lake,population,lake,park_bike,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+79,2,2200,lake,population,lake,park_bike,other,2743000 5548000 1714000,1,1,,1,0.946768,,1,0.946768,cycling,1,0.946768,cycling,1,0.946768
+80,2,2200,lake,hot_days,lake,bike_network,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+80,2,2200,lake,hot_days,lake,bike_network,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+80,2,2200,lake,hot_days,lake,bike_network,other,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+80,2,2200,lake,hot_days,lake,bike_pct,equal,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,1.0,cycling,1,1.0
+80,2,2200,lake,hot_days,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,1.0,cycling,1,1.0
+80,2,2200,lake,hot_days,lake,bike_pct,other,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,1.0,cycling,1,1.0
+80,2,2200,lake,hot_days,lake,park_bike,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+80,2,2200,lake,hot_days,lake,park_bike,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+80,2,2200,lake,hot_days,lake,park_bike,other,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+81,1,2600,,jan_f,,bike_network,equal,0667000 5363000 1271000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+81,1,2600,,jan_f,,bike_network,bike,5363000 0667000 2743000,1,1,,1,0.789596,priority,1,1.0,cycling,1,0.789596,priority,1,1.0
+81,1,2600,,jan_f,,bike_network,other,1245000 1271000 1253000,0,0,,0,0.159697,priority,1,1.0,cycling,0,0.159697,priority,1,1.0
+81,1,2600,,jan_f,,bike_pct,equal,0667000 4123850 4159000,1,1,,1,0.745253,priority,1,0.745253,cycling,1,1.0,priority,1,0.745253
+81,1,2600,,jan_f,,bike_pct,bike,5010675 0667000 4123850,1,1,,0,0.319394,priority,0,0.201515,cycling,0,0.386566,priority,0,0.201515
+81,1,2600,,jan_f,,bike_pct,other,1245000 0667000 1271000,1,1,,0,0.372626,priority,1,0.812424,cycling,0,0.319394,priority,1,0.812424
+81,1,2600,,jan_f,,park_bike,equal,0667000 0477000 5363000,1,1,,1,0.812424,priority,1,0.812424,cycling,1,1.0,priority,1,0.812424
+81,1,2600,,jan_f,,park_bike,bike,5363000 0667000 4159000,1,1,,1,0.789596,priority,1,0.946768,cycling,1,0.69202,priority,1,0.946768
+81,1,2600,,jan_f,,park_bike,other,1245000 1271000 1253000,0,0,,0,0.159697,priority,1,1.0,cycling,0,0.0,priority,1,1.0
+82,1,2600,,transit_pct,,bike_network,equal,3651000 0667000 5363000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+82,1,2600,,transit_pct,,bike_network,bike,3651000 5363000 0667000,1,1,,1,0.972121,,1,0.972121,cycling,1,0.972121,cycling,1,0.972121
+82,1,2600,,transit_pct,,bike_network,other,3651000 0667000 1150000,1,1,,1,0.946768,,1,0.946768,cycling,1,0.946768,cycling,1,0.946768
+82,1,2600,,transit_pct,,bike_pct,equal,1150000 3651000 0667000,1,1,,0,0.386566,,0,0.386566,cycling,1,1.0,cycling,1,1.0
+82,1,2600,,transit_pct,,bike_pct,bike,5010675 1150000 0667000,0,1,,0,0.067172,,0,0.067172,cycling,0,0.372626,cycling,0,0.372626
+82,1,2600,,transit_pct,,bike_pct,other,3651000 1150000 0667000,1,1,,1,0.812424,,1,0.812424,cycling,1,0.842828,cycling,1,0.842828
+82,1,2600,,transit_pct,,park_bike,equal,3651000 0667000 1150000,1,1,,1,0.946768,,1,0.946768,cycling,1,1.0,cycling,1,1.0
+82,1,2600,,transit_pct,,park_bike,bike,3651000 5363000 0667000,1,1,,1,0.972121,,1,0.972121,cycling,1,0.812424,cycling,1,0.812424
+82,1,2600,,transit_pct,,park_bike,other,3651000 1150000 0667000,1,1,,1,0.812424,,1,0.812424,cycling,1,0.972121,cycling,1,0.972121
+83,1,2600,,walk_pct,,bike_network,equal,5010675 5363000 0667000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+83,1,2600,,walk_pct,,bike_network,bike,5363000 2743000 0667000,0,0,,1,0.523434,priority,1,1.0,cycling,1,0.523434,priority,1,1.0
+83,1,2600,,walk_pct,,bike_network,other,5010675 2507000 0667000,1,1,,1,0.798485,priority,1,1.0,cycling,1,0.798485,priority,1,1.0
+83,1,2600,,walk_pct,,bike_pct,equal,5010675 1150000 0667000,1,1,,1,0.798485,priority,1,0.798485,cycling,1,1.0,priority,1,0.798485
+83,1,2600,,walk_pct,,bike_pct,bike,5010675 1150000 0667000,1,1,,1,0.798485,priority,0,0.053232,cycling,1,1.0,priority,0,0.053232
+83,1,2600,,walk_pct,,bike_pct,other,5010675 2507000 1150000,1,1,,1,0.745253,priority,1,0.946768,cycling,1,0.812424,priority,1,0.946768
+83,1,2600,,walk_pct,,park_bike,equal,5010675 5363000 0667000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+83,1,2600,,walk_pct,,park_bike,bike,5363000 0667000 2743000,0,0,,1,0.629899,priority,1,0.972121,cycling,1,0.629899,priority,1,0.972121
+83,1,2600,,walk_pct,,park_bike,other,5010675 2507000 1150000,1,1,,1,0.745253,priority,1,0.946768,cycling,1,0.745253,priority,1,0.946768
+84,1,2600,,population,,bike_network,equal,3651000 5363000 2743000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+84,1,2600,,population,,bike_network,bike,3651000 2743000 5363000,1,1,,1,0.972121,priority,1,1.0,cycling,1,0.972121,priority,1,1.0
+84,1,2600,,population,,bike_network,other,3651000 0644000 4260000,1,1,,1,0.745253,priority,1,1.0,cycling,1,0.745253,priority,1,1.0
+84,1,2600,,population,,bike_pct,equal,3651000 5010675 0667000,1,1,,1,0.745253,priority,1,0.745253,cycling,1,1.0,priority,1,0.745253
+84,1,2600,,population,,bike_pct,bike,5010675 4123850 1150000,0,0,,0,0.0,priority,0,0.0,cycling,1,0.470202,priority,0,0.0
+84,1,2600,,population,,bike_pct,other,3651000 0644000 1714000,1,1,,1,0.745253,priority,1,0.946768,cycling,1,0.745253,priority,1,0.946768
+84,1,2600,,population,,park_bike,equal,3651000 5363000 2743000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+84,1,2600,,population,,park_bike,bike,3651000 5363000 2743000,1,1,,1,1.0,priority,1,0.972121,cycling,1,1.0,priority,1,0.972121
+84,1,2600,,population,,park_bike,other,3651000 0644000 4260000,1,1,,1,0.745253,priority,1,1.0,cycling,1,0.745253,priority,1,1.0
+85,1,2600,,hot_days,,bike_network,equal,5363000 2743000 0667000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,cycling,1,1.0
+85,1,2600,,hot_days,,bike_network,bike,2743000 5363000 0667000,1,1,,1,0.842828,priority,1,1.0,cycling,1,0.842828,cycling,1,0.842828
+85,1,2600,,hot_days,,bike_network,other,5363000 0667000 2743000,1,1,,1,0.972121,priority,1,1.0,cycling,1,0.972121,cycling,1,0.972121
+85,1,2600,,hot_days,,bike_pct,equal,5010675 0667000 4123850,0,1,,0,0.159697,priority,0,0.159697,cycling,1,1.0,cycling,1,1.0
+85,1,2600,,hot_days,,bike_pct,bike,5010675 4123850 0667000,0,1,,0,0.053232,priority,0,0.053232,cycling,1,0.972121,cycling,1,0.972121
+85,1,2600,,hot_days,,bike_pct,other,5010675 0667000 5363000,1,1,,0,0.266162,priority,0,0.30798,cycling,1,0.946768,cycling,1,0.946768
+85,1,2600,,hot_days,,park_bike,equal,5363000 2743000 0667000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,cycling,1,1.0
+85,1,2600,,hot_days,,park_bike,bike,5363000 2743000 0667000,1,1,,1,1.0,priority,1,0.842828,cycling,1,1.0,cycling,1,1.0
+85,1,2600,,hot_days,,park_bike,other,5363000 0667000 2743000,1,1,,1,0.972121,priority,1,1.0,cycling,1,0.972121,cycling,1,0.972121
+86,1,2600,any,jan_f,any,bike_network,equal,0667000 5363000 1271000,1,1,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+86,1,2600,any,jan_f,any,bike_network,bike,5363000 0667000 2743000,1,1,,1,0.789596,priority,1,1.0,beach,1,0.789596,beach,1,0.789596
+86,1,2600,any,jan_f,any,bike_network,other,1245000 1271000 0667000,1,1,,0,0.266162,priority,1,1.0,beach,0,0.266162,beach,0,0.266162
+86,1,2600,any,jan_f,any,bike_pct,equal,0667000 4159000 1245000,1,1,,1,0.745253,priority,1,0.745253,beach,1,0.745253,beach,1,0.745253
+86,1,2600,any,jan_f,any,bike_pct,bike,5010675 0667000 4159000,1,1,,0,0.319394,priority,0,0.201515,beach,0,0.319394,beach,0,0.319394
+86,1,2600,any,jan_f,any,bike_pct,other,1245000 0667000 1271000,1,1,,0,0.372626,priority,1,0.972121,beach,0,0.372626,beach,0,0.372626
+86,1,2600,any,jan_f,any,park_bike,equal,0667000 5363000 1271000,1,1,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+86,1,2600,any,jan_f,any,park_bike,bike,5363000 0667000 4159000,1,1,,1,0.789596,priority,1,0.946768,beach,1,0.789596,beach,1,0.789596
+86,1,2600,any,jan_f,any,park_bike,other,1245000 1271000 0667000,1,1,,0,0.266162,priority,1,1.0,beach,0,0.266162,beach,0,0.266162
+86,1,2600,any,jan_f,ocean,bike_network,equal,0667000 1245000 3651000,1,1,,1,0.745253,priority,1,0.745253,beach,1,1.0,beach,1,1.0
+86,1,2600,any,jan_f,ocean,bike_network,bike,0667000 3651000 0644000,1,1,,1,0.745253,priority,1,0.470202,beach,1,0.90495,beach,1,0.90495
+86,1,2600,any,jan_f,ocean,bike_network,other,1245000 0667000 0644000,1,1,,0,0.319394,priority,1,0.90495,beach,1,0.789596,beach,1,0.789596
+86,1,2600,any,jan_f,ocean,bike_pct,equal,0667000 1245000 0666000,1,1,,1,0.745253,priority,1,0.745253,beach,1,0.946768,beach,1,0.946768
+86,1,2600,any,jan_f,ocean,bike_pct,bike,0667000 1245000 3651000,1,1,,1,0.745253,priority,1,0.470202,beach,1,1.0,beach,1,1.0
+86,1,2600,any,jan_f,ocean,bike_pct,other,1245000 0667000 0666000,1,1,,0,0.319394,priority,1,0.90495,beach,1,0.789596,beach,1,0.789596
+86,1,2600,any,jan_f,ocean,park_bike,equal,0667000 1245000 3651000,1,1,,1,0.745253,priority,1,0.745253,beach,1,1.0,beach,1,1.0
+86,1,2600,any,jan_f,ocean,park_bike,bike,0667000 3651000 0666000,1,1,,1,0.745253,priority,1,0.470202,beach,1,0.90495,beach,1,0.90495
+86,1,2600,any,jan_f,ocean,park_bike,other,1245000 0667000 0666000,1,1,,0,0.319394,priority,1,0.90495,beach,1,0.789596,beach,1,0.789596
+86,1,2600,any,jan_f,lake,bike_network,equal,2743000 5548000 5010675,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+86,1,2600,any,jan_f,lake,bike_network,bike,2743000 5548000 5010675,0,0,,0,0.0,priority,1,0.372626,beach,1,1.0,beach,1,1.0
+86,1,2600,any,jan_f,lake,bike_network,other,2743000 5548000 5010675,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+86,1,2600,any,jan_f,lake,bike_pct,equal,5010675 5548000 1714000,0,0,,0,0.0,priority,0,0.0,beach,1,0.574141,beach,1,0.574141
+86,1,2600,any,jan_f,lake,bike_pct,bike,5010675 5548000 2743000,0,0,,0,0.0,priority,0,0.053232,beach,1,0.680606,beach,1,0.680606
+86,1,2600,any,jan_f,lake,bike_pct,other,5010675 1714000 5548000,0,0,,0,0.0,priority,0,0.0,beach,1,0.439798,beach,1,0.439798
+86,1,2600,any,jan_f,lake,park_bike,equal,2743000 5548000 5010675,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+86,1,2600,any,jan_f,lake,park_bike,bike,2743000 5548000 5010675,0,0,,0,0.0,priority,1,0.372626,beach,1,1.0,beach,1,1.0
+86,1,2600,any,jan_f,lake,park_bike,other,5548000 2743000 5010675,0,0,,0,0.0,priority,0,0.0,beach,1,0.842828,beach,1,0.842828
+86,1,2600,any,jan_f,bay,bike_network,equal,5363000 1271000 2507000,0,0,,1,0.629899,priority,1,0.629899,beach,1,1.0,beach,1,1.0
+86,1,2600,any,jan_f,bay,bike_network,bike,5363000 1271000 2507000,0,0,,1,0.629899,priority,1,0.745253,beach,1,1.0,beach,1,1.0
+86,1,2600,any,jan_f,bay,bike_network,other,1271000 5363000 2507000,0,0,,1,0.574141,priority,1,0.470202,beach,1,0.842828,beach,1,0.842828
+86,1,2600,any,jan_f,bay,bike_pct,equal,5363000 1271000 2507000,0,0,,1,0.629899,priority,1,0.629899,beach,1,1.0,beach,1,1.0
+86,1,2600,any,jan_f,bay,bike_pct,bike,5363000 2507000 1271000,0,0,,1,0.523434,priority,1,0.745253,beach,1,0.972121,beach,1,0.972121
+86,1,2600,any,jan_f,bay,bike_pct,other,1271000 5363000 2507000,0,0,,1,0.574141,priority,1,0.470202,beach,1,0.842828,beach,1,0.842828
+86,1,2600,any,jan_f,bay,park_bike,equal,5363000 1271000 2507000,0,0,,1,0.629899,priority,1,0.629899,beach,1,1.0,beach,1,1.0
+86,1,2600,any,jan_f,bay,park_bike,bike,5363000 1271000 2360545,0,0,,1,0.629899,priority,1,0.745253,beach,1,0.946768,beach,1,0.946768
+86,1,2600,any,jan_f,bay,park_bike,other,1271000 5363000 2507000,0,0,,1,0.574141,priority,1,0.470202,beach,1,0.842828,beach,1,0.842828
+86,1,2600,any,jan_f,river,bike_network,equal,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+86,1,2600,any,jan_f,river,bike_network,bike,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+86,1,2600,any,jan_f,river,bike_network,other,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+86,1,2600,any,jan_f,river,bike_pct,equal,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+86,1,2600,any,jan_f,river,bike_pct,bike,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+86,1,2600,any,jan_f,river,bike_pct,other,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+86,1,2600,any,jan_f,river,park_bike,equal,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+86,1,2600,any,jan_f,river,park_bike,bike,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+86,1,2600,any,jan_f,river,park_bike,other,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+87,1,2600,any,transit_pct,any,bike_network,equal,3651000 0667000 5363000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+87,1,2600,any,transit_pct,any,bike_network,bike,3651000 5363000 0667000,1,1,,1,0.972121,,1,0.972121,beach,1,0.972121,beach,1,0.972121
+87,1,2600,any,transit_pct,any,bike_network,other,3651000 0667000 2507000,1,1,,1,0.946768,,1,0.946768,beach,1,0.946768,beach,1,0.946768
+87,1,2600,any,transit_pct,any,bike_pct,equal,3651000 0667000 5010675,1,1,,1,0.946768,,1,0.946768,beach,1,0.946768,beach,1,0.946768
+87,1,2600,any,transit_pct,any,bike_pct,bike,5010675 0667000 4159000,0,1,,0,0.201515,,0,0.201515,beach,0,0.201515,beach,0,0.201515
+87,1,2600,any,transit_pct,any,bike_pct,other,3651000 0667000 2507000,1,1,,1,0.946768,,1,0.946768,beach,1,0.946768,beach,1,0.946768
+87,1,2600,any,transit_pct,any,park_bike,equal,3651000 0667000 5363000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+87,1,2600,any,transit_pct,any,park_bike,bike,3651000 5363000 0667000,1,1,,1,0.972121,,1,0.972121,beach,1,0.972121,beach,1,0.972121
+87,1,2600,any,transit_pct,any,park_bike,other,3651000 0667000 2507000,1,1,,1,0.946768,,1,0.946768,beach,1,0.946768,beach,1,0.946768
+87,1,2600,any,transit_pct,ocean,bike_network,equal,3651000 0667000 0644000,1,1,,1,0.946768,,1,0.946768,beach,1,1.0,beach,1,1.0
+87,1,2600,any,transit_pct,ocean,bike_network,bike,3651000 0667000 0644000,1,1,,1,0.946768,,1,0.946768,beach,1,1.0,beach,1,1.0
+87,1,2600,any,transit_pct,ocean,bike_network,other,3651000 0667000 0644000,1,1,,1,0.946768,,1,0.946768,beach,1,1.0,beach,1,1.0
+87,1,2600,any,transit_pct,ocean,bike_pct,equal,3651000 0667000 1245000,1,1,,1,0.946768,,1,0.946768,beach,1,0.946768,beach,1,0.946768
+87,1,2600,any,transit_pct,ocean,bike_pct,bike,0667000 3651000 1245000,1,1,,1,0.789596,,1,0.789596,beach,1,0.789596,beach,1,0.789596
+87,1,2600,any,transit_pct,ocean,bike_pct,other,3651000 0667000 1245000,1,1,,1,0.946768,,1,0.946768,beach,1,0.946768,beach,1,0.946768
+87,1,2600,any,transit_pct,ocean,park_bike,equal,3651000 0667000 0666000,1,1,,1,0.946768,,1,0.946768,beach,1,0.946768,beach,1,0.946768
+87,1,2600,any,transit_pct,ocean,park_bike,bike,3651000 0667000 0666000,1,1,,1,0.946768,,1,0.946768,beach,1,0.946768,beach,1,0.946768
+87,1,2600,any,transit_pct,ocean,park_bike,other,3651000 0667000 0644000,1,1,,1,0.946768,,1,0.946768,beach,1,1.0,beach,1,1.0
+87,1,2600,any,transit_pct,lake,bike_network,equal,2743000 5548000 5010675,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+87,1,2600,any,transit_pct,lake,bike_network,bike,2743000 5548000 5010675,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+87,1,2600,any,transit_pct,lake,bike_network,other,2743000 1714000 5548000,0,0,,0,0.0,,0,0.0,beach,1,0.812424,beach,1,0.812424
+87,1,2600,any,transit_pct,lake,bike_pct,equal,5010675 5548000 1714000,0,0,,0,0.0,,0,0.0,beach,1,0.574141,beach,1,0.574141
+87,1,2600,any,transit_pct,lake,bike_pct,bike,5010675 5548000 2743000,0,0,,0,0.0,,0,0.0,beach,1,0.680606,beach,1,0.680606
+87,1,2600,any,transit_pct,lake,bike_pct,other,1714000 5010675 5548000,0,0,,0,0.0,,0,0.0,beach,0,0.226869,beach,0,0.226869
+87,1,2600,any,transit_pct,lake,park_bike,equal,2743000 5548000 5010675,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+87,1,2600,any,transit_pct,lake,park_bike,bike,2743000 5548000 5010675,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+87,1,2600,any,transit_pct,lake,park_bike,other,2743000 1714000 5548000,0,0,,0,0.0,,0,0.0,beach,1,0.812424,beach,1,0.812424
+87,1,2600,any,transit_pct,bay,bike_network,equal,5363000 2507000 1271000,0,0,,1,0.372626,,1,0.372626,beach,1,1.0,beach,1,1.0
+87,1,2600,any,transit_pct,bay,bike_network,bike,5363000 2507000 1271000,0,0,,1,0.372626,,1,0.372626,beach,1,1.0,beach,1,1.0
+87,1,2600,any,transit_pct,bay,bike_network,other,2507000 5363000 1271000,0,0,,0,0.159697,,0,0.159697,beach,1,0.842828,beach,1,0.842828
+87,1,2600,any,transit_pct,bay,bike_pct,equal,2507000 5363000 2360545,0,0,,0,0.159697,,0,0.159697,beach,1,0.789596,beach,1,0.789596
+87,1,2600,any,transit_pct,bay,bike_pct,bike,5363000 2507000 2360545,0,0,,1,0.372626,,1,0.372626,beach,1,0.946768,beach,1,0.946768
+87,1,2600,any,transit_pct,bay,bike_pct,other,2507000 5363000 2360545,0,0,,0,0.159697,,0,0.159697,beach,1,0.789596,beach,1,0.789596
+87,1,2600,any,transit_pct,bay,park_bike,equal,5363000 2507000 2360545,0,0,,1,0.372626,,1,0.372626,beach,1,0.946768,beach,1,0.946768
+87,1,2600,any,transit_pct,bay,park_bike,bike,5363000 2507000 2360545,0,0,,1,0.372626,,1,0.372626,beach,1,0.946768,beach,1,0.946768
+87,1,2600,any,transit_pct,bay,park_bike,other,2507000 5363000 2360545,0,0,,0,0.159697,,0,0.159697,beach,1,0.789596,beach,1,0.789596
+87,1,2600,any,transit_pct,river,bike_network,equal,4159000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+87,1,2600,any,transit_pct,river,bike_network,bike,4159000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+87,1,2600,any,transit_pct,river,bike_network,other,4159000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+87,1,2600,any,transit_pct,river,bike_pct,equal,4159000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+87,1,2600,any,transit_pct,river,bike_pct,bike,4159000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+87,1,2600,any,transit_pct,river,bike_pct,other,4159000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+87,1,2600,any,transit_pct,river,park_bike,equal,4159000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+87,1,2600,any,transit_pct,river,park_bike,bike,4159000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+87,1,2600,any,transit_pct,river,park_bike,other,4159000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+88,1,2600,any,walk_pct,any,bike_network,equal,5010675 5363000 0667000,1,1,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+88,1,2600,any,walk_pct,any,bike_network,bike,5363000 2743000 0667000,0,1,,1,0.523434,priority,1,1.0,beach,1,0.523434,beach,1,0.523434
+88,1,2600,any,walk_pct,any,bike_network,other,5010675 2507000 0667000,1,1,,1,0.798485,priority,1,1.0,beach,1,0.798485,beach,1,0.798485
+88,1,2600,any,walk_pct,any,bike_pct,equal,5010675 0667000 2507000,1,1,,1,0.90495,priority,1,0.90495,beach,1,0.90495,beach,1,0.90495
+88,1,2600,any,walk_pct,any,bike_pct,bike,5010675 0667000 4159000,1,1,,1,0.90495,priority,0,0.159697,beach,1,0.90495,beach,1,0.90495
+88,1,2600,any,walk_pct,any,bike_pct,other,5010675 2507000 0667000,1,1,,1,0.798485,priority,1,1.0,beach,1,0.798485,beach,1,0.798485
+88,1,2600,any,walk_pct,any,park_bike,equal,5010675 5363000 0667000,1,1,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+88,1,2600,any,walk_pct,any,park_bike,bike,5363000 0667000 2743000,0,1,,1,0.629899,priority,1,0.972121,beach,1,0.629899,beach,1,0.629899
+88,1,2600,any,walk_pct,any,park_bike,other,5010675 2507000 0667000,1,1,,1,0.798485,priority,1,1.0,beach,1,0.798485,beach,1,0.798485
+88,1,2600,any,walk_pct,ocean,bike_network,equal,0667000 3651000 1245000,0,1,,1,0.372626,priority,1,0.372626,beach,1,1.0,beach,1,1.0
+88,1,2600,any,walk_pct,ocean,bike_network,bike,0667000 3651000 0644000,0,1,,1,0.372626,priority,1,0.372626,beach,1,0.946768,beach,1,0.946768
+88,1,2600,any,walk_pct,ocean,bike_network,other,0667000 3651000 1245000,0,1,,1,0.372626,priority,1,0.372626,beach,1,1.0,beach,1,1.0
+88,1,2600,any,walk_pct,ocean,bike_pct,equal,0667000 3651000 1245000,0,1,,1,0.372626,priority,1,0.372626,beach,1,1.0,beach,1,1.0
+88,1,2600,any,walk_pct,ocean,bike_pct,bike,0667000 3651000 1245000,0,1,,1,0.372626,priority,1,0.372626,beach,1,1.0,beach,1,1.0
+88,1,2600,any,walk_pct,ocean,bike_pct,other,0667000 3651000 1245000,0,1,,1,0.372626,priority,1,0.372626,beach,1,1.0,beach,1,1.0
+88,1,2600,any,walk_pct,ocean,park_bike,equal,0667000 3651000 0666000,0,1,,1,0.372626,priority,1,0.372626,beach,1,0.946768,beach,1,0.946768
+88,1,2600,any,walk_pct,ocean,park_bike,bike,0667000 3651000 0666000,0,1,,1,0.372626,priority,1,0.372626,beach,1,0.946768,beach,1,0.946768
+88,1,2600,any,walk_pct,ocean,park_bike,other,0667000 3651000 1245000,0,1,,1,0.372626,priority,1,0.372626,beach,1,1.0,beach,1,1.0
+88,1,2600,any,walk_pct,lake,bike_network,equal,5010675 2743000 5548000,1,0,,1,0.745253,priority,1,0.745253,beach,1,1.0,beach,1,1.0
+88,1,2600,any,walk_pct,lake,bike_network,bike,2743000 5010675 5548000,1,0,,0,0.319394,priority,1,0.470202,beach,1,0.842828,beach,1,0.842828
+88,1,2600,any,walk_pct,lake,bike_network,other,5010675 2743000 5548000,1,0,,1,0.745253,priority,1,0.745253,beach,1,1.0,beach,1,1.0
+88,1,2600,any,walk_pct,lake,bike_pct,equal,5010675 5548000 2743000,1,0,,1,0.745253,priority,1,0.745253,beach,1,0.972121,beach,1,0.972121
+88,1,2600,any,walk_pct,lake,bike_pct,bike,5010675 5548000 2743000,1,0,,1,0.745253,priority,0,0.067172,beach,1,0.972121,beach,1,0.972121
+88,1,2600,any,walk_pct,lake,bike_pct,other,5010675 5548000 2743000,1,0,,1,0.745253,priority,1,0.745253,beach,1,0.972121,beach,1,0.972121
+88,1,2600,any,walk_pct,lake,park_bike,equal,5010675 2743000 5548000,1,0,,1,0.745253,priority,1,0.745253,beach,1,1.0,beach,1,1.0
+88,1,2600,any,walk_pct,lake,park_bike,bike,2743000 5010675 5548000,1,0,,0,0.319394,priority,1,0.470202,beach,1,0.842828,beach,1,0.842828
+88,1,2600,any,walk_pct,lake,park_bike,other,5010675 5548000 2743000,1,0,,1,0.745253,priority,1,0.745253,beach,1,0.972121,beach,1,0.972121
+88,1,2600,any,walk_pct,bay,bike_network,equal,5363000 2507000 2360545,0,0,,1,0.470202,priority,1,0.470202,beach,1,1.0,beach,1,1.0
+88,1,2600,any,walk_pct,bay,bike_network,bike,5363000 2507000 2360545,0,0,,1,0.470202,priority,1,0.745253,beach,1,1.0,beach,1,1.0
+88,1,2600,any,walk_pct,bay,bike_network,other,2507000 5363000 2360545,0,0,,0,0.201515,priority,1,0.470202,beach,1,0.842828,beach,1,0.842828
+88,1,2600,any,walk_pct,bay,bike_pct,equal,2507000 5363000 2360545,0,0,,0,0.201515,priority,0,0.201515,beach,1,0.842828,beach,1,0.842828
+88,1,2600,any,walk_pct,bay,bike_pct,bike,5363000 2507000 2360545,0,0,,1,0.470202,priority,1,0.745253,beach,1,1.0,beach,1,1.0
+88,1,2600,any,walk_pct,bay,bike_pct,other,2507000 5363000 2360545,0,0,,0,0.201515,priority,1,0.470202,beach,1,0.842828,beach,1,0.842828
+88,1,2600,any,walk_pct,bay,park_bike,equal,5363000 2507000 2360545,0,0,,1,0.470202,priority,1,0.470202,beach,1,1.0,beach,1,1.0
+88,1,2600,any,walk_pct,bay,park_bike,bike,5363000 2360545 2507000,0,0,,1,0.470202,priority,1,0.745253,beach,1,0.972121,beach,1,0.972121
+88,1,2600,any,walk_pct,bay,park_bike,other,2507000 2360545 5363000,0,0,,0,0.067172,priority,1,0.470202,beach,1,0.736364,beach,1,0.736364
+88,1,2600,any,walk_pct,river,bike_network,equal,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+88,1,2600,any,walk_pct,river,bike_network,bike,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+88,1,2600,any,walk_pct,river,bike_network,other,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+88,1,2600,any,walk_pct,river,bike_pct,equal,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+88,1,2600,any,walk_pct,river,bike_pct,bike,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+88,1,2600,any,walk_pct,river,bike_pct,other,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+88,1,2600,any,walk_pct,river,park_bike,equal,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+88,1,2600,any,walk_pct,river,park_bike,bike,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+88,1,2600,any,walk_pct,river,park_bike,other,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+89,1,2600,any,population,any,bike_network,equal,3651000 5363000 2743000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+89,1,2600,any,population,any,bike_network,bike,3651000 2743000 5363000,1,1,,1,0.972121,,1,0.972121,beach,1,0.972121,beach,1,0.972121
+89,1,2600,any,population,any,bike_network,other,3651000 0644000 5363000,1,1,,1,0.812424,,1,0.812424,beach,1,0.812424,beach,1,0.812424
+89,1,2600,any,population,any,bike_pct,equal,3651000 5010675 0667000,1,1,,1,0.745253,,1,0.745253,beach,1,0.745253,beach,1,0.745253
+89,1,2600,any,population,any,bike_pct,bike,5010675 0667000 4159000,0,0,,0,0.0,,0,0.0,beach,0,0.0,beach,0,0.0
+89,1,2600,any,population,any,bike_pct,other,3651000 0644000 1714000,1,1,,1,0.745253,,1,0.745253,beach,1,0.745253,beach,1,0.745253
+89,1,2600,any,population,any,park_bike,equal,3651000 5363000 2743000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+89,1,2600,any,population,any,park_bike,bike,3651000 5363000 2743000,1,1,,1,1.0,,1,1.0,beach,1,1.0,beach,1,1.0
+89,1,2600,any,population,any,park_bike,other,3651000 0644000 5363000,1,1,,1,0.812424,,1,0.812424,beach,1,0.812424,beach,1,0.812424
+89,1,2600,any,population,ocean,bike_network,equal,3651000 0667000 0644000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+89,1,2600,any,population,ocean,bike_network,bike,3651000 0667000 0644000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+89,1,2600,any,population,ocean,bike_network,other,3651000 0644000 0667000,1,1,,1,0.745253,,1,0.745253,beach,1,0.972121,beach,1,0.972121
+89,1,2600,any,population,ocean,bike_pct,equal,3651000 0667000 0644000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+89,1,2600,any,population,ocean,bike_pct,bike,0667000 3651000 0644000,1,1,,0,0.319394,,0,0.319394,beach,1,0.842828,beach,1,0.842828
+89,1,2600,any,population,ocean,bike_pct,other,3651000 0644000 0667000,1,1,,1,0.745253,,1,0.745253,beach,1,0.972121,beach,1,0.972121
+89,1,2600,any,population,ocean,park_bike,equal,3651000 0667000 0644000,1,1,,1,0.745253,,1,0.745253,beach,1,1.0,beach,1,1.0
+89,1,2600,any,population,ocean,park_bike,bike,3651000 0667000 0666000,1,1,,1,0.745253,,1,0.745253,beach,1,0.946768,beach,1,0.946768
+89,1,2600,any,population,ocean,park_bike,other,3651000 0644000 0667000,1,1,,1,0.745253,,1,0.745253,beach,1,0.972121,beach,1,0.972121
+89,1,2600,any,population,lake,bike_network,equal,2743000 5548000 5010675,0,0,,1,0.372626,,1,0.372626,beach,1,1.0,beach,1,1.0
+89,1,2600,any,population,lake,bike_network,bike,2743000 5548000 5010675,0,0,,1,0.372626,,1,0.372626,beach,1,1.0,beach,1,1.0
+89,1,2600,any,population,lake,bike_network,other,2743000 1714000 5548000,0,0,,1,0.372626,,1,0.372626,beach,1,0.812424,beach,1,0.812424
+89,1,2600,any,population,lake,bike_pct,equal,5010675 5548000 1714000,0,0,,0,0.0,,0,0.0,beach,1,0.574141,beach,1,0.574141
+89,1,2600,any,population,lake,bike_pct,bike,5010675 5548000 2743000,0,0,,0,0.053232,,0,0.053232,beach,1,0.680606,beach,1,0.680606
+89,1,2600,any,population,lake,bike_pct,other,1714000 5010675 5548000,0,0,,0,0.0,,0,0.0,beach,0,0.226869,beach,0,0.226869
+89,1,2600,any,population,lake,park_bike,equal,2743000 5548000 5010675,0,0,,1,0.372626,,1,0.372626,beach,1,1.0,beach,1,1.0
+89,1,2600,any,population,lake,park_bike,bike,2743000 5548000 5010675,0,0,,1,0.372626,,1,0.372626,beach,1,1.0,beach,1,1.0
+89,1,2600,any,population,lake,park_bike,other,2743000 5548000 1714000,0,0,,1,0.372626,,1,0.372626,beach,1,0.946768,beach,1,0.946768
+89,1,2600,any,population,bay,bike_network,equal,5363000 1271000 2507000,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+89,1,2600,any,population,bay,bike_network,bike,5363000 1271000 2507000,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+89,1,2600,any,population,bay,bike_network,other,5363000 1271000 2507000,0,0,,1,0.470202,,1,0.470202,beach,1,1.0,beach,1,1.0
+89,1,2600,any,population,bay,bike_pct,equal,5363000 2507000 2360545,0,0,,1,0.470202,,1,0.470202,beach,1,0.90495,beach,1,0.90495
+89,1,2600,any,population,bay,bike_pct,bike,5363000 2507000 2360545,0,0,,1,0.470202,,1,0.470202,beach,1,0.90495,beach,1,0.90495
+89,1,2600,any,population,bay,bike_pct,other,5363000 2507000 1271000,0,0,,1,0.470202,,1,0.470202,beach,1,0.972121,beach,1,0.972121
+89,1,2600,any,population,bay,park_bike,equal,5363000 2507000 2360545,0,0,,1,0.470202,,1,0.470202,beach,1,0.90495,beach,1,0.90495
+89,1,2600,any,population,bay,park_bike,bike,5363000 2360545 2507000,0,0,,1,0.470202,,1,0.470202,beach,1,0.798485,beach,1,0.798485
+89,1,2600,any,population,bay,park_bike,other,5363000 2507000 2360545,0,0,,1,0.470202,,1,0.470202,beach,1,0.90495,beach,1,0.90495
+89,1,2600,any,population,river,bike_network,equal,4159000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+89,1,2600,any,population,river,bike_network,bike,4159000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+89,1,2600,any,population,river,bike_network,other,4159000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+89,1,2600,any,population,river,bike_pct,equal,4159000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+89,1,2600,any,population,river,bike_pct,bike,4159000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+89,1,2600,any,population,river,bike_pct,other,4159000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+89,1,2600,any,population,river,park_bike,equal,4159000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+89,1,2600,any,population,river,park_bike,bike,4159000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+89,1,2600,any,population,river,park_bike,other,4159000,0,0,,0,0.0,,0,0.0,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,any,bike_network,equal,5363000 2743000 0667000,1,1,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,any,bike_network,bike,2743000 5363000 0667000,1,1,,1,0.842828,priority,1,1.0,beach,1,0.842828,beach,1,0.842828
+90,1,2600,any,hot_days,any,bike_network,other,5363000 0667000 2743000,1,1,,1,0.972121,priority,1,1.0,beach,1,0.972121,beach,1,0.972121
+90,1,2600,any,hot_days,any,bike_pct,equal,5010675 0667000 4159000,0,1,,0,0.159697,priority,0,0.159697,beach,0,0.159697,beach,0,0.159697
+90,1,2600,any,hot_days,any,bike_pct,bike,5010675 0667000 4159000,0,1,,0,0.159697,priority,0,0.159697,beach,0,0.159697,beach,0,0.159697
+90,1,2600,any,hot_days,any,bike_pct,other,5010675 0667000 5363000,1,1,,0,0.266162,priority,0,0.30798,beach,0,0.266162,beach,0,0.266162
+90,1,2600,any,hot_days,any,park_bike,equal,5363000 2743000 0667000,1,1,,1,1.0,priority,1,1.0,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,any,park_bike,bike,5363000 2743000 0667000,1,1,,1,1.0,priority,1,0.842828,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,any,park_bike,other,5363000 0667000 2743000,1,1,,1,0.972121,priority,1,1.0,beach,1,0.972121,beach,1,0.972121
+90,1,2600,any,hot_days,ocean,bike_network,equal,0667000 3651000 0644000,0,1,,1,0.372626,priority,1,0.372626,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,ocean,bike_network,bike,0667000 3651000 0644000,0,1,,1,0.372626,priority,1,0.372626,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,ocean,bike_network,other,0667000 3651000 0644000,0,1,,1,0.372626,priority,1,0.470202,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,ocean,bike_pct,equal,0667000 3651000 0666000,0,1,,1,0.372626,priority,1,0.372626,beach,1,0.946768,beach,1,0.946768
+90,1,2600,any,hot_days,ocean,bike_pct,bike,0667000 3651000 0666000,0,1,,1,0.372626,priority,1,0.372626,beach,1,0.946768,beach,1,0.946768
+90,1,2600,any,hot_days,ocean,bike_pct,other,0667000 0666000 0644000,0,1,,1,0.372626,priority,1,0.470202,beach,1,0.798485,beach,1,0.798485
+90,1,2600,any,hot_days,ocean,park_bike,equal,0667000 3651000 0666000,0,1,,1,0.372626,priority,1,0.372626,beach,1,0.946768,beach,1,0.946768
+90,1,2600,any,hot_days,ocean,park_bike,bike,0667000 3651000 0666000,0,1,,1,0.372626,priority,1,0.372626,beach,1,0.946768,beach,1,0.946768
+90,1,2600,any,hot_days,ocean,park_bike,other,0667000 3651000 0666000,0,1,,1,0.372626,priority,1,0.470202,beach,1,0.946768,beach,1,0.946768
+90,1,2600,any,hot_days,lake,bike_network,equal,2743000 5548000 5010675,0,0,,1,0.470202,priority,1,0.470202,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,lake,bike_network,bike,2743000 5548000 5010675,0,0,,1,0.470202,priority,1,0.745253,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,lake,bike_network,other,2743000 5548000 5010675,0,0,,1,0.470202,priority,1,0.372626,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,lake,bike_pct,equal,5010675 5548000 2743000,0,0,,0,0.067172,priority,0,0.067172,beach,1,0.680606,beach,1,0.680606
+90,1,2600,any,hot_days,lake,bike_pct,bike,5010675 5548000 2743000,0,0,,0,0.067172,priority,0,0.106465,beach,1,0.680606,beach,1,0.680606
+90,1,2600,any,hot_days,lake,bike_pct,other,5010675 5548000 2743000,0,0,,0,0.067172,priority,0,0.053232,beach,1,0.680606,beach,1,0.680606
+90,1,2600,any,hot_days,lake,park_bike,equal,2743000 5548000 5010675,0,0,,1,0.470202,priority,1,0.470202,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,lake,park_bike,bike,2743000 5548000 5010675,0,0,,1,0.470202,priority,1,0.745253,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,lake,park_bike,other,2743000 5548000 5010675,0,0,,1,0.470202,priority,1,0.372626,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,bay,bike_network,equal,5363000 2360545 2507000,1,0,,1,0.745253,priority,1,0.745253,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,bay,bike_network,bike,5363000 1271000 2360545,1,0,,1,0.745253,priority,1,0.470202,beach,1,0.812424,beach,1,0.812424
+90,1,2600,any,hot_days,bay,bike_network,other,5363000 2360545 2507000,1,0,,1,0.745253,priority,1,0.745253,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,bay,bike_pct,equal,5363000 2507000 2360545,1,0,,1,0.745253,priority,1,0.745253,beach,1,0.972121,beach,1,0.972121
+90,1,2600,any,hot_days,bay,bike_pct,bike,5363000 2507000 2360545,1,0,,1,0.745253,priority,1,0.470202,beach,1,0.972121,beach,1,0.972121
+90,1,2600,any,hot_days,bay,bike_pct,other,5363000 2507000 2360545,1,0,,1,0.745253,priority,1,0.745253,beach,1,0.972121,beach,1,0.972121
+90,1,2600,any,hot_days,bay,park_bike,equal,5363000 2360545 2507000,1,0,,1,0.745253,priority,1,0.745253,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,bay,park_bike,bike,5363000 2360545 2507000,1,0,,1,0.745253,priority,1,0.470202,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,bay,park_bike,other,5363000 2360545 2507000,1,0,,1,0.745253,priority,1,0.745253,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,river,bike_network,equal,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,river,bike_network,bike,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,river,bike_network,other,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,river,bike_pct,equal,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,river,bike_pct,bike,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,river,bike_pct,other,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,river,park_bike,equal,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,river,park_bike,bike,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+90,1,2600,any,hot_days,river,park_bike,other,4159000,0,0,,0,0.0,priority,0,0.0,beach,1,1.0,beach,1,1.0
+91,1,2600,ocean,jan_f,ocean,bike_network,equal,0667000 1245000 3651000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+91,1,2600,ocean,jan_f,ocean,bike_network,bike,0667000 3651000 0644000,1,1,,1,0.90495,priority,1,1.0,cycling,1,0.90495,priority,1,1.0
+91,1,2600,ocean,jan_f,ocean,bike_network,other,1245000 0667000 0644000,1,1,,1,0.789596,priority,1,1.0,cycling,1,0.789596,priority,1,1.0
+91,1,2600,ocean,jan_f,ocean,bike_pct,equal,0667000 1245000 0666000,1,1,,1,0.946768,priority,1,0.946768,cycling,1,1.0,priority,1,0.946768
+91,1,2600,ocean,jan_f,ocean,bike_pct,bike,0667000 1245000 3651000,1,1,,1,1.0,priority,1,0.812424,cycling,1,0.946768,priority,1,0.812424
+91,1,2600,ocean,jan_f,ocean,bike_pct,other,1245000 0667000 0666000,1,1,,1,0.789596,priority,1,0.946768,cycling,1,0.842828,priority,1,0.946768
+91,1,2600,ocean,jan_f,ocean,park_bike,equal,0667000 1245000 3651000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+91,1,2600,ocean,jan_f,ocean,park_bike,bike,0667000 3651000 0666000,1,1,,1,0.90495,priority,1,0.946768,cycling,1,0.90495,priority,1,0.946768
+91,1,2600,ocean,jan_f,ocean,park_bike,other,1245000 0667000 0666000,1,1,,1,0.789596,priority,1,0.946768,cycling,1,0.789596,priority,1,0.946768
+92,1,2600,ocean,transit_pct,ocean,bike_network,equal,3651000 0667000 0644000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+92,1,2600,ocean,transit_pct,ocean,bike_network,bike,3651000 0667000 0644000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+92,1,2600,ocean,transit_pct,ocean,bike_network,other,3651000 0667000 0644000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+92,1,2600,ocean,transit_pct,ocean,bike_pct,equal,3651000 0667000 1245000,1,1,,1,0.946768,,1,0.946768,cycling,1,1.0,cycling,1,1.0
+92,1,2600,ocean,transit_pct,ocean,bike_pct,bike,0667000 3651000 1245000,1,1,,1,0.789596,,1,0.789596,cycling,1,0.842828,cycling,1,0.842828
+92,1,2600,ocean,transit_pct,ocean,bike_pct,other,3651000 0667000 1245000,1,1,,1,0.946768,,1,0.946768,cycling,1,1.0,cycling,1,1.0
+92,1,2600,ocean,transit_pct,ocean,park_bike,equal,3651000 0667000 0666000,1,1,,1,0.946768,,1,0.946768,cycling,1,1.0,cycling,1,1.0
+92,1,2600,ocean,transit_pct,ocean,park_bike,bike,3651000 0667000 0666000,1,1,,1,0.946768,,1,0.946768,cycling,1,1.0,cycling,1,1.0
+92,1,2600,ocean,transit_pct,ocean,park_bike,other,3651000 0667000 0644000,1,1,,1,1.0,,1,1.0,cycling,1,0.946768,cycling,1,0.946768
+93,1,2600,ocean,walk_pct,ocean,bike_network,equal,0667000 3651000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+93,1,2600,ocean,walk_pct,ocean,bike_network,bike,0667000 3651000 0644000,1,1,,1,0.946768,,1,0.946768,cycling,1,0.946768,,1,0.946768
+93,1,2600,ocean,walk_pct,ocean,bike_network,other,0667000 3651000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+93,1,2600,ocean,walk_pct,ocean,bike_pct,equal,0667000 3651000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+93,1,2600,ocean,walk_pct,ocean,bike_pct,bike,0667000 3651000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+93,1,2600,ocean,walk_pct,ocean,bike_pct,other,0667000 3651000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+93,1,2600,ocean,walk_pct,ocean,park_bike,equal,0667000 3651000 0666000,1,1,,1,0.946768,,1,0.946768,cycling,1,1.0,,1,0.946768
+93,1,2600,ocean,walk_pct,ocean,park_bike,bike,0667000 3651000 0666000,1,1,,1,0.946768,,1,0.946768,cycling,1,1.0,,1,0.946768
+93,1,2600,ocean,walk_pct,ocean,park_bike,other,0667000 3651000 1245000,1,1,,1,1.0,,1,1.0,cycling,1,0.946768,,1,1.0
+94,1,2600,ocean,population,ocean,bike_network,equal,3651000 0667000 0644000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,priority,1,1.0
+94,1,2600,ocean,population,ocean,bike_network,bike,3651000 0667000 0644000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,priority,1,1.0
+94,1,2600,ocean,population,ocean,bike_network,other,3651000 0644000 0667000,1,1,,1,0.972121,,1,0.972121,cycling,1,0.972121,priority,1,1.0
+94,1,2600,ocean,population,ocean,bike_pct,equal,3651000 0667000 0644000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,priority,1,1.0
+94,1,2600,ocean,population,ocean,bike_pct,bike,0667000 3651000 0644000,1,1,,1,0.842828,,1,0.842828,cycling,1,0.842828,priority,1,0.842828
+94,1,2600,ocean,population,ocean,bike_pct,other,3651000 0644000 0667000,1,1,,1,0.972121,,1,0.972121,cycling,1,0.972121,priority,1,1.0
+94,1,2600,ocean,population,ocean,park_bike,equal,3651000 0667000 0644000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,priority,1,1.0
+94,1,2600,ocean,population,ocean,park_bike,bike,3651000 0667000 0666000,1,1,,1,0.946768,,1,0.946768,cycling,1,0.946768,priority,1,0.946768
+94,1,2600,ocean,population,ocean,park_bike,other,3651000 0644000 0667000,1,1,,1,0.972121,,1,0.972121,cycling,1,0.972121,priority,1,1.0
+95,1,2600,ocean,hot_days,ocean,bike_network,equal,0667000 3651000 0644000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+95,1,2600,ocean,hot_days,ocean,bike_network,bike,0667000 3651000 0644000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+95,1,2600,ocean,hot_days,ocean,bike_network,other,0667000 3651000 0644000,1,1,,1,1.0,,1,1.0,cycling,1,1.0,,1,1.0
+95,1,2600,ocean,hot_days,ocean,bike_pct,equal,0667000 3651000 0666000,1,1,,1,0.946768,,1,0.946768,cycling,1,1.0,,1,0.946768
+95,1,2600,ocean,hot_days,ocean,bike_pct,bike,0667000 3651000 0666000,1,1,,1,0.946768,,1,0.946768,cycling,1,1.0,,1,0.946768
+95,1,2600,ocean,hot_days,ocean,bike_pct,other,0667000 0666000 0644000,1,1,,1,0.798485,,1,0.798485,cycling,1,0.90495,,1,0.798485
+95,1,2600,ocean,hot_days,ocean,park_bike,equal,0667000 3651000 0666000,1,1,,1,0.946768,,1,0.946768,cycling,1,1.0,,1,0.946768
+95,1,2600,ocean,hot_days,ocean,park_bike,bike,0667000 3651000 0666000,1,1,,1,0.946768,,1,0.946768,cycling,1,1.0,,1,0.946768
+95,1,2600,ocean,hot_days,ocean,park_bike,other,0667000 3651000 0666000,1,1,,1,0.946768,,1,0.946768,cycling,1,1.0,,1,0.946768
+96,1,2600,lake,jan_f,lake,bike_network,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+96,1,2600,lake,jan_f,lake,bike_network,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+96,1,2600,lake,jan_f,lake,bike_network,other,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+96,1,2600,lake,jan_f,lake,bike_pct,equal,5010675 5548000 1714000,0,1,,1,0.574141,,1,0.574141,cycling,1,1.0,cycling,1,1.0
+96,1,2600,lake,jan_f,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,0.946768,cycling,1,0.946768
+96,1,2600,lake,jan_f,lake,bike_pct,other,5010675 1714000 5548000,0,1,,1,0.439798,,1,0.439798,cycling,1,0.972121,cycling,1,0.972121
+96,1,2600,lake,jan_f,lake,park_bike,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+96,1,2600,lake,jan_f,lake,park_bike,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+96,1,2600,lake,jan_f,lake,park_bike,other,5548000 2743000 5010675,1,1,,1,0.842828,,1,0.842828,cycling,1,0.842828,cycling,1,0.842828
+97,1,2600,lake,transit_pct,lake,bike_network,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+97,1,2600,lake,transit_pct,lake,bike_network,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+97,1,2600,lake,transit_pct,lake,bike_network,other,2743000 1714000 5548000,1,1,,1,0.812424,,1,0.812424,cycling,1,0.812424,cycling,1,0.812424
+97,1,2600,lake,transit_pct,lake,bike_pct,equal,5010675 5548000 1714000,0,1,,1,0.574141,,1,0.574141,cycling,1,1.0,cycling,1,1.0
+97,1,2600,lake,transit_pct,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,0.946768,cycling,1,0.946768
+97,1,2600,lake,transit_pct,lake,bike_pct,other,1714000 5010675 5548000,0,1,,0,0.226869,,0,0.226869,cycling,1,0.759192,cycling,1,0.759192
+97,1,2600,lake,transit_pct,lake,park_bike,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+97,1,2600,lake,transit_pct,lake,park_bike,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+97,1,2600,lake,transit_pct,lake,park_bike,other,2743000 1714000 5548000,1,1,,1,0.812424,,1,0.812424,cycling,1,0.812424,cycling,1,0.812424
+98,1,2600,lake,walk_pct,lake,bike_network,equal,5010675 2743000 5548000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+98,1,2600,lake,walk_pct,lake,bike_network,bike,2743000 5010675 5548000,1,1,,1,0.842828,priority,1,1.0,cycling,1,0.842828,priority,1,1.0
+98,1,2600,lake,walk_pct,lake,bike_network,other,5010675 2743000 5548000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+98,1,2600,lake,walk_pct,lake,bike_pct,equal,5010675 5548000 2743000,1,1,,1,0.972121,priority,1,0.972121,cycling,1,1.0,priority,1,0.972121
+98,1,2600,lake,walk_pct,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.972121,priority,1,0.736364,cycling,1,1.0,priority,1,0.736364
+98,1,2600,lake,walk_pct,lake,bike_pct,other,5010675 5548000 2743000,1,1,,1,0.972121,priority,1,0.972121,cycling,1,1.0,priority,1,0.972121
+98,1,2600,lake,walk_pct,lake,park_bike,equal,5010675 2743000 5548000,1,1,,1,1.0,priority,1,1.0,cycling,1,1.0,priority,1,1.0
+98,1,2600,lake,walk_pct,lake,park_bike,bike,2743000 5010675 5548000,1,1,,1,0.842828,priority,1,1.0,cycling,1,0.842828,priority,1,1.0
+98,1,2600,lake,walk_pct,lake,park_bike,other,5010675 5548000 2743000,1,1,,1,0.972121,priority,1,0.972121,cycling,1,0.972121,priority,1,0.972121
+99,1,2600,lake,population,lake,bike_network,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+99,1,2600,lake,population,lake,bike_network,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+99,1,2600,lake,population,lake,bike_network,other,2743000 1714000 5548000,1,1,,1,0.812424,,1,0.812424,cycling,1,0.812424,cycling,1,0.812424
+99,1,2600,lake,population,lake,bike_pct,equal,5010675 5548000 1714000,0,1,,1,0.574141,,1,0.574141,cycling,1,1.0,cycling,1,1.0
+99,1,2600,lake,population,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,0.946768,cycling,1,0.946768
+99,1,2600,lake,population,lake,bike_pct,other,1714000 5010675 5548000,0,1,,0,0.226869,,0,0.226869,cycling,1,0.759192,cycling,1,0.759192
+99,1,2600,lake,population,lake,park_bike,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+99,1,2600,lake,population,lake,park_bike,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+99,1,2600,lake,population,lake,park_bike,other,2743000 5548000 1714000,1,1,,1,0.946768,,1,0.946768,cycling,1,0.946768,cycling,1,0.946768
+100,1,2600,lake,hot_days,lake,bike_network,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+100,1,2600,lake,hot_days,lake,bike_network,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+100,1,2600,lake,hot_days,lake,bike_network,other,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+100,1,2600,lake,hot_days,lake,bike_pct,equal,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,1.0,cycling,1,1.0
+100,1,2600,lake,hot_days,lake,bike_pct,bike,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,1.0,cycling,1,1.0
+100,1,2600,lake,hot_days,lake,bike_pct,other,5010675 5548000 2743000,1,1,,1,0.680606,,1,0.680606,cycling,1,1.0,cycling,1,1.0
+100,1,2600,lake,hot_days,lake,park_bike,equal,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+100,1,2600,lake,hot_days,lake,park_bike,bike,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0
+100,1,2600,lake,hot_days,lake,park_bike,other,2743000 5548000 5010675,1,1,,1,1.0,,1,1.0,cycling,1,1.0,cycling,1,1.0

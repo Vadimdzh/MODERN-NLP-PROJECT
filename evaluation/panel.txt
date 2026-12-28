@@ -1,0 +1,14 @@
+L1:ru X2:ru L1:en D4:ru X2:en C4:en X5:ru D2:ru
+V8:en X6:ru E8:ru S1:ru L6:en X7:ru E7:en V3:en
+X8:en D7:ru X5:en C5:en L3:en V7:ru X4:ru S5:en
+L4:en S6:ru S8:en V4:ru X1:ru C8:ru X8:ru C7:en
+V7:en L2:en L4:ru S2:en E4:en D3:en V1:en D6:en
+L7:en L8:ru X7:en D2:en S3:en X3:en D1:ru L3:ru
+X6:en D5:ru X1:en L2:ru X3:ru S3:ru E6:ru D5:en
+S7:en D8:en E1:en V5:en V2:ru V6:ru E5:en E5:ru
+L5:ru C3:ru C1:ru L8:en E3:ru L6:ru X4:en C5:ru
+L7:ru E3:en S4:ru C2:en C6:ru E2:ru L5:en S7:ru
+A1:ru A1:en A2:ru A2:en A3:ru A3:en A4:ru A4:en
+A5:ru A5:en A6:ru A6:en R1:ru R1:en R2:ru R2:en
+F1:ru F1:en F2:ru F2:en F3:ru F3:en F4:ru F4:en
+F5:ru F5:en F6:ru F6:en

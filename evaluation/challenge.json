@@ -1,0 +1,88 @@
+[
+  {
+    "id": "X1",
+    "ru": "Хочу самый большой город|Передумал. Теперь хочу город как Сиэтл по населению.",
+    "en": "Show the largest city|Actually, I want a place like Seattle in population.",
+    "expected": {
+      "ref": "Seattle, WA",
+      "near": "population"
+    }
+  },
+  {
+    "id": "X2",
+    "ru": "Можно на работу хоть на машине. Важно, чтобы до парков было удобно добираться на велосипеде.",
+    "en": "I can drive to work. I care about how accessible parks are by bicycle.",
+    "expected": {
+      "sort": "+park_bike"
+    }
+  },
+  {
+    "id": "X3",
+    "ru": "Сравни Портленд с Тампой|Имел в виду Портленд в штате Мэн.",
+    "en": "Compare Portland and Tampa|I meant Portland in Maine.",
+    "expected": {
+      "compare": [
+        "Portland, ME",
+        "Tampa, FL"
+      ],
+      "first_ask": "city"
+    }
+  },
+  {
+    "id": "X4",
+    "ru": "За квартиру с одной спальней строго меньше $1325. Важнее всего доля поездок на общественном транспорте.",
+    "en": "Strictly under $1,325 for one bedroom. Highest public transit commute share first.",
+    "expected": {
+      "beds": 1,
+      "cap": 1324,
+      "sort": "+transit_pct"
+    }
+  },
+  {
+    "id": "X5",
+    "ru": "В выходные хочется гулять среди старых кирпичных домов, слушать живой джаз и ходить по лесным тропам.",
+    "en": "On weekends I like old brick townhouses, live jazz, and forest trails.",
+    "expected": {
+      "features": [],
+      "interests": [
+        "atmosphere",
+        "social",
+        "nature"
+      ]
+    }
+  },
+  {
+    "id": "X6",
+    "ru": "У меня одна спальня, лимит $1400. Начало работы в 09:00 по Нью-Йорку. Круглый год не раньше 07:00 по месту. Сортируй по доле поездок на общественном транспорте.",
+    "en": "One bedroom, cap $1,400. Work starts at 09:00 New York time and must never start before 07:00 locally. Sort by highest transit commute share.",
+    "expected": {
+      "beds": 1,
+      "cap": 1400,
+      "work": true,
+      "sort": "+transit_pct"
+    }
+  },
+  {
+    "id": "X7",
+    "ru": "Не больше $1600 за две спальни, важен транспорт|Интересно, что изменится, если потолок станет $1200. Мои условия пока оставь как есть.",
+    "en": "Two bedrooms up to $1,600. Public transport matters|Show what would change at a $1,200 ceiling, while keeping my original budget on file.",
+    "expected": {
+      "beds": 2,
+      "cap": 1200,
+      "saved": 1600,
+      "sort": "+transit_pct"
+    }
+  },
+  {
+    "id": "X8",
+    "ru": "Хочу мягкую зиму и высокий процент поездок на общественном транспорте. Пока не знаю, что важнее.",
+    "en": "I want mild winters and a high share of public transit commutes. I don't yet know which is more important.",
+    "expected": {
+      "features": [
+        "jan_f",
+        "transit_pct"
+      ],
+      "interests": []
+    }
+  }
+]

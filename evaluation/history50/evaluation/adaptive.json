@@ -1,0 +1,100 @@
+[
+  {
+    "id": "A1",
+    "ru": "Нужен пляж, пока не решил какой. Хочу ездить на велосипеде. Покажи города и помоги определиться.",
+    "en": "I'd like a beach, not sure what kind yet. I want to ride a bike. Show options and help me decide.",
+    "seed": {},
+    "expected": {"ask":"beach","beach":"any","bike":"bike_network"}
+  },
+  {
+    "id": "A2",
+    "ru": "Одна спальня до $1400. Люблю велосипед, но пока не знаю, какие поездки буду совершать. Покажи варианты.",
+    "en": "One bedroom up to $1400. I like cycling but haven't decided which rides matter yet. Show options.",
+    "seed": {},
+    "expected": {"ask":"cycling","beds":1,"cap":1400,"bike":"bike_network"}
+  },
+  {
+    "id": "A3",
+    "ru": "Мне важна тёплая зима и нужен пляж. Пока не знаю, какой берег предпочитаю. С чего начать выбор?",
+    "en": "Mild winters and a beach matter to me. I'm undecided on the kind of shoreline. Where should I start?",
+    "seed": {},
+    "expected": {"ask":"beach","beach":"any","feature":"jan_f"}
+  },
+  {
+    "id": "A4",
+    "ru": "Хочу город с интересной архитектурой, но не определился со стилем. Покажи подборку и помоги выбрать стиль.",
+    "en": "I want interesting architecture but I'm undecided about the style. Show some cities and help me narrow it down.",
+    "seed": {},
+    "expected": {"ask":"atmosphere"}
+  },
+  {
+    "id": "A5",
+    "ru": "Только пляж у озера. Главный критерий — доля тех, кто ездит на работу на велосипеде.",
+    "en": "Lake beaches only. Rank by the share of people commuting by bike.",
+    "seed": {},
+    "expected": {"beach":"lake","sort":"+bike_pct"}
+  },
+  {
+    "id": "A6",
+    "ru": "Две спальни до $1800, важен доступ к паркам на велосипеде. Покажи сразу.",
+    "en": "Two bedrooms up to $1800. Rank cities by cycling access to parks. Show results now.",
+    "seed": {},
+    "expected": {"beds":2,"cap":1800,"sort":"+park_bike"}
+  },
+  {
+    "id": "R1",
+    "ru": "Важны мягкая зима и общественный транспорт. Покажи, какой город чаще входит в тройку, если менять приоритет.",
+    "en": "I want mild winters and public transit. Which city stays in the top three most often when the priority changes?",
+    "seed": {},
+    "expected": {"stable":["jan_f","transit_pct"]}
+  },
+  {
+    "id": "R2",
+    "ru": "Хочу большой город и высокий процент поездок на общественном транспорте. Покажи устойчивость тройки при смене приоритета.",
+    "en": "I'd like a large city and a high share of transit commutes. Show how stable the top three are as the priority changes.",
+    "seed": {},
+    "expected": {"stable":["population","transit_pct"]}
+  },
+  {
+    "id": "F1",
+    "ru": "На сколько минимально увеличить бюджет, чтобы подошло ещё 5 городов? Ничего не меняй.",
+    "en": "What's the smallest rent increase that would unlock 5 more cities? Keep my settings.",
+    "seed": {"bedrooms":1,"budget_usd":1400,"preferences":[{"feature":"transit_pct","direction":"max"}]},
+    "expected": {"more":5,"cap":1452,"eligible":34}
+  },
+  {
+    "id": "F2",
+    "ru": "Сколько минимум доплатить за аренду, чтобы добавить ещё два города у океана? Остальные условия сохрани.",
+    "en": "How much extra rent at minimum would add two more ocean cities? Keep the other conditions.",
+    "seed": {"bedrooms":1,"budget_usd":1400,"beach":"ocean","preferences":[{"feature":"transit_pct","direction":"max"}]},
+    "expected": {"more":2,"cap":1742,"eligible":3}
+  },
+  {
+    "id": "F3",
+    "ru": "Какой фильтр сильнее всего ограничивает выбор? Сколько будет городов без него?",
+    "en": "Which filter restricts my options the most? How many cities would qualify without it?",
+    "seed": {"bedrooms":1,"budget_usd":1400,"beach":"ocean","preferences":[{"feature":"transit_pct","direction":"max"}]},
+    "expected": {"remove":"beach","eligible":29}
+  },
+  {
+    "id": "F4",
+    "ru": "Что нужно поменять, чтобы Чикаго подошёл? Покажи вариант с тем же числом спален, но пока не применяй.",
+    "en": "What would make Chicago eligible? Show an option with the same bedroom count, without applying it.",
+    "seed": {"bedrooms":2,"budget_usd":1400,"preferences":[{"feature":"transit_pct","direction":"max"}]},
+    "expected": {"target":"1714000","cap":1467,"eligible":17}
+  },
+  {
+    "id": "F5",
+    "ru": "А если убрать условие о пляже? Покажи результат без сохранения.",
+    "en": "What if I drop the beach requirement? Show a preview without saving.",
+    "seed": {"bedrooms":1,"budget_usd":1400,"beach":"ocean","preferences":[{"feature":"transit_pct","direction":"max"}]},
+    "expected": {"preview":{"beach":null},"eligible":29}
+  },
+  {
+    "id": "F6",
+    "ru": "А если снизить лимит до $1200? Просто покажи, не сохраняй.",
+    "en": "What if I cut my limit to $1200? Just show me, don't save it.",
+    "seed": {"bedrooms":2,"budget_usd":1900,"preferences":[{"feature":"transit_pct","direction":"max"}]},
+    "expected": {"preview":{"budget_usd":1200},"eligible":2}
+  }
+]

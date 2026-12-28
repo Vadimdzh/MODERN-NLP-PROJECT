@@ -1,0 +1,160 @@
+[
+  {
+    "id": "L1",
+    "ru": "Хочу велик, сказку, пляж, людей",
+    "en": "I want bikes, a fairy tale, a beach and people",
+    "expected": {
+      "beach": "any",
+      "features": ["bike_network"],
+      "interests": ["atmosphere", "social"]
+    }
+  },
+  {
+    "id": "L2",
+    "ru": "Хочу велик, сказку, пляж, людей",
+    "en": "I want bikes, a fairy tale, a beach and people",
+    "expected": {
+      "beach": "any",
+      "beds": 1,
+      "cap": 1400,
+      "work": true,
+      "interests": ["atmosphere", "social"],
+      "features": [
+        "bike_network",
+        "transit_pct"
+      ]
+    }
+  },
+  {
+    "id": "L3",
+    "ru": "Хочу велик и пляж|Только океан",
+    "en": "I like cycling and beaches|Ocean only",
+    "expected": {
+      "beach": "ocean",
+      "sort": "+bike_network"
+    }
+  },
+  {
+    "id": "L4",
+    "ru": "Важно ездить на работу на велосипеде, хорошо бы ещё хорошие школы",
+    "en": "I prefer cycling to work, good schools would be a bonus",
+    "expected": {
+      "sort": "+bike_pct",
+      "unverified": true
+    }
+  },
+  {
+    "id": "L5",
+    "ru": "Ищу уютный город, люблю пешие прогулки",
+    "en": "A charming place where I can walk to work",
+    "expected": {
+      "features": ["walk_pct"],
+      "interests": ["atmosphere"]
+    }
+  },
+  {
+    "id": "L6",
+    "ru": "Только лучшие школы, даже если дорого",
+    "en": "Top schools are a must, regardless of cost",
+    "expected": {
+      "ask": "unsupported"
+    }
+  },
+  {
+    "id": "L7",
+    "ru": "Хочу пляж у озера, главнее всего мягкая зима",
+    "en": "Lake beach with mild winters as top priority",
+    "expected": {
+      "beach": "lake",
+      "sort": "+jan_f"
+    }
+  },
+  {
+    "id": "L8",
+    "ru": "Снимаю квартиру с 1 спальней за $1500, хочу у океана, поменьше жарких дней",
+    "en": "1 bedroom limit $1500, ocean beach and fewer hot days",
+    "expected": {
+      "beach": "ocean",
+      "beds": 1,
+      "cap": 1500,
+      "sort": "-hot_days"
+    }
+  },
+  {
+    "id": "V1",
+    "ru": "Одну спальню, до 1 270 долларов, зимой хочется потеплее",
+    "en": "1BR for $1,270 or less. Warmer winters please",
+    "expected": {
+      "beds": 1,
+      "cap": 1270,
+      "sort": "+jan_f"
+    }
+  },
+  {
+    "id": "V2",
+    "ru": "Как в Чикаго по населению",
+    "en": "Like Chicago by population",
+    "expected": {
+      "ref": "Chicago, IL",
+      "near": "population"
+    }
+  },
+  {
+    "id": "V3",
+    "ru": "Не более 1650 долларов на аренду, летом хочу прохладу|Две",
+    "en": "Rent should be at most $1650, prefer cool summers|Two",
+    "expected": {
+      "beds": 2,
+      "cap": 1650,
+      "sort": "-jul_f"
+    }
+  },
+  {
+    "id": "V4",
+    "ru": "Сравните Нью-Йорк и Вашингтон",
+    "en": "Compare New York and Washington",
+    "expected": {
+      "compare": [
+        "New York, NY",
+        "Washington, DC"
+      ]
+    }
+  },
+  {
+    "id": "V5",
+    "ru": "Хочу снимать две спальни, бюджет $1000|А если $1600?",
+    "en": "2 bedrooms, budget $1000|What if $1600?",
+    "expected": {
+      "beds": 2,
+      "cap": 1600,
+      "saved": 1000
+    }
+  },
+  {
+    "id": "V6",
+    "ru": "Ищу жильё до $1300|Одна спальня|Предпочту без жары",
+    "en": "Apartment up to $1,300|One bedroom|Avoid heat",
+    "expected": {
+      "beds": 1,
+      "cap": 1300,
+      "sort": "-hot_days"
+    }
+  },
+  {
+    "id": "V7",
+    "ru": "Хотелось бы побольше велодорожек, население от 1 млн",
+    "en": "Prefer bike lanes, population at least 1 million",
+    "expected": {
+      "minpop": 1000000,
+      "sort": "+bike_network"
+    }
+  },
+  {
+    "id": "V8",
+    "ru": "Сравни Портленд с Тампой",
+    "en": "Portland vs Tampa",
+    "expected": {
+      "ask": "city"
+    }
+  }
+]

@@ -1,0 +1,315 @@
+[
+  {
+    "id": "S1",
+    "ru": "Одна спальня до $1350, хочу мягкую зиму",
+    "en": "One bedroom up to $1350, mild winters",
+    "expected": {
+      "beds": 1,
+      "cap": 1350,
+      "sort": "+jan_f"
+    }
+  },
+  {
+    "id": "S2",
+    "ru": "Мне нужна квартира с двумя спальнями до 1800 долларов, хочу ездить на велосипеде",
+    "en": "Two bedrooms capped at $1800, I prefer biking",
+    "expected": {
+      "beds": 2,
+      "cap": 1800,
+      "sort": "+bike_network"
+    }
+  },
+  {
+    "id": "S3",
+    "ru": "Зарплата $96000 в год. На аренду максимум $1600, 1 спальня, люблю ходить пешком",
+    "en": "My salary is $96,000 a year. For a 1BR my rent limit is $1,600. I like walking",
+    "expected": {
+      "beds": 1,
+      "cap": 1600,
+      "sort": "+walk_pct"
+    }
+  },
+  {
+    "id": "S4",
+    "ru": "Город с населением от 500 тысяч, минимум жарких дней",
+    "en": "At least 500,000 residents, minimize hot days",
+    "expected": {
+      "minpop": 500000,
+      "sort": "-hot_days"
+    }
+  },
+  {
+    "id": "S5",
+    "ru": "Две спальни, бюджет 1700 долларов, важна прохлада летом",
+    "en": "2BR, budget $1,700. I want a cool summer",
+    "expected": {
+      "beds": 2,
+      "cap": 1700,
+      "sort": "-jul_f"
+    }
+  },
+  {
+    "id": "S6",
+    "ru": "Покажи самый крупный город с арендой за 1 спальню до $1200",
+    "en": "Largest city with a 1 bedroom for up to $1,200",
+    "expected": {
+      "beds": 1,
+      "cap": 1200,
+      "sort": "+population"
+    }
+  },
+  {
+    "id": "S7",
+    "ru": "Аренда не выше 1 800 долларов за одну спальню, январь не холоднее 0 °C. Нужен общественный транспорт",
+    "en": "1 bedroom, rent up to $1,800, January at least 32°F. Prefer public transit",
+    "expected": {
+      "beds": 1,
+      "cap": 1800,
+      "minjan": 32,
+      "sort": "+transit_pct"
+    }
+  },
+  {
+    "id": "S8",
+    "ru": "Хочу жить в небольшом городе и снимать две спальни до $2000",
+    "en": "I want a small city and two bedrooms up to $2,000",
+    "expected": {
+      "beds": 2,
+      "cap": 2000,
+      "sort": "-population"
+    }
+  },
+  {
+    "id": "D1",
+    "ru": "Одна спальня до 1500 долларов, важен транспорт|Теперь лимит 1200",
+    "en": "One bedroom up to $1500, prefer transit|Now cap it at 1200",
+    "expected": {
+      "beds": 1,
+      "cap": 1200,
+      "sort": "+transit_pct"
+    }
+  },
+  {
+    "id": "D2",
+    "ru": "Бюджет на жильё $1300, хочу ездить на велосипеде|Одна",
+    "en": "Rent limit $1300, prefer biking|One",
+    "expected": {
+      "beds": 1,
+      "cap": 1300,
+      "sort": "+bike_network"
+    }
+  },
+  {
+    "id": "D3",
+    "ru": "Одна спальня до $1100. Хочу мягкие зимы|Сними ограничение по цене",
+    "en": "One bedroom up to $1100. Mild winters|Remove the rent limit",
+    "expected": {
+      "beds": 1,
+      "sort": "+jan_f"
+    }
+  },
+  {
+    "id": "D4",
+    "ru": "1 спальня, не дороже 1400 долларов, развитый общественный транспорт|Исключи Чикаго",
+    "en": "One bedroom up to $1400, good public transit|Exclude Chicago",
+    "expected": {
+      "beds": 1,
+      "cap": 1400,
+      "sort": "+transit_pct",
+      "exclude": "Chicago, IL"
+    }
+  },
+  {
+    "id": "D5",
+    "ru": "Две спальни до $1900, важен транспорт|Что если снизить лимит до $1200?",
+    "en": "Two bedrooms up to $1900, transit|What if the limit is $1200?",
+    "expected": {
+      "beds": 2,
+      "cap": 1200,
+      "sort": "+transit_pct",
+      "saved": 1900
+    }
+  },
+  {
+    "id": "D6",
+    "ru": "Одна спальня до $1600. Хочу меньше жары|Лучше две",
+    "en": "One bedroom up to $1600. Less heat|Make it two",
+    "expected": {
+      "beds": 2,
+      "cap": 1600,
+      "sort": "-hot_days"
+    }
+  },
+  {
+    "id": "D7",
+    "ru": "Две спальни до $1200|Почему не Денвер?",
+    "en": "2 bedrooms up to $1200|Why not Denver?",
+    "expected": {
+      "why": "Denver, CO",
+      "gap": 806
+    }
+  },
+  {
+    "id": "D8",
+    "ru": "Одна спальня до $1450, нужен транспорт|Нет, бюджет $1800, две спальни",
+    "en": "One bedroom up to $1450, public transit|Actually $1800 for two bedrooms",
+    "expected": {
+      "beds": 2,
+      "cap": 1800,
+      "sort": "+transit_pct"
+    }
+  },
+  {
+    "id": "C1",
+    "ru": "Сравни Сиэтл, Бостон и Остин",
+    "en": "Compare Seattle, Boston and Austin",
+    "expected": {
+      "compare": [
+        "Seattle, WA",
+        "Boston, MA",
+        "Austin, TX"
+      ]
+    }
+  },
+  {
+    "id": "C2",
+    "ru": "Что дешевле, Майами или Денвер? Сравни аренду",
+    "en": "Which is cheaper, Miami or Denver? Compare rents",
+    "expected": {
+      "compare": [
+        "Miami, FL",
+        "Denver, CO"
+      ]
+    }
+  },
+  {
+    "id": "C3",
+    "ru": "Сопоставь Филадельфию и Чикаго",
+    "en": "Philadelphia vs Chicago",
+    "expected": {
+      "compare": [
+        "Philadelphia, PA",
+        "Chicago, IL"
+      ]
+    }
+  },
+  {
+    "id": "C4",
+    "ru": "Сравни Портленд в Орегоне и Портленд в Мэне",
+    "en": "Compare Portland, OR and Portland, ME",
+    "expected": {
+      "compare": [
+        "Portland, ME",
+        "Portland, OR"
+      ]
+    }
+  },
+  {
+    "id": "C5",
+    "ru": "Как Сиэтл по населению, но на 20% дешевле за одну спальню",
+    "en": "Similar to Seattle in population, 20% cheaper for a 1BR",
+    "expected": {
+      "beds": 1,
+      "cap": 1519,
+      "ref": "Seattle, WA",
+      "near": "population"
+    }
+  },
+  {
+    "id": "C6",
+    "ru": "Найди аналог Бостона по общественному транспорту",
+    "en": "Something like Boston in public transit",
+    "expected": {
+      "ref": "Boston, MA",
+      "near": "transit_pct"
+    }
+  },
+  {
+    "id": "C7",
+    "ru": "Хочу похожий на Денвер город по населению",
+    "en": "I want a place similar to Denver by population",
+    "expected": {
+      "ref": "Denver, CO",
+      "near": "population"
+    }
+  },
+  {
+    "id": "C8",
+    "ru": "Сравни Лос-Анджелес с Сан-Диего",
+    "en": "Compare Los Angeles with San Diego",
+    "expected": {
+      "compare": [
+        "Los Angeles, CA",
+        "San Diego, CA"
+      ]
+    }
+  },
+  {
+    "id": "E1",
+    "ru": "Похожий на Портленд город по населению",
+    "en": "Find a place like Portland by population",
+    "expected": {
+      "ask": "city"
+    }
+  },
+  {
+    "id": "E2",
+    "ru": "На аренду только $1450",
+    "en": "I can pay $1,450 in rent",
+    "expected": {
+      "ask": "bedrooms"
+    }
+  },
+  {
+    "id": "E3",
+    "ru": "Ищу город с лучшими школами",
+    "en": "I only care about top schools",
+    "expected": {
+      "ask": "unsupported"
+    }
+  },
+  {
+    "id": "E4",
+    "ru": "Бюджет €1200 за одну спальню",
+    "en": "€1200 for one bedroom",
+    "expected": {
+      "ask": "budget"
+    }
+  },
+  {
+    "id": "E5",
+    "ru": "Две спальни до $900",
+    "en": "Two bedrooms for up to $900",
+    "expected": {
+      "beds": 2,
+      "cap": 900,
+      "empty": 1043
+    }
+  },
+  {
+    "id": "E6",
+    "ru": "Одна спальня, строго дешевле $802",
+    "en": "One bedroom under $802",
+    "expected": {
+      "beds": 1,
+      "cap": 801,
+      "empty": 802
+    }
+  },
+  {
+    "id": "E7",
+    "ru": "Хочу только города, где больше 10 миллионов жителей",
+    "en": "Only cities above 10 million residents",
+    "expected": {
+      "minpop": 10000001
+    }
+  },
+  {
+    "id": "E8",
+    "ru": "Похожий на Остин, но не решил по каким критериям",
+    "en": "Like Austin, undecided on the criteria",
+    "expected": {
+      "ask": "preserve"
+    }
+  }
+]

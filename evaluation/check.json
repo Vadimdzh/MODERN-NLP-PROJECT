@@ -5,9 +5,10 @@
     "en": "I want bikes, a fairy tale, a beach and people",
     "expected": {
       "beach": "any",
-      "features": ["bike_pct"],
-      "interests": ["atmosphere", "social"],
-      "notes": [
+      "features": [
+        "bike_network"
+      ],
+      "interests": [
         "atmosphere",
         "social"
       ]
@@ -22,14 +23,13 @@
       "beds": 1,
       "cap": 1400,
       "work": true,
-      "interests": ["atmosphere", "social"],
-      "features": [
-        "bike_pct",
-        "transit_pct"
-      ],
-      "notes": [
+      "interests": [
         "atmosphere",
         "social"
+      ],
+      "features": [
+        "bike_network",
+        "transit_pct"
       ]
     }
   },
@@ -39,7 +39,7 @@
     "en": "I like cycling and beaches|Ocean only",
     "expected": {
       "beach": "ocean",
-      "sort": "+bike_pct"
+      "sort": "+bike_network"
     }
   },
   {
@@ -48,9 +48,7 @@
     "en": "I prefer cycling to work, good schools would be a bonus",
     "expected": {
       "sort": "+bike_pct",
-      "notes": [
-        "schools"
-      ]
+      "unverified": true
     }
   },
   {
@@ -58,9 +56,10 @@
     "ru": "Ищу уютный город, люблю пешие прогулки",
     "en": "A charming place where I can walk to work",
     "expected": {
-      "features": ["walk_pct"],
-      "interests": ["atmosphere"],
-      "notes": [
+      "features": [
+        "walk_pct"
+      ],
+      "interests": [
         "atmosphere"
       ]
     }
@@ -124,8 +123,8 @@
   },
   {
     "id": "V4",
-    "ru": "Сравните Нью-Йорк и Вашингтон",
-    "en": "Compare New York and Washington",
+    "ru": "Сравните Нью-Йорк и Вашингтон (округ Колумбия)",
+    "en": "Compare New York and Washington, DC",
     "expected": {
       "compare": [
         "New York, NY",

@@ -5,7 +5,7 @@
     "en": "One bedroom, median rent up to $1,400. I start at 9 am New York time and cannot start before 7 am locally year-round. Rank by highest public transit commute share.",
     "tool": "search",
     "args": {"patch":{"bedrooms":1,"budget_usd":1400,"work":{"zone":"America/New_York","start":"09:00","earliest_local":"07:00"},"preferences":[{"feature":"transit_pct","direction":"max","weight":3}]}},
-    "expected": {"eligible":24,"top":["1714000","4260000","4261000"]}
+    "expected": {"eligible":762,"top":["2513205","3419390","1714000"]}
   },
   {
     "id": "T02",
@@ -14,7 +14,7 @@
     "en": "Make that two bedrooms, keep everything else.",
     "tool": "search",
     "args": {"patch":{"bedrooms":2}},
-    "expected": {"eligible":8,"top":["4261000","2622000","3918000"]}
+    "expected": {"eligible":535,"top":["3402080","4261000","0937000"]}
   },
   {
     "id": "T03",
@@ -28,23 +28,23 @@
   {
     "id": "T04",
     "after": "T02",
-    "ru": "А что будет с бюджетом в 1000 долларов? Только покажи, не сохраняй.",
-    "en": "What if I cap it at $1,000? Preview only.",
+    "ru": "А что будет с бюджетом в 750 долларов? Только покажи, не сохраняй.",
+    "en": "What if I cap it at $750? Preview only.",
     "tool": "search",
-    "args": {"preview":true,"patch":{"budget_usd":1000}},
-    "expected": {"eligible":0,"min_budget":1043,"saved_budget":1400}
+    "args": {"preview":true,"patch":{"budget_usd":750}},
+    "expected": {"eligible":0,"min_budget":751,"saved_budget":1400}
   },
   {
     "id": "T05",
     "ru": "Хочу город, похожий на Портленд.",
     "en": "I want a city like Portland.",
     "tool":"ask",
-    "args":{"topic":"city","choices":["Portland, ME","Portland, OR"]},
+    "args":{"topic":"city","question":"Какой Портленд вы имеете в виду?","choices":["Portland, ME","Portland, OR"]},
     "expected":{"no_auto_resolve":true}
   },
   {
     "id":"T06",
-    "ru":"Сравни Чикаго, Денвер и Питтсбург по аренде с одной и двумя спальнями.",
+    "ru":"Сравни Чикаго, Денвер и Питтсбург (Пенсильвания) по аренде с одной и двумя спальнями.",
     "en":"Compare Chicago, Denver and Pittsburgh for one- and two-bedroom rents.",
     "tool":"compare",
     "args":{"places":["1714000","0820000","4261000"]},

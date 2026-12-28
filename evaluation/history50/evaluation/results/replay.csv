@@ -1,0 +1,81 @@
+﻿pair,case,lang,query,source,source_pair,before_ok,primary_ok,recorded_ok,replay_ok,replay_failure,available,used
+1,L1,ru,"Хочу велик, сказку, пляж, людей",final,1,1,0,0,1,,2,1
+2,X2,ru,"Можно на работу хоть на машине. Важно, чтобы до парков было удобно добираться на велосипеде.",primary,2,1,1,1,1,,1,1
+3,L1,en,"I want bikes, a fairy tale, a beach and people",final,2,0,1,1,1,,2,1
+4,D4,ru,"1 спальня, не дороже 1400 долларов, развитый общественный транспорт|Исключи Чикаго",primary,4,1,1,1,1,,2,2
+5,X2,en,I can drive to work. I care about how accessible parks are by bicycle.,primary,5,1,1,1,1,,1,1
+6,C4,en,"Compare Portland, OR and Portland, ME",primary,6,1,1,1,1,,1,1
+7,X5,ru,"В выходные хочется гулять среди старых кирпичных домов, слушать живой джаз и ходить по лесным тропам.",final,3,1,0,1,1,,1,1
+8,D2,ru,"Бюджет на жильё $1300, хочу ездить на велосипеде|Одна",primary,8,0,1,1,1,,2,2
+9,V8,en,Portland vs Tampa,primary,9,0,1,1,1,,1,1
+10,X6,ru,"У меня одна спальня, лимит $1400. Начало работы в 09:00 по Нью-Йорку. Круглый год не раньше 07:00 по месту. Сортируй по доле поездок на общественном транспорте.",primary,10,1,1,1,1,,1,1
+11,E8,ru,"Похожий на Остин, но не решил по каким критериям",primary,11,1,0,0,0,clarification,1,1
+12,S1,ru,"Одна спальня до $1350, хочу мягкую зиму",primary,12,1,1,1,1,,1,1
+13,L6,en,"Top schools are a must, regardless of cost",final,4,1,1,1,1,,1,1
+14,X7,ru,"Не больше $1600 за две спальни, важен транспорт|Интересно, что изменится, если потолок станет $1200. Мои условия пока оставь как есть.",primary,14,1,1,1,1,,2,2
+15,E7,en,Only cities above 10 million residents,primary,15,1,1,1,1,,1,1
+16,V3,en,"Rent should be at most $1650, prefer cool summers|Two",primary,16,0,1,1,1,,2,2
+17,X8,en,I want mild winters and a high share of public transit commutes. I don't yet know which is more important.,primary,17,0,1,1,1,,2,2
+18,D7,ru,Две спальни до $1200|Почему не Денвер?,primary,18,1,1,1,1,,2,2
+19,X5,en,"On weekends I like old brick townhouses, live jazz, and forest trails.",final,5,1,1,1,1,,1,1
+20,C5,en,"Similar to Seattle in population, 20% cheaper for a 1BR",primary,20,1,1,1,1,,1,1
+21,L3,en,I like cycling and beaches|Ocean only,primary,21,0,1,1,1,,2,2
+22,V7,ru,"Хотелось бы побольше велодорожек, население от 1 млн",primary,22,1,1,1,1,,1,1
+23,X4,ru,За квартиру с одной спальней строго меньше $1325. Важнее всего доля поездок на общественном транспорте.,primary,23,0,1,1,1,,1,1
+24,S5,en,"2BR, budget $1,700. I want a cool summer",primary,24,1,1,1,1,,1,1
+25,L4,en,"I prefer cycling to work, good schools would be a bonus",final,6,0,0,1,1,,1,1
+26,S6,ru,Покажи самый крупный город с арендой за 1 спальню до $1200,primary,26,0,1,1,1,,1,1
+27,S8,en,"I want a small city and two bedrooms up to $2,000",primary,27,1,1,1,1,,1,1
+28,V4,ru,Сравните Нью-Йорк и Вашингтон,primary,28,1,1,1,1,,1,1
+29,X1,ru,Хочу самый большой город|Передумал. Теперь хочу город как Сиэтл по населению.,primary,29,1,1,1,1,,2,2
+30,C8,ru,Сравни Лос-Анджелес с Сан-Диего,primary,30,1,1,1,1,,1,1
+31,X8,ru,"Хочу мягкую зиму и высокий процент поездок на общественном транспорте. Пока не знаю, что важнее.",primary,31,0,1,1,1,,2,2
+32,C7,en,I want a place similar to Denver by population,primary,32,1,1,1,1,,1,1
+33,V7,en,"Prefer bike lanes, population at least 1 million",primary,33,1,1,1,1,,1,1
+34,L2,en,"I want bikes, a fairy tale, a beach and people",final,7,0,0,1,1,,2,1
+35,L4,ru,"Важно ездить на работу на велосипеде, хорошо бы ещё хорошие школы",final,8,1,0,1,1,,1,1
+36,S2,en,"Two bedrooms capped at $1800, I prefer biking",primary,36,0,1,1,1,,1,1
+37,E4,en,€1200 for one bedroom,primary,37,1,1,1,1,,1,1
+38,D3,en,One bedroom up to $1100. Mild winters|Remove the rent limit,primary,38,1,1,1,1,,2,2
+39,V1,en,"1BR for $1,270 or less. Warmer winters please",primary,39,1,1,1,1,,1,1
+40,D6,en,One bedroom up to $1600. Less heat|Make it two,primary,40,1,1,1,1,,2,2
+41,L7,en,Lake beach with mild winters as top priority,primary,41,1,1,1,1,,1,1
+42,L8,ru,"Снимаю квартиру с 1 спальней за $1500, хочу у океана, поменьше жарких дней",primary,42,1,1,1,1,,1,1
+43,X7,en,"Two bedrooms up to $1,600. Public transport matters|Show what would change at a $1,200 ceiling, while keeping my original budget on file.",primary,43,1,1,1,1,,2,2
+44,D2,en,"Rent limit $1300, prefer biking|One",primary,44,0,1,1,1,,2,2
+45,S3,en,"My salary is $96,000 a year. For a 1BR my rent limit is $1,600. I like walking",primary,45,1,1,1,1,,1,1
+46,X3,en,Compare Portland and Tampa|I meant Portland in Maine.,primary,46,1,1,1,1,,2,2
+47,D1,ru,"Одна спальня до 1500 долларов, важен транспорт|Теперь лимит 1200",primary,47,0,1,1,1,,2,2
+48,L3,ru,Хочу велик и пляж|Только океан,primary,48,1,1,1,1,,2,2
+49,X6,en,"One bedroom, cap $1,400. Work starts at 09:00 New York time and must never start before 07:00 locally. Sort by highest transit commute share.",primary,49,1,1,1,1,,1,1
+50,D5,ru,"Две спальни до $1900, важен транспорт|Что если снизить лимит до $1200?",primary,50,1,1,1,1,,2,2
+51,X1,en,"Show the largest city|Actually, I want a place like Seattle in population.",primary,51,1,1,1,1,,2,2
+52,L2,ru,"Хочу велик, сказку, пляж, людей",final,9,0,0,1,1,,2,1
+53,X3,ru,Сравни Портленд с Тампой|Имел в виду Портленд в штате Мэн.,primary,53,1,1,1,1,,2,2
+54,S3,ru,"Зарплата $96000 в год. На аренду максимум $1600, 1 спальня, люблю ходить пешком",primary,54,1,1,1,1,,1,1
+55,E6,ru,"Одна спальня, строго дешевле $802",primary,55,0,1,1,1,,1,1
+56,D5,en,"Two bedrooms up to $1900, transit|What if the limit is $1200?",primary,56,1,1,1,1,,2,2
+57,S7,en,"1 bedroom, rent up to $1,800, January at least 32°F. Prefer public transit",primary,57,1,1,1,1,,1,1
+58,D8,en,"One bedroom up to $1450, public transit|Actually $1800 for two bedrooms",primary,58,1,1,1,1,,2,2
+59,E1,en,Find a place like Portland by population,primary,59,1,0,0,0,clarification,1,1
+60,V5,en,"2 bedrooms, budget $1000|What if $1600?",primary,60,0,1,1,1,,2,2
+61,V2,ru,Как в Чикаго по населению,primary,61,0,1,1,1,,1,1
+62,V6,ru,Ищу жильё до $1300|Одна спальня|Предпочту без жары,primary,62,0,1,1,1,,3,3
+63,E5,en,Two bedrooms for up to $900,primary,63,1,1,1,1,,1,1
+64,E5,ru,Две спальни до $900,primary,64,1,1,1,1,,1,1
+65,L5,ru,"Ищу уютный город, люблю пешие прогулки",final,10,1,1,1,1,,2,1
+66,C3,ru,Сопоставь Филадельфию и Чикаго,primary,66,1,1,1,1,,1,1
+67,C1,ru,"Сравни Сиэтл, Бостон и Остин",primary,67,1,1,1,1,,1,1
+68,L8,en,"1 bedroom limit $1500, ocean beach and fewer hot days",primary,68,1,1,1,1,,1,1
+69,E3,ru,Ищу город с лучшими школами,final,11,1,0,1,1,,1,1
+70,L6,ru,"Только лучшие школы, даже если дорого",final,12,1,0,1,1,,1,1
+71,X4,en,"Strictly under $1,325 for one bedroom. Highest public transit commute share first.",primary,71,0,1,1,1,,1,1
+72,C5,ru,"Как Сиэтл по населению, но на 20% дешевле за одну спальню",primary,72,1,1,1,1,,1,1
+73,L7,ru,"Хочу пляж у озера, главнее всего мягкая зима",primary,73,1,1,1,1,,1,1
+74,E3,en,I only care about top schools,final,13,1,0,1,1,,1,1
+75,S4,ru,"Город с населением от 500 тысяч, минимум жарких дней",primary,75,0,0,0,0,top3,1,1
+76,C2,en,"Which is cheaper, Miami or Denver? Compare rents",primary,76,1,1,1,1,,1,1
+77,C6,ru,Найди аналог Бостона по общественному транспорту,primary,77,1,1,1,1,,1,1
+78,E2,ru,На аренду только $1450,primary,78,1,1,1,1,,1,1
+79,L5,en,A charming place where I can walk to work,final,14,0,1,1,1,,2,1
+80,S7,ru,"Аренда не выше 1 800 долларов за одну спальню, январь не холоднее 0 °C. Нужен общественный транспорт",primary,80,1,1,1,1,,1,1

@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="name description">
 <title id="name">Архитектура CityMatch AI</title>
-<desc id="description">Streamlit направляет запрос координатору. DeepSeek выбирает следующий инструмент, Python проверяет ограничения по локальному каталогу. Результаты возвращаются через координатор. В ручном режиме форма запускает те же инструменты.</desc>
+<desc id="description">Streamlit передаёт запрос агенту. DeepSeek выбирает инструмент. Python проверяет аргументы и рассчитывает выдачу. Когда трактовка или приоритеты влияют на выбор, DeepSeek решает, стоит ли уточнить предпочтения.</desc>
 <rect width="1600" height="900" fill="#F6F7F1"/>
 <g font-family="Arial, sans-serif">
 <text x="65" y="64" font-size="21" font-weight="bold" fill="#006956" text-anchor="start">CITYMATCH AI     /     АРХИТЕКТУРА</text>
-<text x="1535" y="64" font-size="21" font-weight="bold" fill="#465F68" text-anchor="end">RU  +  EN     ·     50 ГОРОДОВ США</text>
+<text x="1535" y="64" font-size="21" font-weight="bold" fill="#465F68" text-anchor="end">RU  +  EN     ·     1 431 НАСЕЛЁННЫЙ ПУНКТ</text>
 <text x="63" y="132" font-size="54" font-weight="bold" fill="#122F3D" text-anchor="start">Как агент подбирает город</text>
 <rect x="65" y="185" width="407" height="112" rx="20" fill="#E7ECEC" stroke="none" stroke-width="2"/>
 <text x="88" y="230" font-size="26" font-weight="bold" fill="#122F3D" text-anchor="start">Состояние сессии</text>
-<text x="88" y="268" font-size="22" font-weight="normal" fill="#465F68" text-anchor="start">Профиль, история, сценарий</text>
+<text x="88" y="268" font-size="22" font-weight="normal" fill="#465F68" text-anchor="start">Профиль, история, пробный расчёт</text>
 <rect x="600" y="185" width="400" height="112" rx="20" fill="#F9E6CF" stroke="none" stroke-width="2"/>
 <text x="624" y="229" font-size="28" font-weight="bold" fill="#985116" text-anchor="start">DeepSeek API</text>
 <text x="624" y="268" font-size="22" font-weight="normal" fill="#985116" text-anchor="start">Выбор следующего действия</text>
 <rect x="1128" y="185" width="407" height="112" rx="20" fill="#DDEFE6" stroke="none" stroke-width="2"/>
-<text x="1152" y="230" font-size="26" font-weight="bold" fill="#006956" text-anchor="start">Локальный каталог</text>
-<text x="1152" y="268" font-size="22" font-weight="normal" fill="#006956" text-anchor="start">ACS, NOAA, часовые пояса</text>
+<text x="1152" y="230" font-size="26" font-weight="bold" fill="#006956" text-anchor="start">Каталог и описания</text>
+<text x="1152" y="268" font-size="22" font-weight="normal" fill="#006956" text-anchor="start">ACS, NOAA, BNA, пляжи и E5</text>
 <path d="M269 297 V381" fill="none" stroke="#486778" stroke-width="3"/>
 <path d="M-14 -7L0 0L-14 7Z" transform="translate(269 381) rotate(90)" fill="#486778"/>
 <path d="M-14 -7L0 0L-14 7Z" transform="translate(269 297) rotate(-90)" fill="#486778"/>
@@ -24,7 +24,7 @@
 <path d="M1331 297 V381" fill="none" stroke="#486778" stroke-width="3"/>
 <path d="M-14 -7L0 0L-14 7Z" transform="translate(1331 381) rotate(90)" fill="#486778"/>
 <text x="815" y="346" font-size="17" font-weight="bold" fill="#985116" text-anchor="start">HTTPS</text>
-<text x="1346" y="346" font-size="17" font-weight="bold" fill="#006956" text-anchor="start">CSV</text>
+<text x="1346" y="346" font-size="17" font-weight="bold" fill="#006956" text-anchor="start">CSV, JSON, NPZ</text>
 <rect x="65" y="383" width="407" height="268" rx="20" fill="#FFFFFF" stroke="#CDDCDB" stroke-width="2"/>
 <text x="89" y="426" font-size="18" font-weight="bold" fill="#006956" text-anchor="start">01    STREAMLIT</text>
 <text x="89" y="476" font-size="32" font-weight="bold" fill="#122F3D" text-anchor="start">Диалог и карта</text>
@@ -33,16 +33,16 @@
 <text x="89" y="608" font-size="22" font-weight="normal" fill="#465F68" text-anchor="start">Сравнение и причины выбора</text>
 <rect x="600" y="383" width="400" height="268" rx="20" fill="#122F3D" stroke="#122F3D" stroke-width="2"/>
 <text x="624" y="426" font-size="18" font-weight="bold" fill="#98E6C6" text-anchor="start">02    PYTHON  +  PYDANTIC</text>
-<text x="624" y="476" font-size="32" font-weight="bold" fill="#FFFFFF" text-anchor="start">Координатор</text>
-<text x="624" y="526" font-size="22" font-weight="normal" fill="#D8E9EB" text-anchor="start">Проверка вызовов</text>
-<text x="624" y="567" font-size="22" font-weight="normal" fill="#D8E9EB" text-anchor="start">Управление шагами агента</text>
+<text x="624" y="476" font-size="32" font-weight="bold" fill="#FFFFFF" text-anchor="start">Агент</text>
+<text x="624" y="526" font-size="22" font-weight="normal" fill="#D8E9EB" text-anchor="start">Проверка аргументов</text>
+<text x="624" y="567" font-size="22" font-weight="normal" fill="#D8E9EB" text-anchor="start">Выбор доступных действий</text>
 <text x="624" y="608" font-size="22" font-weight="normal" fill="#D8E9EB" text-anchor="start">Подтверждение изменений</text>
 <rect x="1128" y="383" width="407" height="268" rx="20" fill="#FFFFFF" stroke="#CDDCDB" stroke-width="2"/>
 <text x="1152" y="426" font-size="18" font-weight="bold" fill="#006956" text-anchor="start">03    PYTHON</text>
 <text x="1152" y="476" font-size="32" font-weight="bold" fill="#122F3D" text-anchor="start">Инструменты</text>
-<text x="1152" y="526" font-size="22" font-weight="normal" fill="#465F68" text-anchor="start">Бюджет и график работы</text>
-<text x="1152" y="567" font-size="22" font-weight="normal" fill="#465F68" text-anchor="start">Рейтинг и похожесть</text>
-<text x="1152" y="608" font-size="22" font-weight="normal" fill="#465F68" text-anchor="start">Поиск компромиссов</text>
+<text x="1152" y="526" font-size="22" font-weight="normal" fill="#465F68" text-anchor="start">resolve_city, фильтры, график</text>
+<text x="1152" y="567" font-size="22" font-weight="normal" fill="#465F68" text-anchor="start">Рейтинг и поиск по E5</text>
+<text x="1152" y="608" font-size="22" font-weight="normal" fill="#465F68" text-anchor="start">Устойчивость и пороги</text>
 <path d="M472 470 H597" fill="none" stroke="#486778" stroke-width="3"/>
 <path d="M-14 -7L0 0L-14 7Z" transform="translate(598 470) rotate(0)" fill="#486778"/>
 <path d="M600 565 H475" fill="none" stroke="#486778" stroke-width="3"/>
@@ -55,12 +55,9 @@
 <path d="M-14 -7L0 0L-14 7Z" transform="translate(1002 565) rotate(180)" fill="#486778"/>
 <text x="1064" y="454" font-size="19" font-weight="bold" fill="#465F68" text-anchor="middle">Вызов</text>
 <text x="1064" y="549" font-size="19" font-weight="bold" fill="#465F68" text-anchor="middle">Факты</text>
-<path d="M269 652 V716 H1331 V654" fill="none" stroke="#006956" stroke-width="3" stroke-dasharray="9 7"/>
-<path d="M-14 -7L0 0L-14 7Z" transform="translate(1331 654) rotate(-90)" fill="#006956"/>
-<rect x="515" y="690" width="570" height="48" rx="20" fill="#F6F7F1" stroke="none" stroke-width="2"/>
-<text x="800" y="724" font-size="24" font-weight="bold" fill="#006956" text-anchor="middle">Ручной режим при недоступности API</text>
+<text x="800" y="724" font-size="25" font-weight="bold" fill="#006956" text-anchor="middle">Python сравнивает варианты, DeepSeek решает, что уточнить и когда закончить</text>
 <path d="M65 787 H1535" fill="none" stroke="#D9E1DE" stroke-width="3"/>
 <text x="65" y="841" font-size="23" font-weight="bold" fill="#122F3D" text-anchor="start">До запуска</text>
-<text x="247" y="841" font-size="23" font-weight="normal" fill="#465F68" text-anchor="start">10 пакетов ACS и 50 метеостанций NOAA     →     проверка полей     →     50 строк, 23 столбца</text>
+<text x="247" y="841" font-size="23" font-weight="normal" fill="#465F68" text-anchor="start">Готовим справочник названий, проверяем пляжи и кодируем 4 293 двуязычные карточки в 8 586 векторов E5</text>
 </g>
 </svg>

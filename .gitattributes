@@ -1,3 +1,10 @@
-data/cities.csv text eol=lf
-data/raw/states-10m.json -text
 *.py text eol=lf
+data/*.csv text eol=lf
+data/*.json -text
+data/*.txt text eol=lf
+data/raw/states-10m.json -text
+examples/*.json text eol=lf
+evaluation/*.json text eol=lf
+evaluation/panel.txt text eol=lf
+*.npz -text
+*.zip -text

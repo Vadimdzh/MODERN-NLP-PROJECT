@@ -1,17 +1,1106 @@
 {
- "1714000":["lake","North Avenue Beach","https://www.chicagoparkdistrict.com/parks-facilities/north-avenue-beach"],
- "5548000":["lake","Spring Harbor Beach","https://www.cityofmadison.com/parks/find-a-park/spring-harbor"],
- "2743000":["lake","Thomas Beach","https://www.minneapolisparks.org/activities-events/water-activities/beaches/bde_maka_ska_thomas_beach/"],
- "5010675":["lake","North Beach","https://burlingtonwildways.org/place/north-beach"],
- "4159000":["river","Poet’s Beach","https://www.portland.gov/parks/guide-swimming-portland-rivers"],
- "5363000":["bay","Alki Beach","https://www.seattle.gov/documents/Departments/ParksAndRecreation/Reserve/Picnic/AlkiBeach.pdf"],
- "2507000":["bay","Carson Beach","https://www.mass.gov/locations/castle-island-pleasure-bay-m-street-beach-and-carson-beach"],
- "1271000":["bay","Ben T. Davis Beach","https://www.tampa.gov/parks-and-recreation/parks-and-facilities/beaches"],
- "2360545":["bay","East End Beach","https://portlandmaine.gov/east-end-beach"],
- "3651000":["ocean","Rockaway Beach","https://nycgovparks.org/parks/rockawaybeach"],
- "0666000":["ocean","Mission Beach","https://www.sandiego.gov/lifeguards/beaches/mb"],
- "0667000":["ocean","Ocean Beach","https://www.nps.gov/goga/planyourvisit/oceanbeach.htm"],
- "0644000":["ocean","Venice Beach","https://beaches.lacounty.gov/venice-beach/"],
- "1235000":["ocean","Kathryn Abbey Hanna Park","https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/kathryn-abbey-hanna-park"],
- "1245000":["ocean","Historic Virginia Key Beach","https://archive.miamigov.com/planning/docs/plans/vk/4_virginia_key_final_report.pdf#page=62"]
+ "0119648": {
+  "bay": {
+   "name": "May Day Park",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27AL216753%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "AL216753"
+  }
+ },
+ "0203000": {
+  "lake": {
+   "name": "Goose Lake Park",
+   "url": "https://www.muni.org/Departments/Assembly/CivicAnchorPlans/Pages/Goose-Lake-Plan.aspx"
+  }
+ },
+ "0600562": {
+  "bay": {
+   "name": "Crown Beach · Crab Cove",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA549911%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA549911"
+  }
+ },
+ "0611194": {
+  "ocean": {
+   "name": "South Carlsbad State Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA606869%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA606869"
+  }
+ },
+ "0617918": {
+  "ocean": {
+   "name": "Thornton State Beach",
+   "url": "https://parks.ca.gov/?page_id=530"
+  }
+ },
+ "0617946": {
+  "ocean": {
+   "name": "Doheny State Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA003379%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA003379"
+  },
+  "bay": {
+   "name": "Dana Point Harbor",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA485061%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA485061"
+  }
+ },
+ "0620574": {
+  "ocean": {
+   "name": "Goleta Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA125649%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA125649"
+  }
+ },
+ "0622678": {
+  "ocean": {
+   "name": "Moonlight Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA326620%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA326620"
+  }
+ },
+ "0636000": {
+  "ocean": {
+   "name": "Huntington City Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA696385%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA696385"
+  }
+ },
+ "0636294": {
+  "ocean": {
+   "name": "Imperial Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA068221%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA068221"
+  }
+ },
+ "0643000": {
+  "ocean": {
+   "name": "Long Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA279698%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA279698"
+  },
+  "bay": {
+   "name": "Alamitos Bay Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA133077%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA133077"
+  }
+ },
+ "0644000": {
+  "ocean": {
+   "name": "Venice Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA704955%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA704955"
+  }
+ },
+ "0648872": {
+  "ocean": {
+   "name": "Del Monte Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA212282%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA212282"
+  }
+ },
+ "0651182": {
+  "ocean": {
+   "name": "Crystal Cove State Park",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA618193%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA618193"
+  },
+  "bay": {
+   "name": "Newport Bay",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA845616%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA845616"
+  }
+ },
+ "0653000": {
+  "lake": {
+   "name": "Lake Temescal",
+   "url": "https://www.ebparks.org/parks/temescal"
+  }
+ },
+ "0653322": {
+  "ocean": {
+   "name": "Buccaneer Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA976061%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA976061"
+  }
+ },
+ "0654652": {
+  "ocean": {
+   "name": "Oxnard Beach Park",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA142708%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA142708"
+  },
+  "bay": {
+   "name": "Hobie Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA010024%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA010024"
+  }
+ },
+ "0654806": {
+  "ocean": {
+   "name": "Rockaway Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA880045%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA880045"
+  }
+ },
+ "0659514": {
+  "ocean": {
+   "name": "Abalone Cove",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA944431%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA944431"
+  }
+ },
+ "0660018": {
+  "ocean": {
+   "name": "Redondo Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA774663%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA774663"
+  }
+ },
+ "0660620": {
+  "bay": {
+   "name": "Keller Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA826873%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA826873"
+  }
+ },
+ "0665042": {
+  "ocean": {
+   "name": "San Buenaventura State Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA156348%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA156348"
+  }
+ },
+ "0666000": {
+  "ocean": {
+   "name": "Mission Beach",
+   "url": "https://www.sandiego.gov/lifeguards/beaches/mb"
+  },
+  "bay": {
+   "name": "Mission Bay, Sail Bay",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA424988%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA424988"
+  }
+ },
+ "0667000": {
+  "ocean": {
+   "name": "Ocean Beach",
+   "url": "https://www.nps.gov/goga/planyourvisit/oceanbeach.htm"
+  },
+  "bay": {
+   "name": "Crissy Field",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA253340%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA253340"
+  }
+ },
+ "0668364": {
+  "bay": {
+   "name": "McNears Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA148363%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA148363"
+  }
+ },
+ "0669070": {
+  "ocean": {
+   "name": "East Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA218180%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA218180"
+  }
+ },
+ "0669112": {
+  "ocean": {
+   "name": "Main Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA905766%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA905766"
+  }
+ },
+ "0670000": {
+  "ocean": {
+   "name": "Santa Monica State Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CA735620%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CA735620"
+  }
+ },
+ "0680000": {
+  "ocean": {
+   "name": "Torrance Beach",
+   "url": "https://beaches.lacounty.gov/torrance-beach/"
+  }
+ },
+ "0804000": {
+  "lake": {
+   "name": "Aurora Reservoir",
+   "url": "https://www.auroragov.org/things_to_do/reservoirs/aurora_reservoir/swimming"
+  }
+ },
+ "0807850": {
+  "lake": {
+   "name": "Boulder Reservoir",
+   "url": "https://bouldercolorado.gov/services/reservoir-swimming"
+  }
+ },
+ "0845970": {
+  "lake": {
+   "name": "Union Reservoir",
+   "url": "https://longmontcolorado.gov/union-reservoir-nature-area/activities-at-union/"
+  }
+ },
+ "0908000": {
+  "bay": {
+   "name": "Seaside Park Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CT404927%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CT404927"
+  }
+ },
+ "0922980": {
+  "bay": {
+   "name": "East Haven Town Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CT091682%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CT091682"
+  }
+ },
+ "0947515": {
+  "bay": {
+   "name": "Walnut Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CT857174%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CT857174"
+  }
+ },
+ "0952000": {
+  "bay": {
+   "name": "Lighthouse Point Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CT760987%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CT760987"
+  }
+ },
+ "0952280": {
+  "bay": {
+   "name": "Ocean Beach Park",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CT407959%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CT407959"
+  }
+ },
+ "0955990": {
+  "bay": {
+   "name": "Calf Pasture Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CT003939%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CT003939"
+  }
+ },
+ "0973000": {
+  "bay": {
+   "name": "Cummings Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CT728213%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CT728213"
+  }
+ },
+ "0982800": {
+  "bay": {
+   "name": "Dawson Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27CT261657%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "CT261657"
+  }
+ },
+ "1207300": {
+  "ocean": {
+   "name": "Spanish River",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27FL889594%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "FL889594"
+  }
+ },
+ "1207950": {
+  "bay": {
+   "name": "Palma Sola South",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27FL596846%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "FL596846"
+  }
+ },
+ "1212875": {
+  "ocean": {
+   "name": "Clearwater Beach · Mandalay Park",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27FL989880%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "FL989880"
+  }
+ },
+ "1216335": {
+  "ocean": {
+   "name": "Ocean Park Beach",
+   "url": "https://www.daniabeachfl.gov/beach?contentId=cd90dac1-0319-4370-8ce5-f2d686264943",
+   "epa": "FL467332"
+  }
+ },
+ "1216525": {
+  "ocean": {
+   "name": "Silver Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27FL770421%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "FL770421"
+  }
+ },
+ "1216725": {
+  "ocean": {
+   "name": "Deerfield Beach Pier",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27FL968060%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "FL968060"
+  }
+ },
+ "1217100": {
+  "ocean": {
+   "name": "Sandoway Park",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27FL278288%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "FL278288"
+  }
+ },
+ "1218575": {
+  "ocean": {
+   "name": "Honeymoon Island Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27FL875569%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "FL875569"
+  }
+ },
+ "1224000": {
+  "ocean": {
+   "name": "Sebastian Street",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27FL294978%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "FL294978"
+  }
+ },
+ "1224300": {
+  "ocean": {
+   "name": "Jetty Park Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27FL331275%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "FL331275"
+  }
+ },
+ "1228452": {
+  "ocean": {
+   "name": "Hallandale Beach Boulevard",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27FL287753%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "FL287753"
+  }
+ },
+ "1232000": {
+  "ocean": {
+   "name": "Harrison Street",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27FL235962%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "FL235962"
+  }
+ },
+ "1235000": {
+  "ocean": {
+   "name": "Kathryn Abbey Hanna Park",
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/kathryn-abbey-hanna-park"
+  }
+ },
+ "1235875": {
+  "ocean": {
+   "name": "Jupiter Beach Park",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27FL352535%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "FL352535"
+  }
+ },
+ "1236550": {
+  "ocean": {
+   "name": "Smathers Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27FL817993%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "FL817993"
+  }
+ },
+ "1239081": {
+  "ocean": {
+   "name": "Lake Worth Beach",
+   "url": "https://lakeworthbeachfl.gov/casino-and-beach-complex/beach-pier-parking/",
+   "epa": "FL477664"
+  }
+ },
+ "1243975": {
+  "ocean": {
+   "name": "Paradise Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27FL467501%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "FL467501"
+  }
+ },
+ "1245000": {
+  "ocean": {
+   "name": "Historic Virginia Key Beach Park",
+   "url": "https://www.miami.gov/Parks-Public-Places/Parks-Directory/Historic-Virginia-Key-Beach-Park",
+   "epa": "FL635102"
+  }
+ },
+ "1245025": {
+  "ocean": {
+   "name": "Miami Beach · 53rd Street",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27FL487489%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "FL487489"
+  }
+ },
+ "1249450": {
+  "bay": {
+   "name": "Oleta River State Park",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27FL841817%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "FL841817"
+  }
+ },
+ "1253150": {
+  "ocean": {
+   "name": "Granada Boulevard",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27FL750562%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "FL750562"
+  }
+ },
+ "1254700": {
+  "bay": {
+   "name": "Carl Gray Park",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27FL311193%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "FL311193"
+  }
+ },
+ "1255925": {
+  "bay": {
+   "name": "Sanders Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27FL186633%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "FL186633"
+  }
+ },
+ "1258050": {
+  "ocean": {
+   "name": "Pompano Beach Pier",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27FL436692%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "FL436692"
+  }
+ },
+ "1260975": {
+  "bay": {
+   "name": "Phil Foster Park",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27FL652920%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "FL652920"
+  }
+ },
+ "1263000": {
+  "bay": {
+   "name": "North Shore Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27FL350070%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "FL350070"
+  }
+ },
+ "1264175": {
+  "ocean": {
+   "name": "Lido Casino Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27FL363707%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "FL363707"
+  }
+ },
+ "1271000": {
+  "bay": {
+   "name": "Ben T. Davis Beach",
+   "url": "https://www.tampa.gov/parks-and-recreation/parks-and-facilities/beaches"
+  }
+ },
+ "1273900": {
+  "ocean": {
+   "name": "Brohard Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27FL506871%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "FL506871"
+  }
+ },
+ "1522700": {
+  "ocean": {
+   "name": "Kanaha Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27HI797225%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "HI797225"
+  }
+ },
+ "1523150": {
+  "ocean": {
+   "name": "Kalama Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27HI071892%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "HI071892"
+  }
+ },
+ "1571550": {
+  "ocean": {
+   "name": "Waikiki Beach Center",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27HI244505%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "HI244505"
+  }
+ },
+ "1616750": {
+  "lake": {
+   "name": "City Park Beach",
+   "url": "https://www.cdaid.org/government/departments/parks-and-recreation/park-facility-list/city-park/"
+  }
+ },
+ "1714000": {
+  "lake": {
+   "name": "North Avenue Beach",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/north-avenue-beach"
+  }
+ },
+ "1724582": {
+  "lake": {
+   "name": "Evanston Lee Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27IL327651%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "IL327651"
+  }
+ },
+ "1741183": {
+  "lake": {
+   "name": "Indian Trail Beach",
+   "url": "https://www.lith.org/our-village/about"
+  }
+ },
+ "1779293": {
+  "lake": {
+   "name": "Waukegan North Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27IL087773%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "IL087773"
+  }
+ },
+ "1861092": {
+  "lake": {
+   "name": "West Beach · Indiana Dunes",
+   "url": "https://www.nps.gov/places/west-beach-beaches.htm"
+  }
+ },
+ "2052575": {
+  "lake": {
+   "name": "Lake Olathe Beach",
+   "url": "https://www.olatheks.gov/government/parks-recreation/parks-trails-bike-lanes/lake-olathe-park/the-beach-at-lake-olathe"
+  }
+ },
+ "2241155": {
+  "lake": {
+   "name": "North Beach",
+   "url": "https://www.cityoflakecharles.com/180/Downtown-Lakefront-Development",
+   "epa": "LA202517"
+  }
+ },
+ "2360545": {
+  "bay": {
+   "name": "East End Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27ME712895%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "ME712895"
+  }
+ },
+ "2371990": {
+  "bay": {
+   "name": "Willard Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27ME875929%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "ME875929"
+  }
+ },
+ "2505595": {
+  "bay": {
+   "name": "Dane Street Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27MA424142%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "MA424142"
+  }
+ },
+ "2507000": {
+  "bay": {
+   "name": "Carson Beach",
+   "url": "https://www.mass.gov/locations/castle-island-pleasure-bay-m-street-beach-and-carson-beach"
+  }
+ },
+ "2507740": {
+  "bay": {
+   "name": "Smith Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27MA193995%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "MA193995"
+  }
+ },
+ "2516285": {
+  "bay": {
+   "name": "Sandy Beach (Danvers)",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27MA802515%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "MA802515"
+  }
+ },
+ "2526150": {
+  "ocean": {
+   "name": "Good Harbor",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27MA240390%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "MA240390"
+  },
+  "bay": {
+   "name": "Pavilion Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27MA349626%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "MA349626"
+  }
+ },
+ "2545000": {
+  "bay": {
+   "name": "Kids Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27MA971441%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "MA971441"
+  }
+ },
+ "2545560": {
+  "lake": {
+   "name": "Crystal Lake Beach",
+   "url": "https://www.newtonma.gov/government/parks-recreation-culture/aquatics/crystal-lake"
+  }
+ },
+ "2555745": {
+  "bay": {
+   "name": "Wollaston Beach · Rice Road",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27MA562850%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "MA562850"
+  }
+ },
+ "2556585": {
+  "ocean": {
+   "name": "Revere Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27MA693303%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "MA693303"
+  }
+ },
+ "2559105": {
+  "bay": {
+   "name": "Waikiki Beach (Winter Island)",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27MA579607%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "MA579607"
+  }
+ },
+ "2578972": {
+  "bay": {
+   "name": "George E. Lane Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27MA141196%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "MA141196"
+  }
+ },
+ "2582000": {
+  "lake": {
+   "name": "Bell Pond Beach",
+   "url": "https://www.worcesterma.gov/parks/beaches-pools-spray-parks"
+  }
+ },
+ "2622000": {
+  "river": {
+   "name": "Belle Isle Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27MI000322%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "MI000322"
+  }
+ },
+ "2656320": {
+  "lake": {
+   "name": "Pere Marquette Park",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27MI000385%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "MI000385"
+  }
+ },
+ "2665820": {
+  "lake": {
+   "name": "Lakeside Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27MI000407%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "MI000407"
+  }
+ },
+ "2670760": {
+  "lake": {
+   "name": "St. Clair Shores Memorial Park Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27MI000579%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "MI000579"
+  }
+ },
+ "2710918": {
+  "lake": {
+   "name": "Lake Ann Park Beach",
+   "url": "https://www.chanhassenmn.gov/departments/parks-recreation/parks-facilities/park-amenities/beaches"
+  }
+ },
+ "2717000": {
+  "lake": {
+   "name": "Lakewalk Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27MN114134%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "MN114134"
+  }
+ },
+ "2743000": {
+  "lake": {
+   "name": "Thomas Beach",
+   "url": "https://www.minneapolisparks.org/activities-events/water-activities/beaches/bde_maka_ska_thomas_beach/"
+  }
+ },
+ "2752594": {
+  "lake": {
+   "name": "Sand Point Beach",
+   "url": "https://www.priorlakemn.gov/209/Parks"
+  }
+ },
+ "2758000": {
+  "lake": {
+   "name": "Phalen Regional Park Beach",
+   "url": "https://www.stpaul.gov/departments/parks-and-recreation/aquatics/phalen-regional-park-beach"
+  }
+ },
+ "2806220": {
+  "ocean": {
+   "name": "Biloxi East Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27MS335067%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "MS335067"
+  }
+ },
+ "2829700": {
+  "ocean": {
+   "name": "Gulfport West Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27MS315015%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "MS315015"
+  }
+ },
+ "3402080": {
+  "ocean": {
+   "name": "Atlantic City · Texas Avenue",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27NJ011081%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "NJ011081"
+  }
+ },
+ "3441310": {
+  "ocean": {
+   "name": "Long Branch City at Laird",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27NJ251039%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "NJ251039"
+  }
+ },
+ "3473110": {
+  "bay": {
+   "name": "Shelter Cove",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27NJ290112%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "NJ290112"
+  }
+ },
+ "3604935": {
+  "bay": {
+   "name": "Benjamins Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27NY530635%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "NY530635"
+  }
+ },
+ "3643335": {
+  "ocean": {
+   "name": "Long Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27NY962496%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "NY962496"
+  }
+ },
+ "3650617": {
+  "bay": {
+   "name": "Hudson Park",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27NY092168%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "NY092168"
+  }
+ },
+ "3651000": {
+  "ocean": {
+   "name": "Rockaway Beach",
+   "url": "https://nycgovparks.org/parks/Q163",
+   "epa": "NY309195"
+  },
+  "bay": {
+   "name": "Orchard Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27NY817429%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "NY817429"
+  }
+ },
+ "3663000": {
+  "lake": {
+   "name": "Ontario Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27NY501691%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "NY501691"
+  }
+ },
+ "3679246": {
+  "bay": {
+   "name": "Venetian Shores",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27NY826038%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "NY826038"
+  }
+ },
+ "3916000": {
+  "lake": {
+   "name": "Edgewater Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27OH270037%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "OH270037"
+  }
+ },
+ "3944856": {
+  "lake": {
+   "name": "Century Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27OH597908%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "OH597908"
+  }
+ },
+ "4105800": {
+  "river": {
+   "name": "Riverbend Park",
+   "url": "https://www.bendparksandrec.org/park/riverbend-park/"
+  }
+ },
+ "4159000": {
+  "river": {
+   "name": "Poet’s Beach",
+   "url": "https://www.portland.gov/parks/poets-beach"
+  }
+ },
+ "4474300": {
+  "bay": {
+   "name": "Oakland Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27RI327519%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "RI327519"
+  }
+ },
+ "4549075": {
+  "ocean": {
+   "name": "Myrtle Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27SC618136%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "SC618136"
+  }
+ },
+ "4752006": {
+  "lake": {
+   "name": "Old Hickory Beach",
+   "url": "https://www.recreation.gov/camping/campgrounds/232658"
+  }
+ },
+ "4817000": {
+  "ocean": {
+   "name": "JP Luby Park",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27TX607336%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "TX607336"
+  },
+  "bay": {
+   "name": "McGee Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27TX536781%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "TX536781"
+  }
+ },
+ "4828068": {
+  "ocean": {
+   "name": "Stewart Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27TX451421%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "TX451421"
+  }
+ },
+ "5010675": {
+  "lake": {
+   "name": "North Beach",
+   "url": "https://www.burlingtonvt.gov/964/North-Beach-Campground"
+  }
+ },
+ "5135000": {
+  "bay": {
+   "name": "Buckroe Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27VA122852%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "VA122852"
+  }
+ },
+ "5156000": {
+  "river": {
+   "name": "Huntington Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27VA747813%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "VA747813"
+  }
+ },
+ "5157000": {
+  "bay": {
+   "name": "North Community Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27VA536165%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "VA536165"
+  }
+ },
+ "5182000": {
+  "ocean": {
+   "name": "Sandbridge Beach",
+   "url": "https://parks.virginiabeach.gov/outdoors/beach-boat-facilities/sandbridge-beach-facility",
+   "epa": "VA863269"
+  },
+  "bay": {
+   "name": "Chesapeake Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27VA197713%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "VA197713"
+  }
+ },
+ "5305210": {
+  "lake": {
+   "name": "Clyde Beach Park",
+   "url": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/clyde-beach-park"
+  }
+ },
+ "5305280": {
+  "bay": {
+   "name": "Marine Park",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27WA266896%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "WA266896"
+  }
+ },
+ "5307695": {
+  "bay": {
+   "name": "Lions Field",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27WA581265%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "WA581265"
+  }
+ },
+ "5308850": {
+  "bay": {
+   "name": "Seahurst Park",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27WA347545%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "WA347545"
+  }
+ },
+ "5317635": {
+  "bay": {
+   "name": "Redondo County Park",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27WA676420%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "WA676420"
+  }
+ },
+ "5320750": {
+  "bay": {
+   "name": "Edmonds Marina Beach Park",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27WA980702%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "WA980702"
+  }
+ },
+ "5322640": {
+  "bay": {
+   "name": "Howarth Park",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27WA587438%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "WA587438"
+  }
+ },
+ "5323515": {
+  "bay": {
+   "name": "Dash Point State Park",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27WA686013%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "WA686013"
+  }
+ },
+ "5335940": {
+  "lake": {
+   "name": "Juanita Beach Park",
+   "url": "https://www.kirklandwa.gov/Government/Departments/Parks-and-Community-Services/Find-a-Park/Juanita-Beach-Park"
+  }
+ },
+ "5345005": {
+  "lake": {
+   "name": "Clarke Beach Park",
+   "url": "https://www.mercerisland.gov/parksrec/page/clarke-beach-park"
+  }
+ },
+ "5351300": {
+  "bay": {
+   "name": "Squaxin Park",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27WA835793%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "WA835793"
+  }
+ },
+ "5357745": {
+  "lake": {
+   "name": "Gene Coulon Memorial Beach Park",
+   "url": "https://www.rentonwa.gov/files/assets/city/v/1/executive-services/communications-amp-engagement/documents/releases-statements-and-advisories/2019/coulon-park-construction-completed.pdf#page=2"
+  }
+ },
+ "5363000": {
+  "bay": {
+   "name": "Alki Beach",
+   "url": "https://www.seattle.gov/documents/Departments/ParksAndRecreation/Reserve/Picnic/AlkiBeach.pdf"
+  },
+  "lake": {
+   "name": "East Green Lake Beach",
+   "url": "https://seattle.gov/parks/parks/green-lake-park"
+  }
+ },
+ "5363960": {
+  "bay": {
+   "name": "Richmond Beach Saltwater Park",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27WA705527%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "WA705527"
+  }
+ },
+ "5370000": {
+  "bay": {
+   "name": "Owen Beach · Point Defiance Park",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27WA473944%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "WA473944"
+  }
+ },
+ "5373465": {
+  "bay": {
+   "name": "Chambers Creek Regional Park",
+   "url": "https://www.piercecountywa.gov/2418/Beach",
+   "epa": "WA979508"
+  }
+ },
+ "5374060": {
+  "river": {
+   "name": "Wintler Community Park",
+   "url": "https://www.cityofvancouver.us/parks_trails/wintler-community-park/"
+  }
+ },
+ "5531000": {
+  "bay": {
+   "name": "Communiversity Park Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27WI403290%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "WI403290"
+  }
+ },
+ "5539225": {
+  "lake": {
+   "name": "Eichelman Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27WI197731%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "WI197731"
+  }
+ },
+ "5540775": {
+  "river": {
+   "name": "Pettibone Beach",
+   "url": "https://www.cityoflacrosse.org/Your-Government/Departments/Parks-Recreation-Forestry/Parks/Find-a-Park/Pettibone-Park"
+  }
+ },
+ "5548000": {
+  "lake": {
+   "name": "Spring Harbor Beach",
+   "url": "https://www.cityofmadison.com/parks/find-a-park/spring-harbor"
+  }
+ },
+ "5548500": {
+  "lake": {
+   "name": "Lakefront Park Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27WI747314%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "WI747314"
+  }
+ },
+ "5553000": {
+  "lake": {
+   "name": "Bradford Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27WI312597%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "WI312597"
+  }
+ },
+ "5558800": {
+  "lake": {
+   "name": "Bender Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27WI977064%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "WI977064"
+  }
+ },
+ "5566000": {
+  "lake": {
+   "name": "Zoo Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27WI988510%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "WI988510"
+  }
+ },
+ "5572975": {
+  "lake": {
+   "name": "Deland Park Beach",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27WI949936%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "WI949936"
+  }
+ },
+ "5578650": {
+  "lake": {
+   "name": "Wisconsin Point · Lot 1",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/epa_beaches_program/FeatureServer/1/query?where=beach_id%3D%27WI888427%27&outFields=%2A&returnGeometry=false&f=html",
+   "epa": "WI888427"
+  }
+ }
 }

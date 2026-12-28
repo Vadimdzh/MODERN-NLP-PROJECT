@@ -1,51 +1,1432 @@
-place_id,city,state,tz,station
-5363000,Seattle,WA,America/Los_Angeles,USW00024233
-5367000,Spokane,WA,America/Los_Angeles,USW00024157
-4159000,Portland,OR,America/Los_Angeles,USW00024229
-4123850,Eugene,OR,America/Los_Angeles,USW00024221
-0667000,San Francisco,CA,America/Los_Angeles,USW00023234
-0644000,Los Angeles,CA,America/Los_Angeles,USW00023174
-0666000,San Diego,CA,America/Los_Angeles,USW00023188
-0664000,Sacramento,CA,America/Los_Angeles,USW00023232
-0668000,San Jose,CA,America/Los_Angeles,USW00023293
-0820000,Denver,CO,America/Denver,USW00003017
-0816000,Colorado Springs,CO,America/Denver,USW00093037
-4967000,Salt Lake City,UT,America/Denver,USW00024127
-1608830,Boise City,ID,America/Boise,USW00024131
-0455000,Phoenix,AZ,America/Phoenix,USW00023183
-0477000,Tucson,AZ,America/Phoenix,USW00023160
-3240000,Las Vegas,NV,America/Los_Angeles,USW00023169
-3502000,Albuquerque,NM,America/Denver,USW00023050
-4805000,Austin,TX,America/Chicago,USW00013904
-4819000,Dallas,TX,America/Chicago,USW00013960
-4835000,Houston,TX,America/Chicago,USW00012960
-4865000,San Antonio,TX,America/Chicago,USW00012921
-4827000,Fort Worth,TX,America/Chicago,USW00003927
-1714000,Chicago,IL,America/Chicago,USW00094846
-2743000,Minneapolis,MN,America/Chicago,USW00014922
-5548000,Madison,WI,America/Chicago,USW00014837
-2622000,Detroit,MI,America/Detroit,USW00094847
-3918000,Columbus,OH,America/New_York,USW00014821
-1836003,Indianapolis,IN,America/Indiana/Indianapolis,USW00093819
-1304000,Atlanta,GA,America/New_York,USW00013874
-4752006,Nashville,TN,America/Chicago,USW00013897
-3712000,Charlotte,NC,America/New_York,USW00013881
-3755000,Raleigh,NC,America/New_York,USW00013722
-4513330,Charleston,SC,America/New_York,USW00013880
-1245000,Miami,FL,America/New_York,USW00012839
-1253000,Orlando,FL,America/New_York,USW00012815
-1271000,Tampa,FL,America/New_York,USW00012842
-1235000,Jacksonville,FL,America/New_York,USW00013889
-3651000,New York,NY,America/New_York,USW00094728
-2507000,Boston,MA,America/New_York,USW00014739
-4260000,Philadelphia,PA,America/New_York,USW00013739
-4261000,Pittsburgh,PA,America/New_York,USW00094823
-4459000,Providence,RI,America/New_York,USW00014765
-1150000,Washington,DC,America/New_York,USW00013743
-2404000,Baltimore,MD,America/New_York,USW00093721
-5167000,Richmond,VA,America/New_York,USW00013740
-2360545,Portland,ME,America/New_York,USW00014764
-4714000,Chattanooga,TN,America/New_York,USW00013882
-3702140,Asheville,NC,America/New_York,USW00003812
-5010675,Burlington,VT,America/New_York,USW00014742
-2938000,Kansas City,MO,America/Chicago,USW00003947
+place_id,city,state,state_name,tz,station,census_name,lat,lon,point_source,station_km,is_cdp,bna_scope
+5363000,Seattle,WA,Washington,America/Los_Angeles,USW00024233,"Seattle city, WA",47.60621,-122.33207,GeoNames 5809844,18.0,0,place
+5367000,Spokane,WA,Washington,America/Los_Angeles,USW00024157,"Spokane city, WA",47.65966,-117.42908,GeoNames 5811696,8.5,0,place
+4159000,Portland,OR,Oregon,America/Los_Angeles,USW00024229,"Portland city, OR",45.52345,-122.67621,GeoNames 5746545,9.5,0,place
+4123850,Eugene,OR,Oregon,America/Los_Angeles,USW00024221,"Eugene city, OR",44.05207,-123.08675,GeoNames 5725846,13.6,0,place
+0667000,San Francisco,CA,California,America/Los_Angeles,USW00023234,"San Francisco city, CA",37.77493,-122.41942,GeoNames 5391959,17.9,0,place
+0644000,Los Angeles,CA,California,America/Los_Angeles,USW00023174,"Los Angeles city, CA",34.05223,-118.24368,GeoNames 5368361,18.4,0,place
+0666000,San Diego,CA,California,America/Los_Angeles,USW00023188,"San Diego city, CA",32.71571,-117.16472,GeoNames 5391811,2.6,0,place
+0664000,Sacramento,CA,California,America/Los_Angeles,USW00023232,"Sacramento city, CA",38.58157,-121.4944,GeoNames 5389489,8.3,0,place
+0668000,San Jose,CA,California,America/Los_Angeles,USW00023293,"San Jose city, CA",37.33939,-121.89496,GeoNames 5392171,3.4,0,place
+0820000,Denver,CO,Colorado,America/Denver,USW00003017,"Denver city, CO",39.73915,-104.9847,GeoNames 5419384,29.8,0,place
+0816000,Colorado Springs,CO,Colorado,America/Denver,USW00093037,"Colorado Springs city, CO",38.83388,-104.82136,GeoNames 5417598,11.8,0,place
+4967000,Salt Lake City,UT,Utah,America/Denver,USW00024127,"Salt Lake City city, UT",40.76078,-111.89105,GeoNames 5780993,6.9,0,place
+1608830,Boise City,ID,Idaho,America/Boise,USW00024131,"Boise City city, ID",43.5997,-116.230385,Census,3.8,0,place
+0455000,Phoenix,AZ,Arizona,America/Phoenix,USW00023183,"Phoenix city, AZ",33.44838,-112.07404,GeoNames 5308655,6.9,0,place
+0477000,Tucson,AZ,Arizona,America/Phoenix,USW00023160,"Tucson city, AZ",32.22174,-110.92648,GeoNames 5318313,10.4,0,place
+3240000,Las Vegas,NV,Nevada,America/Los_Angeles,USW00023169,"Las Vegas city, NV",36.17497,-115.13722,GeoNames 5506956,11.7,0,place
+3502000,Albuquerque,NM,New Mexico,America/Denver,USW00023050,"Albuquerque city, NM",35.08449,-106.65114,GeoNames 5454711,5.7,0,place
+4805000,Austin,TX,Texas,America/Chicago,USW00013904,"Austin city, TX",30.26715,-97.74306,GeoNames 4671654,11.1,0,place
+4819000,Dallas,TX,Texas,America/Chicago,USW00013960,"Dallas city, TX",32.78306,-96.80667,GeoNames 4684888,8.9,0,place
+4835000,Houston,TX,Texas,America/Chicago,USW00012960,"Houston city, TX",29.76328,-95.36327,GeoNames 4699066,24.1,0,place
+4865000,San Antonio,TX,Texas,America/Chicago,USW00012921,"San Antonio city, TX",29.42412,-98.49363,GeoNames 4726206,13.4,0,place
+4827000,Fort Worth,TX,Texas,America/Chicago,USW00003927,"Fort Worth city, TX",32.72541,-97.32085,GeoNames 4691930,34.1,0,place
+1714000,Chicago,IL,Illinois,America/Chicago,USW00094846,"Chicago city, IL",41.85003,-87.65005,GeoNames 4887398,28.5,0,place
+2743000,Minneapolis,MN,Minnesota,America/Chicago,USW00014922,"Minneapolis city, MN",44.97997,-93.26384,GeoNames 5037649,11.1,0,place
+5548000,Madison,WI,Wisconsin,America/Chicago,USW00014837,"Madison city, WI",43.07305,-89.40123,GeoNames 5261457,8.8,0,place
+2622000,Detroit,MI,Michigan,America/Detroit,USW00094847,"Detroit city, MI",42.33143,-83.04575,GeoNames 4990729,26.0,0,place
+3918000,Columbus,OH,Ohio,America/New_York,USW00014821,"Columbus city, OH",39.96118,-82.99879,GeoNames 4509177,10.6,0,place
+1836003,Indianapolis,IN,Indiana,America/Indiana/Indianapolis,USW00093819,"Indianapolis city (balance), IN",39.76838,-86.15804,GeoNames 4259418,12.5,0,place
+1304000,Atlanta,GA,Georgia,America/New_York,USW00013874,"Atlanta city, GA",33.749,-84.38798,GeoNames 4180439,14.1,0,place
+4752006,Nashville,TN,Tennessee,America/Chicago,USW00013897,"Nashville-Davidson metropolitan government (balance), TN",36.16589,-86.78444,GeoNames 4644585,10.0,0,place
+3712000,Charlotte,NC,North Carolina,America/New_York,USW00013881,"Charlotte city, NC",35.22709,-80.84313,GeoNames 4460243,10.2,0,place
+3755000,Raleigh,NC,North Carolina,America/New_York,USW00013722,"Raleigh city, NC",35.7721,-78.63861,GeoNames 4487042,18.6,0,place
+4513330,Charleston,SC,South Carolina,America/New_York,USW00013880,"Charleston city, SC",32.77632,-79.93275,GeoNames 4574324,16.9,0,place
+1245000,Miami,FL,Florida,America/New_York,USW00012839,"Miami city, FL",25.77427,-80.19366,GeoNames 4164138,12.4,0,place
+1253000,Orlando,FL,Florida,America/New_York,USW00012815,"Orlando city, FL",28.53834,-81.37924,GeoNames 4167147,12.8,0,place
+1271000,Tampa,FL,Florida,America/New_York,USW00012842,"Tampa city, FL",27.94752,-82.45843,GeoNames 4174757,8.2,0,place
+1235000,Jacksonville,FL,Florida,America/New_York,USW00013889,"Jacksonville city, FL",30.33218,-81.65565,GeoNames 4160021,17.5,0,place
+3651000,New York,NY,New York,America/New_York,USW00094728,"New York city, NY",40.69578,-73.924385,Census,10.0,0,boroughs
+2507000,Boston,MA,Massachusetts,America/New_York,USW00014739,"Boston city, MA",42.35843,-71.05977,GeoNames 4930956,4.0,0,place
+4260000,Philadelphia,PA,Pennsylvania,America/New_York,USW00013739,"Philadelphia city, PA",39.95238,-75.16362,GeoNames 4560349,11.0,0,place
+4261000,Pittsburgh,PA,Pennsylvania,America/New_York,USW00094823,"Pittsburgh city, PA",40.44062,-79.99589,GeoNames 5206379,19.1,0,place
+4459000,Providence,RI,Rhode Island,America/New_York,USW00014765,"Providence city, RI",41.82399,-71.41283,GeoNames 5224151,11.5,0,place
+1150000,Washington,DC,District of Columbia,America/New_York,USW00013743,"Washington city, DC",38.89511,-77.03637,GeoNames 4140963,5.2,0,place
+2404000,Baltimore,MD,Maryland,America/New_York,USW00093721,"Baltimore city, MD",39.29038,-76.61219,GeoNames 4347778,15.1,0,place
+5167000,Richmond,VA,Virginia,America/New_York,USW00013740,"Richmond city, VA",37.55376,-77.46026,GeoNames 4781708,13.5,0,place
+2360545,Portland,ME,Maine,America/New_York,USW00014764,"Portland city, ME",43.65737,-70.2589,GeoNames 4975802,3.4,0,place
+4714000,Chattanooga,TN,Tennessee,America/New_York,USW00013882,"Chattanooga city, TN",35.04563,-85.30968,GeoNames 4612862,10.0,0,place
+3702140,Asheville,NC,North Carolina,America/New_York,USW00003812,"Asheville city, NC",35.60095,-82.55402,GeoNames 4453066,18.9,0,place
+5010675,Burlington,VT,Vermont,America/New_York,USW00014742,"Burlington city, VT",44.47588,-73.21207,GeoNames 5234372,5.0,0,place
+2938000,Kansas City,MO,Missouri,America/Chicago,USW00003947,"Kansas City city, MO",39.09973,-94.57857,GeoNames 4393217,25.6,0,place
+0203000,Anchorage,AK,Alaska,America/Anchorage,USW00026409,"Anchorage municipality, AK",61.21806,-149.90028,GeoNames 5879400,2.4,0,place
+0137000,Huntsville,AL,Alabama,America/Chicago,USW00003856,"Huntsville city, AL",34.7304,-86.58594,GeoNames 4068590,20.7,0,place
+0541000,Little Rock,AR,Arkansas,America/Chicago,USW00013963,"Little Rock city, AR",34.74648,-92.28959,GeoNames 4119403,5.1,0,place
+0908000,Bridgeport,CT,Connecticut,America/New_York,USW00094702,"Bridgeport city, CT",41.17923,-73.18945,GeoNames 5282804,5.6,0,place
+1077580,Wilmington,DE,Delaware,America/New_York,USC00079605,"Wilmington city, DE",39.74595,-75.54659,GeoNames 4145381,3.1,0,place
+1571550,Honolulu,HI,Hawaii,Pacific/Honolulu,USC00516128,"Urban Honolulu CDP, HI",21.30694,-157.85833,GeoNames 5856195,6.5,1,place
+1921000,Des Moines,IA,Iowa,America/Chicago,USW00014933,"Des Moines city, IA",41.60054,-93.60911,GeoNames 4853828,8.3,0,place
+2079000,Wichita,KS,Kansas,America/Chicago,USW00003928,"Wichita city, KS",37.69224,-97.33754,GeoNames 4281730,10.2,0,place
+2148006,Louisville,KY,Kentucky,America/Kentucky/Louisville,USC00154958,"Louisville/Jefferson County metro government (balance), KY",38.166257,-85.648606,Census,5.7,0,place
+2255000,New Orleans,LA,Louisiana,America/Chicago,USW00053917,"New Orleans city, LA",29.95465,-90.07507,GeoNames 4335045,11.4,0,place
+2836000,Jackson,MS,Mississippi,America/Chicago,USW00013927,"Jackson city, MS",32.29876,-90.18481,GeoNames 4431410,5.4,0,place
+3006550,Billings,MT,Montana,America/Denver,USW00024033,"Billings city, MT",45.78329,-108.50069,GeoNames 5640350,4.2,0,place
+3825700,Fargo,ND,North Dakota,America/Chicago,USC00322860,"Fargo city, ND",46.87719,-96.7898,GeoNames 5059163,5.4,0,place
+3137000,Omaha,NE,Nebraska,America/Chicago,USW00014942,"Omaha city, NE",41.25626,-95.94043,GeoNames 5074472,6.9,0,place
+3345140,Manchester,NH,New Hampshire,America/New_York,USC00275211,"Manchester city, NH",42.99564,-71.45479,GeoNames 5089178,5.1,0,place
+3451000,Newark,NJ,New Jersey,America/New_York,USC00283704,"Newark city, NJ",40.73566,-74.17237,GeoNames 5101798,2.2,0,place
+4055000,Oklahoma City,OK,Oklahoma,America/Chicago,USW00013967,"Oklahoma City city, OK",35.46756,-97.51643,GeoNames 4544349,11.6,0,place
+4659020,Sioux Falls,SD,South Dakota,America/Chicago,USC00397666,"Sioux Falls city, SD",43.54369,-96.72796,GeoNames 5231851,4.9,0,place
+5414600,Charleston,WV,West Virginia,America/New_York,USW00013866,"Charleston city, WV",38.34982,-81.63262,GeoNames 4801859,5.0,0,place
+5613900,Cheyenne,WY,Wyoming,America/Denver,USC00481676,"Cheyenne city, WY",41.13998,-104.82025,GeoNames 5821086,1.8,0,place
+4824000,El Paso,TX,Texas,America/Denver,USW00023044,"El Paso city, TX",31.75872,-106.48693,GeoNames 5520993,12.0,0,place
+4748000,Memphis,TN,Tennessee,America/Chicago,USW00013893,"Memphis city, TN",35.14953,-90.04898,GeoNames 4641239,11.8,0,place
+5553000,Milwaukee,WI,Wisconsin,America/Chicago,USC00475474,"Milwaukee city, WI",43.0389,-87.90647,GeoNames 5263045,10.7,0,place
+0627000,Fresno,CA,California,America/Los_Angeles,USW00093193,"Fresno city, CA",36.74773,-119.77237,GeoNames 5350937,5.9,0,place
+0446000,Mesa,AZ,Arizona,America/Phoenix,USC00028499,"Mesa city, AZ",33.42227,-111.82264,GeoNames 5304391,9.2,0,place
+0643000,Long Beach,CA,California,America/Los_Angeles,USW00023129,"Long Beach city, CA",33.76696,-118.18923,GeoNames 5367929,6.4,0,place
+5182000,Virginia Beach,VA,Virginia,America/New_York,USW00013769,"Virginia Beach city, VA",36.85293,-75.97799,GeoNames 4791259,6.4,0,place
+4075000,Tulsa,OK,Oklahoma,America/Chicago,USW00013968,"Tulsa city, OK",36.15398,-95.99277,GeoNames 4553433,10.7,0,place
+4804000,Arlington,TX,Texas,America/Chicago,USW00053907,"Arlington city, TX",32.73569,-97.10807,GeoNames 4671240,8.1,0,place
+0804000,Aurora,CO,Colorado,America/Denver,USW00023062,"Aurora city, CO",39.72943,-104.83192,GeoNames 5412347,4.9,0,place
+3916000,Cleveland,OH,Ohio,America/New_York,USW00004853,"Cleveland city, OH",41.4995,-81.69541,GeoNames 5150529,2.2,0,place
+2146027,Lexington,KY,Kentucky,America/New_York,USW00093820,"Lexington-Fayette urban county, KY",37.98869,-84.47772,GeoNames 4297983,12.6,0,place
+3231900,Henderson,NV,Nevada,America/Los_Angeles,USW00023169,"Henderson city, NV",36.0397,-114.98194,GeoNames 5505411,16.7,0,place
+2758000,St. Paul,MN,Minnesota,America/Chicago,USW00014927,"St. Paul city, MN",44.94441,-93.09327,GeoNames 5045360,3.3,0,place
+3915000,Cincinnati,OH,Ohio,America/New_York,USW00093812,"Cincinnati city, OH",39.12711,-84.51439,GeoNames 4508722,8.7,0,place
+2965000,St. Louis,MO,Missouri,America/Chicago,USC00237452,"St. Louis city, MO",38.62727,-90.19789,GeoNames 4407066,6.3,0,place
+3728000,Greensboro,NC,North Carolina,America/New_York,USC00313625,"Greensboro city, NC",36.07264,-79.79198,GeoNames 4469146,1.6,0,place
+3436000,Jersey City,NJ,New Jersey,America/New_York,USC00283704,"Jersey City city, NJ",40.72816,-74.07764,GeoNames 5099836,6.6,0,place
+3128000,Lincoln,NE,Nebraska,America/Chicago,USW00014939,"Lincoln city, NE",40.8,-96.66696,GeoNames 5072006,8.8,0,place
+3719000,Durham,NC,North Carolina,America/New_York,USC00312515,"Durham city, NC",35.99403,-78.89862,GeoNames 4464368,7.9,0,place
+2669035,Rochester Hills,MI,Michigan,America/Detroit,USC00206658,"Rochester Hills city, MI",42.65837,-83.14993,GeoNames 5007402,8.9,0,place
+1901855,Ames,IA,Iowa,America/Chicago,USW00094989,"Ames city, IA",42.03471,-93.61994,GeoNames 4846834,4.7,0,place
+3832060,Grand Forks,ND,North Dakota,America/Chicago,USC00323621,"Grand Forks city, ND",47.92526,-97.03285,GeoNames 5059429,4.8,0,place
+5540775,La Crosse,WI,Wisconsin,America/Chicago,USC00474373,"La Crosse city, WI",43.80136,-91.23958,GeoNames 5258957,4.5,0,place
+0807850,Boulder,CO,Colorado,America/Denver,USC00050848,"Boulder city, CO",40.01499,-105.27055,GeoNames 5574991,2.6,0,place
+1810342,Carmel,IN,Indiana,America/Indiana/Indianapolis,USC00121303,"Carmel city, IN",39.97837,-86.11804,GeoNames 4255466,5.4,0,place
+2740166,Maple Grove,MN,Minnesota,America/Chicago,USW00094960,"Maple Grove city, MN",45.07246,-93.45579,GeoNames 5036493,8.3,0,place
+1703012,Aurora,IL,Illinois,America/Chicago,USC00110338,"Aurora city, IL",41.76058,-88.32007,GeoNames 4883817,2.4,0,place
+1616750,Coeur D'Alene,ID,Idaho,America/Los_Angeles,USC00101956,"Coeur d'Alene city, ID",47.67768,-116.78047,GeoNames 5589173,1.3,0,place
+2038900,Lawrence,KS,Kansas,America/Chicago,USC00144559,"Lawrence city, KS",38.97167,-95.23525,GeoNames 4274277,2.0,0,place
+0653000,Oakland,CA,California,America/Los_Angeles,USC00046336,"Oakland city, CA",37.80437,-122.2708,GeoNames 5378538,0.9,0,place
+0603526,Bakersfield,CA,California,America/Los_Angeles,USC00040444,"Bakersfield city, CA",35.37329,-119.01871,GeoNames 5325738,5.8,0,place
+0602000,Anaheim,CA,California,America/Los_Angeles,USC00040192,"Anaheim city, CA",33.83529,-117.9145,GeoNames 5323810,7.4,0,place
+0675000,Stockton,CA,California,America/Los_Angeles,USC00048560,"Stockton city, CA",37.9577,-121.29078,GeoNames 5399020,5.2,0,place
+0662000,Riverside,CA,California,America/Los_Angeles,USC00047470,"Riverside city, CA",33.95335,-117.39616,GeoNames 5387877,0.8,0,place
+4817000,Corpus Christi,TX,Texas,America/Chicago,USC00412011,"Corpus Christi city, TX",27.80058,-97.39638,GeoNames 4683416,11.0,0,place
+0669000,Santa Ana,CA,California,America/Los_Angeles,USC00047888,"Santa Ana city, CA",33.74557,-117.86783,GeoNames 5392900,0.2,0,place
+0636770,Irvine,CA,California,America/Los_Angeles,USC00049087,"Irvine city, CA",33.66946,-117.82311,GeoNames 5359777,7.4,0,place
+4858016,Plano,TX,Texas,America/Chicago,USC00417588,"Plano city, TX",33.01984,-96.69889,GeoNames 4719457,4.9,0,place
+3251800,North Las Vegas,NV,Nevada,America/Los_Angeles,USC00265705,"North Las Vegas city, NV",36.19886,-115.1175,GeoNames 5509403,4.0,0,place
+3611000,Buffalo,NY,New York,America/New_York,USW00014733,"Buffalo city, NY",42.88645,-78.87837,GeoNames 5110629,13.4,0,place
+0613392,Chula Vista,CA,California,America/Los_Angeles,USC00041758,"Chula Vista city, CA",32.64005,-117.0842,GeoNames 5336899,0.1,0,place
+3260600,Reno,NV,Nevada,America/Los_Angeles,USC00266791,"Reno city, NV",39.52963,-119.8138,GeoNames 5511077,4.6,0,place
+1825000,Fort Wayne,IN,Indiana,America/Indiana/Indianapolis,USW00014827,"Fort Wayne city, IN",41.1306,-85.12886,GeoNames 4920423,18.9,0,place
+3977000,Toledo,OH,Ohio,America/New_York,USW00004848,"Toledo city, OH",41.66394,-83.55521,GeoNames 5174035,13.0,0,place
+4845000,Lubbock,TX,Texas,America/Chicago,USC00415409,"Lubbock city, TX",33.57786,-101.85517,GeoNames 5525577,5.9,0,place
+1263000,St. Petersburg,FL,Florida,America/New_York,USC00087886,"St. Petersburg city, FL",27.77086,-82.67927,GeoNames 4171563,5.3,0,place
+4841464,Laredo,TX,Texas,America/Chicago,USC00415060,"Laredo city, TX",27.50641,-99.50754,GeoNames 4705349,6.9,0,place
+4837000,Irving,TX,Texas,America/Chicago,USW00003927,"Irving city, TX",32.81402,-96.94889,GeoNames 4700168,11.4,0,place
+0427820,Glendale,AZ,Arizona,America/Phoenix,USC00029634,"Glendale city, AZ",33.53865,-112.18599,GeoNames 5295985,12.4,0,place
+5116000,Chesapeake,VA,Virginia,America/New_York,USC00446147,"Chesapeake city, VA",36.81904,-76.27494,GeoNames 4752186,7.1,0,place
+3775000,Winston-Salem,NC,North Carolina,America/New_York,USW00093807,"Winston-Salem city, NC",36.09986,-80.24422,GeoNames 4499612,4.2,0,place
+4829000,Garland,TX,Texas,America/Chicago,USC00417588,"Garland city, TX",32.91262,-96.63888,GeoNames 4693003,13.4,0,place
+0465000,Scottsdale,AZ,Arizona,America/Phoenix,USC00028499,"Scottsdale city, AZ",33.50921,-111.89903,GeoNames 5313457,9.5,0,place
+5103000,Arlington,VA,Virginia,America/New_York,USW00013743,"Arlington CDP, VA",38.88101,-77.10428,GeoNames 4744709,7.1,1,place
+5157000,Norfolk,VA,Virginia,America/New_York,USW00013750,"Norfolk city, VA",36.84681,-76.28522,GeoNames 4776222,11.5,0,place
+0669088,Santa Clarita,CA,California,America/Los_Angeles,USC00046161,"Santa Clarita city, CA",34.39166,-118.54259,GeoNames 5393049,4.7,0,place
+0626000,Fremont,CA,California,America/Los_Angeles,USC00046144,"Fremont city, CA",37.54827,-121.98857,GeoNames 5350734,5.4,0,place
+1230000,Hialeah,FL,Florida,America/New_York,USW00012882,"Hialeah city, FL",25.8576,-80.27811,GeoNames 4158476,5.5,0,place
+2205000,Baton Rouge,LA,Louisiana,America/Chicago,USC00165620,"Baton Rouge city, LA",30.44332,-91.18747,GeoNames 4315588,9.0,0,place
+5370000,Tacoma,WA,Washington,America/Los_Angeles,USC00458278,"Tacoma city, WA",47.25288,-122.44429,GeoNames 5812944,2.5,0,place
+0665000,San Bernardino,CA,California,America/Los_Angeles,USC00047306,"San Bernardino city, CA",34.10834,-117.28977,GeoNames 5391710,11.8,0,place
+0648354,Modesto,CA,California,America/Los_Angeles,USW00023258,"Modesto city, CA",37.6391,-120.99688,GeoNames 5373900,4.4,0,place
+0624680,Fontana,CA,California,America/Los_Angeles,USW00003102,"Fontana city, CA",34.09223,-117.43505,GeoNames 5349755,15.7,0,place
+0649270,Moreno Valley,CA,California,America/Los_Angeles,USW00023119,"Moreno Valley city, CA",33.93752,-117.23059,GeoNames 5374732,4.5,0,place
+3722920,Fayetteville,NC,North Carolina,America/New_York,USC00313017,"Fayetteville city, NC",35.05266,-78.87836,GeoNames 4466033,1.9,0,place
+4845744,McKinney,TX,Texas,America/Chicago,USW00053914,"McKinney city, TX",33.19762,-96.61527,GeoNames 4710178,3.0,0,place
+3684000,Yonkers,NY,New York,America/New_York,USC00302129,"Yonkers city, NY",40.9304,-73.89789,GeoNames 5145215,10.1,0,place
+3663000,Rochester,NY,New York,America/New_York,USW00014768,"Rochester city, NY",43.15478,-77.61556,GeoNames 5134086,6.5,0,place
+2582000,Worcester,MA,Massachusetts,America/New_York,USW00094746,"Worcester city, MA",42.26259,-71.80229,GeoNames 4956184,5.9,0,place
+1319000,Columbus,GA,Georgia,America/New_York,USC00092159,"Columbus city, GA",32.46098,-84.98771,GeoNames 4188985,7.9,0,place
+0150000,Mobile,AL,Alabama,America/Chicago,USW00013838,"Mobile city, AL",30.69436,-88.04305,GeoNames 4076598,7.9,0,place
+4803000,Amarillo,TX,Texas,America/Chicago,USW00023047,"Amarillo city, TX",35.222,-101.8313,GeoNames 5516233,11.2,0,place
+4830464,Grand Prairie,TX,Texas,America/Chicago,USC00414597,"Grand Prairie city, TX",32.74596,-96.99778,GeoNames 4694482,11.9,0,place
+1270600,Tallahassee,FL,Florida,America/New_York,USW00093805,"Tallahassee city, FL",30.43826,-84.28073,GeoNames 4174715,6.5,0,place
+1304204,Augusta,GA,Georgia,America/New_York,USW00003820,"Augusta-Richmond County consolidated government (balance), GA",33.47097,-81.97484,GeoNames 4180531,11.9,0,place
+0654652,Oxnard,CA,California,America/Los_Angeles,USW00093110,"Oxnard city, CA",34.1975,-119.17705,GeoNames 5380184,2.8,0,place
+2053775,Overland Park,KS,Kansas,America/Chicago,USC00145972,"Overland Park city, KS",38.98223,-94.67079,GeoNames 4276873,13.1,0,place
+2634000,Grand Rapids,MI,Michigan,America/Detroit,USC00202375,"Grand Rapids city, MI",42.96336,-85.66809,GeoNames 4994358,5.3,0,place
+0107000,Birmingham,AL,Alabama,America/Chicago,USW00013876,"Birmingham city, AL",33.52066,-86.80249,GeoNames 4049979,7.3,0,place
+0151000,Montgomery,AL,Alabama,America/Chicago,USC00015553,"Montgomery city, AL",32.36681,-86.29997,GeoNames 4076784,14.2,0,place
+5374060,Vancouver,WA,Washington,America/Los_Angeles,USW00094298,"Vancouver city, WA",45.63873,-122.66149,GeoNames 5814616,2.0,0,place
+0636000,Huntington Beach,CA,California,America/Los_Angeles,USW00093184,"Huntington Beach city, CA",33.6603,-117.99923,GeoNames 5358705,12.5,0,place
+4740000,Knoxville,TN,Tennessee,America/New_York,USC00404946,"Knoxville city, TN",35.96064,-83.92074,GeoNames 4634946,7.7,0,place
+0630000,Glendale,CA,California,America/Los_Angeles,USC00041194,"Glendale city, CA",34.14251,-118.25508,GeoNames 5352423,9.9,0,place
+3901000,Akron,OH,Ohio,America/New_York,USW00014813,"Akron city, OH",41.08144,-81.51901,GeoNames 5145476,6.7,0,place
+4810768,Brownsville,TX,Texas,America/Chicago,USW00012919,"Brownsville city, TX",25.90175,-97.49748,GeoNames 4676740,8.0,0,place
+0473000,Tempe,AZ,Arizona,America/Phoenix,USC00028499,"Tempe city, AZ",33.41477,-111.90931,GeoNames 5317058,1.7,0,place
+3254600,Paradise,NV,Nevada,America/Los_Angeles,USW00023169,"Paradise CDP, NV",36.09719,-115.14666,GeoNames 5509952,3.2,1,place
+1224000,Fort Lauderdale,FL,Florida,America/New_York,USC00083168,"Fort Lauderdale city, FL",26.12231,-80.14338,GeoNames 4155966,4.3,0,place
+5156000,Newport News,VA,Virginia,America/New_York,USW00013750,"Newport News city, VA",36.98038,-76.42975,GeoNames 4776024,13.4,0,place
+2270000,Shreveport,LA,Louisiana,America/Chicago,USW00013957,"Shreveport city, LA",32.52515,-93.75018,GeoNames 4341513,11.9,0,place
+0653896,Ontario,CA,California,America/Los_Angeles,USW00003102,"Ontario city, CA",34.06334,-117.65089,GeoNames 5379439,4.7,0,place
+3710740,Cary,NC,North Carolina,America/New_York,USC00310212,"Cary town, NC",35.79154,-78.78112,GeoNames 4459467,7.4,0,place
+0622020,Elk Grove,CA,California,America/Los_Angeles,USW00023232,"Elk Grove city, CA",38.4088,-121.37162,GeoNames 5346111,15.3,0,place
+4164900,Salem,OR,Oregon,America/Los_Angeles,USW00024232,"Salem city, OR",44.9429,-123.0351,GeoNames 5750162,5.0,0,place
+0670098,Santa Rosa,CA,California,America/Los_Angeles,USC00047965,"Santa Rosa city, CA",38.44047,-122.71443,GeoNames 5393287,1.7,0,place
+4715160,Clarksville,TN,Tennessee,America/Chicago,USC00401790,"Clarksville city, TN",36.52977,-87.35945,GeoNames 4613868,2.9,0,place
+0659451,Rancho Cucamonga,CA,California,America/Los_Angeles,USW00003102,"Rancho Cucamonga city, CA",34.1064,-117.59311,GeoNames 5385955,5.6,0,place
+1255775,Pembroke Pines,FL,Florida,America/New_York,USW00092809,"Pembroke Pines city, FL",26.00315,-80.22394,GeoNames 4168139,1.8,0,place
+0653322,Oceanside,CA,California,America/Los_Angeles,USW00053121,"Oceanside city, CA",33.19587,-117.37948,GeoNames 5378771,3.8,0,place
+0629000,Garden Grove,CA,California,America/Los_Angeles,USC00047888,"Garden Grove city, CA",33.77391,-117.94145,GeoNames 5351515,7.7,0,place
+0827425,Fort Collins,CO,Colorado,America/Denver,USC00053005,"Fort Collins city, CO",40.58526,-105.08442,GeoNames 5577147,1.0,0,place
+2970000,Springfield,MO,Missouri,America/Chicago,USW00093981,"Springfield city, MO",37.21533,-93.29824,GeoNames 4409896,1.7,0,place
+0640130,Lancaster,CA,California,America/Los_Angeles,USW00003159,"Lancaster city, CA",34.69804,-118.13674,GeoNames 5364940,8.4,0,place
+0655156,Palmdale,CA,California,America/Los_Angeles,USC00046624,"Palmdale city, CA",34.57943,-118.11646,GeoNames 5380698,2.3,0,place
+0664224,Salinas,CA,California,America/Los_Angeles,USW00023233,"Salinas city, CA",36.67774,-121.6555,GeoNames 5391295,4.5,0,place
+4751560,Murfreesboro,TN,Tennessee,America/Chicago,USC00406371,"Murfreesboro city, TN",35.84562,-86.39027,GeoNames 4644312,8.5,0,place
+0616350,Corona,CA,California,America/Los_Angeles,USW00003179,"Corona city, CA",33.87529,-117.56644,GeoNames 5339631,12.8,0,place
+0633000,Hayward,CA,California,America/Los_Angeles,USW00093228,"Hayward city, CA",37.66882,-122.0808,GeoNames 5355933,3.4,0,place
+3457000,Paterson,NJ,New Jersey,America/New_York,USW00054743,"Paterson city, NJ",40.91677,-74.17181,GeoNames 5102466,10.4,0,place
+4839148,Killeen,TX,Texas,America/Chicago,USC00414792,"Killeen city, TX",31.11712,-97.7278,GeoNames 4703223,6.7,0,place
+5101000,Alexandria,VA,Virginia,America/New_York,USW00013743,"Alexandria city, VA",38.80484,-77.04692,GeoNames 4744091,5.0,0,place
+0843000,Lakewood,CO,Colorado,America/Denver,USC00054762,"Lakewood city, CO",39.70471,-105.08137,GeoNames 5427946,6.0,0,place
+1349008,Macon,GA,Georgia,America/New_York,USW00003813,"Macon-Bibb County, GA",32.84069,-83.6324,GeoNames 4207400,17.5,0,place
+2036000,Kansas City,KS,Kansas,America/Chicago,USW00013988,"Kansas City city, KS",39.11417,-94.62746,GeoNames 4273837,2.7,0,place
+1232000,Hollywood,FL,Florida,America/New_York,USC00084050,"Hollywood city, FL",26.0112,-80.14949,GeoNames 4158928,2.4,0,place
+0677000,Sunnyvale,CA,California,America/Los_Angeles,USW00023244,"Sunnyvale city, CA",37.36883,-122.03635,GeoNames 5400075,4.2,0,place
+4819972,Denton,TX,Texas,America/Chicago,USC00412404,"Denton city, TX",33.21484,-97.13307,GeoNames 4685907,3.1,0,place
+5305210,Bellevue,WA,Washington,America/Los_Angeles,USW00094290,"Bellevue city, WA",47.61038,-122.20068,GeoNames 5786882,9.5,0,place
+1751622,Naperville,IL,Illinois,America/Chicago,USC00115097,"Naperville city, IL",41.78586,-88.14729,GeoNames 4903279,6.9,0,place
+1738570,Joliet,IL,Illinois,America/Chicago,USC00114530,"Joliet city, IL",41.52519,-88.0834,GeoNames 4898015,2.9,0,place
+0622804,Escondido,CA,California,America/Los_Angeles,USC00042863,"Escondido city, CA",33.11921,-117.08642,GeoNames 5346827,0.4,0,place
+4856000,Pasadena,TX,Texas,America/Chicago,USW00012918,"Pasadena city, TX",29.69106,-95.2091,GeoNames 4717782,9.2,0,place
+0658072,Pomona,CA,California,America/Los_Angeles,USC00047050,"Pomona city, CA",34.05529,-117.75228,GeoNames 5384170,3.2,0,place
+1369000,Savannah,GA,Georgia,America/New_York,USW00003822,"Savannah city, GA",32.08354,-81.09983,GeoNames 4221552,11.6,0,place
+1765000,Rockford,IL,Illinois,America/Chicago,USW00094822,"Rockford city, IL",42.27113,-89.094,GeoNames 4907959,8.7,0,place
+3673000,Syracuse,NY,New York,America/New_York,USW00014771,"Syracuse city, NY",43.04812,-76.14742,GeoNames 5140405,7.8,0,place
+1225175,Gainesville,FL,Florida,America/New_York,USW00012816,"Gainesville city, FL",29.65163,-82.32483,GeoNames 4156404,6.5,0,place
+4845384,McAllen,TX,Texas,America/Chicago,USC00415701,"McAllen city, TX",26.20341,-98.23001,GeoNames 4709796,2.5,0,place
+2052575,Olathe,KS,Kansas,America/Chicago,USC00145972,"Olathe city, KS",38.8814,-94.81913,GeoNames 4276614,5.1,0,place
+0877290,Thornton,CO,Colorado,America/Denver,USC00055984,"Thornton city, CO",39.86804,-104.97192,GeoNames 5441492,4.9,0,place
+0682954,Visalia,CA,California,America/Los_Angeles,USC00049367,"Visalia city, CA",36.33023,-119.29206,GeoNames 5406567,0.7,0,place
+4876000,Waco,TX,Texas,America/Chicago,USC00419417,"Waco city, TX",31.54933,-97.14667,GeoNames 4739526,8.7,0,place
+0680000,Torrance,CA,California,America/Los_Angeles,USC00047326,"Torrance city, CA",33.83585,-118.34063,GeoNames 5403022,3.3,0,place
+0628000,Fullerton,CA,California,America/Los_Angeles,USW00003166,"Fullerton city, CA",33.87029,-117.92534,GeoNames 5351247,4.9,0,place
+2250115,Metairie,LA,Louisiana,America/Chicago,USW00012916,"Metairie CDP, LA",29.98409,-90.15285,GeoNames 4333177,9.5,1,place
+4516000,Columbia,SC,South Carolina,America/New_York,USC00381944,"Columbia city, SC",34.00071,-81.03481,GeoNames 4575352,1.4,0,place
+1245975,Miramar,FL,Florida,America/New_York,USW00012882,"Miramar city, FL",25.98731,-80.23227,GeoNames 4164601,10.1,0,place
+4983470,West Valley City,UT,Utah,America/Denver,USW00024127,"West Valley City city, UT",40.69161,-112.00105,GeoNames 5784607,10.0,0,place
+0653980,Orange,CA,California,America/Los_Angeles,USC00047888,"Orange city, CA",33.78779,-117.85311,GeoNames 5379513,5.0,0,place
+2684000,Warren,MI,Michigan,America/Detroit,USW00014822,"Warren city, MI",42.49044,-83.01304,GeoNames 5014051,9.0,0,place
+0682590,Victorville,CA,California,America/Los_Angeles,USC00049325,"Victorville city, CA",34.53611,-117.29116,GeoNames 5406222,0.8,0,place
+5135000,Hampton,VA,Virginia,America/New_York,USW00013702,"Hampton city, VA",37.02987,-76.34522,GeoNames 4762894,6.0,0,place
+3421000,Elizabeth,NJ,New Jersey,America/New_York,USW00014734,"Elizabeth city, NJ",40.66399,-74.2107,GeoNames 5097598,4.0,0,place
+1912000,Cedar Rapids,IA,Iowa,America/Chicago,USC00131319,"Cedar Rapids city, IA",42.00833,-91.64407,GeoNames 4850751,6.5,0,place
+0973000,Stamford,CT,Connecticut,America/New_York,USC00067970,"Stamford city, CT",41.05343,-73.53873,GeoNames 4843564,8.0,0,place
+0656000,Pasadena,CA,California,America/Los_Angeles,USC00046719,"Pasadena city, CA",34.14778,-118.14452,GeoNames 5381396,0.1,0,place
+4848072,Midland,TX,Texas,America/Chicago,USC00415891,"Midland city, TX",31.99735,-102.07791,GeoNames 5526337,5.5,0,place
+3921000,Dayton,OH,Ohio,America/New_York,USC00332067,"Dayton city, OH",39.75895,-84.19161,GeoNames 4509884,0.5,0,place
+5335415,Kent,WA,Washington,America/Los_Angeles,USC00454169,"Kent city, WA",47.38093,-122.23484,GeoNames 5799625,4.1,0,place
+0952000,New Haven,CT,Connecticut,America/New_York,USW00014758,"New Haven city, CT",41.30815,-72.92816,GeoNames 4839366,6.0,0,place
+4813024,Carrollton,TX,Texas,America/Chicago,USC00417588,"Carrollton city, TX",32.95373,-96.89028,GeoNames 4679195,14.6,0,place
+4842508,Lewisville,TX,Texas,America/Chicago,USC00413691,"Lewisville city, TX",33.04623,-96.99417,GeoNames 4706057,12.1,0,place
+0669084,Santa Clara,CA,California,America/Los_Angeles,USW00023293,"Santa Clara city, CA",37.35411,-121.95524,GeoNames 5393015,2.8,0,place
+1652120,Meridian,ID,Idaho,America/Boise,USW00024131,"Meridian city, ID",43.61211,-116.39151,GeoNames 5600685,13.2,0,place
+1254000,Palm Bay,FL,Florida,America/New_York,USC00086761,"Palm Bay city, FL",28.03446,-80.58866,GeoNames 4167499,14.4,0,place
+4052500,Norman,OK,Oklahoma,America/Chicago,USC00346386,"Norman city, OK",35.22257,-97.43948,GeoNames 4543762,4.6,0,place
+2915670,Columbia,MO,Missouri,America/Chicago,USC00231801,"Columbia city, MO",38.95171,-92.33407,GeoNames 4381982,1.6,0,place
+4801000,Abilene,TX,Texas,America/Chicago,USW00013962,"Abilene city, TX",32.44874,-99.73314,GeoNames 4669635,6.4,0,place
+1303440,Athens,GA,Georgia,America/New_York,USW00013873,"Athens-Clarke County unified government (balance), GA",33.96095,-83.37794,GeoNames 4180386,4.9,0,place
+4202000,Allentown,PA,Pennsylvania,America/New_York,USW00014737,"Allentown city, PA",40.60843,-75.49018,GeoNames 5178127,5.8,0,place
+2071000,Topeka,KS,Kansas,America/Chicago,USC00148171,"Topeka city, KS",39.04833,-95.67804,GeoNames 4280539,4.9,0,place
+0614218,Clovis,CA,California,America/Los_Angeles,USW00093193,"Clovis city, CA",36.82523,-119.70292,GeoNames 5338122,5.2,0,place
+4815976,College Station,TX,Texas,America/Chicago,USW00003904,"College Station city, TX",30.62798,-96.33441,GeoNames 4682464,5.2,0,place
+0681666,Vallejo,CA,California,America/Los_Angeles,USC00049219,"Vallejo city, CA",38.10409,-122.25664,GeoNames 5405380,6.1,0,place
+0616000,Concord,CA,California,America/Los_Angeles,USW00023254,"Concord city, CA",37.97798,-122.03107,GeoNames 5339111,2.6,0,place
+0803455,Arvada,CO,Colorado,America/Denver,USC00058995,"Arvada city, CO",39.80276,-105.08748,GeoNames 5412199,4.0,0,place
+2754880,Rochester,MN,Minnesota,America/Chicago,USW00014925,"Rochester city, MN",44.02163,-92.4699,GeoNames 5043473,13.2,0,place
+1276600,West Palm Beach,FL,Florida,America/New_York,USW00012844,"West Palm Beach city, FL",26.71534,-80.05337,GeoNames 4177887,5.7,0,place
+2603000,Ann Arbor,MI,Michigan,America/Detroit,USC00200228,"Ann Arbor city, MI",42.27756,-83.74088,GeoNames 4984247,5.6,0,place
+2935000,Independence,MO,Missouri,America/Chicago,USC00234154,"Independence city, MO",39.09112,-94.41551,GeoNames 4391812,3.9,0,place
+2240735,Lafayette,LA,Louisiana,America/Chicago,USC00165021,"Lafayette city, LA",30.22409,-92.01984,GeoNames 4330145,4.4,0,place
+0937000,Hartford,CT,Connecticut,America/New_York,USW00014752,"Hartford city, CT",41.76371,-72.68509,GeoNames 4835797,4.2,0,place
+4872656,The Woodlands,TX,Texas,America/Chicago,USW00053910,"The Woodlands CDP, TX",30.15799,-95.48938,GeoNames 4736476,11.9,1,place
+3774440,Wilmington,NC,North Carolina,America/New_York,USW00013748,"Wilmington city, NC",34.23556,-77.94604,GeoNames 4499379,5.5,0,place
+0623182,Fairfield,CA,California,America/Los_Angeles,USC00042934,"Fairfield city, CA",38.24936,-122.03997,GeoNames 5347335,3.6,0,place
+0606000,Berkeley,CA,California,America/Los_Angeles,USC00040693,"Berkeley city, CA",37.87159,-122.27275,GeoNames 5327684,1.1,0,place
+1238250,Lakeland,FL,Florida,America/New_York,USC00084802,"Lakeland city, FL",28.03947,-81.9498,GeoNames 4161438,8.2,0,place
+4550875,North Charleston,SC,South Carolina,America/New_York,USW00013880,"North Charleston city, SC",32.85462,-79.97481,GeoNames 4589387,7.8,0,place
+2511000,Cambridge,MA,Massachusetts,America/New_York,USC00193890,"Cambridge city, MA",42.3751,-71.10561,GeoNames 4931972,8.2,0,place
+4861796,Richardson,TX,Texas,America/Chicago,USC00417588,"Richardson city, TX",32.94818,-96.72972,GeoNames 4722625,5.5,0,place
+2537000,Lowell,MA,Massachusetts,America/New_York,USC00194313,"Lowell city, MA",42.63342,-71.31617,GeoNames 4942618,4.0,0,place
+1212875,Clearwater,FL,Florida,America/New_York,USW00012873,"Clearwater city, FL",27.96585,-82.8001,GeoNames 4151316,12.7,0,place
+0602252,Antioch,CA,California,America/Los_Angeles,USC00040232,"Antioch city, CA",38.00492,-121.80579,GeoNames 5324200,5.3,0,place
+3731400,High Point,NC,North Carolina,America/New_York,USC00314063,"High Point city, NC",35.95569,-80.00532,GeoNames 4471025,3.4,0,place
+4841980,League City,TX,Texas,America/Chicago,USC00414333,"League City city, TX",29.50745,-95.09493,GeoNames 4705692,4.1,0,place
+1822000,Evansville,IN,Indiana,America/Chicago,USC00122731,"Evansville city, IN",37.97476,-87.55585,GeoNames 4257227,1.9,0,place
+0660620,Richmond,CA,California,America/Los_Angeles,USC00047414,"Richmond city, CA",37.93576,-122.34775,GeoNames 5387428,3.2,0,place
+0883835,Westminster,CO,Colorado,America/Denver,USC00055984,"Westminster city, CO",39.83665,-105.0372,GeoNames 5443910,7.2,0,place
+4853388,Odessa,TX,Texas,America/Chicago,USC00416502,"Odessa city, TX",31.84568,-102.36764,GeoNames 5527554,3.9,0,place
+1723074,Elgin,IL,Illinois,America/Chicago,USC00112736,"Elgin city, IL",42.03725,-88.28119,GeoNames 4890864,2.9,0,place
+4962470,Provo,UT,Utah,America/Denver,USC00427064,"Provo city, UT",40.23384,-111.65853,GeoNames 5780026,1.5,0,place
+0611194,Carlsbad,CA,California,America/Los_Angeles,USW00003177,"Carlsbad city, CA",33.15809,-117.35059,GeoNames 5334223,7.4,0,place
+3539380,Las Cruces,NM,New Mexico,America/Denver,USC00298535,"Las Cruces city, NM",32.31232,-106.77834,GeoNames 5475352,3.8,0,place
+1258050,Pompano Beach,FL,Florida,America/New_York,USW00092805,"Pompano Beach city, FL",26.23786,-80.12477,GeoNames 4169014,2.1,0,place
+1772000,Springfield,IL,Illinois,America/Chicago,USC00118186,"Springfield city, IL",39.80172,-89.64371,GeoNames 4250542,2.9,0,place
+4807000,Beaumont,TX,Texas,America/Chicago,USC00410611,"Beaumont city, TX",30.08605,-94.10185,GeoNames 4672989,1.2,0,place
+1245060,Miami Gardens,FL,Florida,America/New_York,USC00086315,"Miami Gardens city, FL",25.94204,-80.2456,GeoNames 4164167,3.1,0,place
+2646000,Lansing,MI,Michigan,America/Detroit,USW00014836,"Lansing city, MI",42.73253,-84.55553,GeoNames 4998830,5.6,0,place
+4131250,Gresham,OR,Oregon,America/Los_Angeles,USW00024242,"Gresham city, OR",45.49818,-122.43148,GeoNames 5729485,6.1,0,place
+1759000,Peoria,IL,Illinois,America/Chicago,USW00014842,"Peoria city, IL",40.69365,-89.58899,GeoNames 4905687,8.5,0,place
+0650076,Murrieta,CA,California,America/Los_Angeles,USW00053151,"Murrieta city, CA",33.55391,-117.21392,GeoNames 5375911,12.9,0,place
+5322640,Everett,WA,Washington,America/Los_Angeles,USC00452675,"Everett city, WA",47.97898,-122.20208,GeoNames 5793933,0.7,0,place
+0620802,East Los Angeles,CA,California,America/Los_Angeles,USW00093134,"East Los Angeles CDP, CA",34.0239,-118.17202,GeoNames 5344994,6.6,1,place
+0862000,Pueblo,CO,Colorado,America/Denver,USC00058992,"Pueblo city, CO",38.25445,-104.60914,GeoNames 5435464,8.2,0,place
+0678120,Temecula,CA,California,America/Los_Angeles,USW00053151,"Temecula city, CA",33.49364,-117.14836,GeoNames 5401395,7.2,0,place
+0177256,Tuscaloosa,AL,Alabama,America/Chicago,USW00073801,"Tuscaloosa city, AL",33.20984,-87.56917,GeoNames 4094455,2.1,0,place
+0619766,Downey,CA,California,America/Los_Angeles,USW00023129,"Downey city, CA",33.94001,-118.13257,GeoNames 5343858,14.3,0,place
+0832155,Greeley,CO,Colorado,America/Denver,USC00053553,"Greeley city, CO",40.42331,-104.70913,GeoNames 5577592,2.5,0,place
+1372122,South Fulton,GA,Georgia,America/New_York,USW00013874,"South Fulton city, GA",33.59259,-84.67294,GeoNames 12541728,21.8,0,place
+0669196,Santa Maria,CA,California,America/Los_Angeles,USW00023273,"Santa Maria city, CA",34.95303,-120.43572,GeoNames 5393180,6.1,0,place
+0616532,Costa Mesa,CA,California,America/Los_Angeles,USW00093184,"Costa Mesa city, CA",33.64113,-117.91867,GeoNames 5339840,6.5,0,place
+1656260,Nampa,ID,Idaho,America/Boise,USC00106305,"Nampa city, ID",43.54072,-116.56346,GeoNames 5601933,7.1,0,place
+0646842,Menifee,CA,California,America/Los_Angeles,USC00042805,"Menifee city, CA",33.72835,-117.14642,GeoNames 5372205,19.0,0,place
+4801924,Allen,TX,Texas,America/Chicago,USW00053914,"Allen city, TX",33.10317,-96.67055,GeoNames 4670300,11.4,0,place
+3268400,Sparks,NV,Nevada,America/Los_Angeles,USC00267697,"Sparks city, NV",39.53491,-119.75269,GeoNames 5512862,2.9,0,place
+4870808,Sugar Land,TX,Texas,America/Chicago,USC00418728,"Sugar Land city, TX",29.61968,-95.63495,GeoNames 4734825,2.1,0,place
+0665042,Ventura,CA,California,America/Los_Angeles,USW00093110,"San Buenaventura (Ventura) city, CA",34.27834,-119.29317,GeoNames 5405878,11.7,0,place
+4874144,Tyler,TX,Texas,America/Chicago,USC00419207,"Tyler city, TX",32.35126,-95.30106,GeoNames 4738214,5.0,0,place
+3714100,Concord,NC,North Carolina,America/New_York,USC00311975,"Concord city, NC",35.40888,-80.58158,GeoNames 4461574,0.3,0,place
+3563460,Rio Rancho,NM,New Mexico,America/Denver,USC00297481,"Rio Rancho city, NM",35.23338,-106.66447,GeoNames 5487811,3.4,0,place
+1216475,Davie,FL,Florida,America/New_York,USC00083163,"Davie town, FL",26.06287,-80.2331,GeoNames 4152820,5.4,0,place
+4134100,Hillsboro,OR,Oregon,America/Los_Angeles,USW00094261,"Hillsboro city, OR",45.52289,-122.98983,GeoNames 5731371,3.8,0,place
+0812815,Centennial,CO,Colorado,America/Denver,USW00093067,"Centennial city, CO",39.592331,-104.866653,Census,2.9,0,place
+2621000,Dearborn,MI,Michigan,America/Detroit,USC00202015,"Dearborn city, MI",42.32226,-83.17631,GeoNames 4990510,5.1,0,place
+1368516,Sandy Springs,GA,Georgia,America/New_York,USW00053863,"Sandy Springs city, GA",33.92427,-84.37854,GeoNames 4221333,8.9,0,place
+0684200,West Covina,CA,California,America/Los_Angeles,USC00047050,"West Covina city, CA",34.06862,-117.93895,GeoNames 5407933,16.0,0,place
+0637692,Jurupa Valley,CA,California,America/Los_Angeles,USW00003171,"Jurupa Valley city, CA",33.99251,-117.51644,GeoNames 5373492,8.5,0,place
+5367167,Spokane Valley,WA,Washington,America/Los_Angeles,USW00094176,"Spokane Valley city, WA",47.67323,-117.23937,GeoNames 5811729,6.2,0,place
+5531000,Green Bay,WI,Wisconsin,America/Chicago,USC00473271,"Green Bay city, WI",44.51916,-88.01983,GeoNames 5254962,6.4,0,place
+0622230,El Monte,CA,California,America/Los_Angeles,USC00047785,"El Monte city, CA",34.06862,-118.02757,GeoNames 5345743,6.9,0,place
+5357745,Renton,WA,Washington,America/Los_Angeles,USW00094248,"Renton city, WA",47.48288,-122.21707,GeoNames 5808189,1.2,0,place
+4850820,New Braunfels,TX,Texas,America/Chicago,USC00416276,"New Braunfels city, TX",29.703,-98.12445,GeoNames 4714131,6.1,0,place
+0636546,Inglewood,CA,California,America/Los_Angeles,USW00003167,"Inglewood city, CA",33.96168,-118.35313,GeoNames 5359488,4.7,0,place
+4822660,Edinburg,TX,Texas,America/Chicago,USC00412758,"Edinburg city, TX",26.30174,-98.16334,GeoNames 4688275,0.7,0,place
+0608954,Burbank,CA,California,America/Los_Angeles,USC00041194,"Burbank city, CA",34.18084,-118.30897,GeoNames 5331835,3.7,0,place
+0621712,El Cajon,CA,California,America/Los_Angeles,USC00042706,"El Cajon city, CA",32.79477,-116.96253,GeoNames 5345529,3.3,0,place
+2419125,Columbia,MD,Maryland,America/New_York,USC00185111,"Columbia CDP, MD",39.200439,-76.859003,Census,13.4,1,place
+2941348,Lee's Summit,MO,Missouri,America/Chicago,USW00053879,"Lee's Summit city, MO",38.91084,-94.38217,GeoNames 4394870,5.5,0,place
+4105800,Bend,OR,Oregon,America/Los_Angeles,USC00350694,"Bend city, OR",44.05817,-121.31531,GeoNames 5713587,2.4,0,place
+0668252,San Mateo,CA,California,America/Los_Angeles,USW00023234,"San Mateo city, CA",37.56299,-122.32553,GeoNames 5392423,7.2,0,place
+1871000,South Bend,IN,Indiana,America/Indiana/Indianapolis,USC00128437,"South Bend city, IN",41.68338,-86.25001,GeoNames 4926563,1.9,0,place
+0681554,Vacaville,CA,California,America/Los_Angeles,USW00093241,"Vacaville city, CA",38.35658,-121.98774,GeoNames 5405228,3.5,0,place
+4879000,Wichita Falls,TX,Texas,America/Chicago,USW00013966,"Wichita Falls city, TX",33.91371,-98.49339,GeoNames 4741752,7.2,0,place
+4816432,Conroe,TX,Texas,America/Chicago,USC00411956,"Conroe city, TX",30.31188,-95.45605,GeoNames 4682991,3.3,0,place
+1823278,Fishers,IN,Indiana,America/Indiana/Indianapolis,USC00121303,"Fishers city, IN",39.95559,-86.01387,GeoNames 4257494,3.9,0,place
+0836410,Highlands Ranch,CO,Colorado,America/Denver,USW00093067,"Highlands Ranch CDP, CO",39.55388,-104.96943,GeoNames 5425043,10.5,1,place
+0613014,Chico,CA,California,America/Los_Angeles,USC00041715,"Chico city, CA",39.72849,-121.83748,GeoNames 5336269,4.4,0,place
+2555745,Quincy,MA,Massachusetts,America/New_York,USC00193624,"Quincy city, MA",42.25288,-71.00227,GeoNames 4948247,7.9,0,place
+4965330,St. George,UT,Utah,America/Denver,USC00427516,"St. George city, UT",37.10415,-113.58412,GeoNames 5546220,2.6,0,place
+2545000,New Bedford,MA,Massachusetts,America/New_York,USW00094726,"New Bedford city, MA",41.63526,-70.92701,GeoNames 4945121,5.3,0,place
+1919000,Davenport,IA,Iowa,America/Chicago,USC00117391,"Davenport city, IA",41.52364,-90.57764,GeoNames 4853423,1.2,0,place
+3601000,Albany,NY,New York,America/New_York,USW00014735,"Albany city, NY",42.65258,-73.75623,GeoNames 5106834,11.0,0,place
+1207300,Boca Raton,FL,Florida,America/New_York,USW00092805,"Boca Raton city, FL",26.35869,-80.0831,GeoNames 4148411,12.3,0,place
+0652526,Norwalk,CA,California,America/Los_Angeles,USW00003166,"Norwalk city, CA",33.90224,-118.08173,GeoNames 5377995,10.1,0,place
+4864472,San Angelo,TX,Texas,America/Chicago,USW00023034,"San Angelo city, TX",31.46377,-100.43704,GeoNames 5530022,11.6,0,place
+5323515,Federal Way,WA,Washington,America/Los_Angeles,USC00458278,"Federal Way city, WA",47.32232,-122.31262,GeoNames 5794245,11.2,0,place
+0845970,Longmont,CO,Colorado,America/Denver,USC00055116,"Longmont city, CO",40.16721,-105.10193,GeoNames 5579276,2.1,0,place
+5539225,Kenosha,WI,Wisconsin,America/Chicago,USW00004845,"Kenosha city, WI",42.58474,-87.82119,GeoNames 5258393,9.6,0,place
+0523290,Fayetteville,AR,Arkansas,America/Chicago,USC00032444,"Fayetteville city, AR",36.06258,-94.15743,GeoNames 4110486,4.5,0,place
+0682996,Vista,CA,California,America/Los_Angeles,USC00049378,"Vista city, CA",33.20004,-117.24254,GeoNames 5406602,4.0,0,place
+5176432,Suffolk,VA,Virginia,America/New_York,USC00448192,"Suffolk city, VA",36.72836,-76.58496,GeoNames 4788158,1.5,0,place
+5168000,Roanoke,VA,Virginia,America/New_York,USW00013741,"Roanoke city, VA",37.27097,-79.94143,GeoNames 4782167,5.9,0,place
+1254200,Palm Coast,FL,Florida,America/New_York,USC00086767,"Palm Coast city, FL",29.58497,-81.20784,GeoNames 4167538,5.2,0,place
+1269700,Sunrise,FL,Florida,America/New_York,USC00083163,"Sunrise city, FL",26.14797,-80.328816,Census,13.7,0,place
+4105350,Beaverton,OR,Oregon,America/Los_Angeles,USC00355945,"Beaverton city, OR",45.48706,-122.80371,GeoNames 5713376,3.0,0,place
+4957300,Orem,UT,Utah,America/Denver,USC00427064,"Orem city, UT",40.2969,-111.69465,GeoNames 5779334,6.8,0,place
+0680238,Tracy,CA,California,America/Los_Angeles,USC00048999,"Tracy city, CA",37.73987,-121.42618,GeoNames 5403191,9.5,0,place
+5380010,Yakima,WA,Washington,America/Los_Angeles,USC00459463,"Yakima city, WA",46.60207,-120.5059,GeoNames 5816605,5.1,0,place
+1257425,Plantation,FL,Florida,America/New_York,USC00083163,"Plantation city, FL",26.13421,-80.23184,GeoNames 4168782,4.7,0,place
+4263624,Reading,PA,Pennsylvania,America/New_York,USW00014712,"Reading city, PA",40.33565,-75.92687,GeoNames 5207728,4.8,0,place
+1224125,Fort Myers,FL,Florida,America/New_York,USW00012835,"Fort Myers city, FL",26.62168,-81.84059,GeoNames 4155995,4.6,0,place
+3473110,Toms River,NJ,New Jersey,America/New_York,USC00288816,"Toms River CDP, NJ",39.95373,-74.19792,GeoNames 4504476,1.7,1,place
+0668196,San Marcos,CA,California,America/Los_Angeles,USC00042863,"San Marcos city, CA",33.14337,-117.16614,GeoNames 5392368,7.5,0,place
+4967440,Sandy,UT,Utah,America/Denver,USC00421759,"Sandy city, UT",40.59161,-111.8841,GeoNames 5781061,9.0,0,place
+2523000,Fall River,MA,Massachusetts,America/New_York,USC00377581,"Fall River city, MA",41.70149,-71.15505,GeoNames 4936159,9.5,0,place
+4548535,Mount Pleasant,SC,South Carolina,America/New_York,USC00388405,"Mount Pleasant town, SC",32.79407,-79.86259,GeoNames 4588165,3.6,0,place
+2649000,Livonia,MI,Michigan,America/Detroit,USC00202691,"Livonia city, MI",42.36837,-83.35271,GeoNames 4999837,11.0,0,place
+4224000,Erie,PA,Pennsylvania,America/New_York,USW00014860,"Erie city, PA",42.12922,-80.08506,GeoNames 5188843,9.7,0,place
+2954074,O'Fallon,MO,Missouri,America/Chicago,USC00238805,"O'Fallon city, MO",38.81061,-90.69985,GeoNames 4401242,12.5,0,place
+5305280,Bellingham,WA,Washington,America/Los_Angeles,USC00450587,"Bellingham city, WA",48.75955,-122.48822,GeoNames 5786899,4.9,0,place
+0659920,Redding,CA,California,America/Los_Angeles,USW00024257,"Redding city, CA",40.58654,-122.39168,GeoNames 5570160,11.0,0,place
+0611530,Carson,CA,California,America/Los_Angeles,USW00003122,"Carson city, CA",33.83141,-118.28202,GeoNames 5334519,6.4,0,place
+3728080,Greenville,NC,North Carolina,America/New_York,USC00313638,"Greenville city, NC",35.61266,-77.36635,GeoNames 4469160,4.2,0,place
+0615044,Compton,CA,California,America/Los_Angeles,USW00003167,"Compton city, CA",33.89585,-118.22007,GeoNames 5339066,11.0,0,place
+0613210,Chino,CA,California,America/Los_Angeles,USW00003179,"Chino city, CA",34.01223,-117.68894,GeoNames 5336537,6.4,0,place
+0135896,Hoover,AL,Alabama,America/Chicago,USC00013781,"Hoover city, AL",33.40539,-86.81138,GeoNames 4067994,14.9,0,place
+5335940,Kirkland,WA,Washington,America/Los_Angeles,USW00094290,"Kirkland city, WA",47.68149,-122.20874,GeoNames 5799841,3.5,0,place
+1200410,Alafaya,FL,Florida,America/New_York,USW00012841,"Alafaya CDP, FL",28.5641,-81.2114,GeoNames 6332439,12.1,1,place
+0955990,Norwalk,CT,Connecticut,America/New_York,USC00067970,"Norwalk city, CT",41.1176,-73.4079,GeoNames 4839822,11.7,0,place
+0646898,Merced,CA,California,America/Los_Angeles,USC00045532,"Merced city, CA",37.30216,-120.48297,GeoNames 5372253,3.3,0,place
+0636448,Indio,CA,California,America/Los_Angeles,USC00044259,"Indio city, CA",33.7207,-116.21677,GeoNames 5359446,1.4,0,place
+0673080,South Gate,CA,California,America/Los_Angeles,USW00093134,"South Gate city, CA",33.95474,-118.21202,GeoNames 5397603,10.9,0,place
+3350260,Nashua,NH,New Hampshire,America/New_York,USC00275703,"Nashua city, NH",42.76537,-71.46757,GeoNames 5090046,3.6,0,place
+0670000,Santa Monica,CA,California,America/Los_Angeles,USC00047953,"Santa Monica city, CA",34.01949,-118.49138,GeoNames 5393212,1.5,0,place
+2432025,Germantown,MD,Maryland,America/New_York,USC00182336,"Germantown CDP, MD",39.17316,-77.27165,GeoNames 4356050,10.7,1,place
+4041850,Lawton,OK,Oklahoma,America/Chicago,USC00345063,"Lawton city, OK",34.60869,-98.39033,GeoNames 4540737,6.1,0,place
+3474000,Trenton,NJ,New Jersey,America/New_York,USC00288880,"Trenton city, NJ",40.21705,-74.74294,GeoNames 5105496,7.3,0,place
+1712385,Champaign,IL,Illinois,America/Chicago,USC00118740,"Champaign city, IL",40.11642,-88.24338,GeoNames 4887158,3.6,0,place
+0684550,Westminster,CA,California,America/Los_Angeles,USC00047888,"Westminster city, CA",33.75918,-118.00673,GeoNames 5408406,13.1,0,place
+0524550,Fort Smith,AR,Arkansas,America/Chicago,USW00013964,"Fort Smith city, AR",35.38592,-94.39855,GeoNames 4111410,6.7,0,place
+1779293,Waukegan,IL,Illinois,America/Chicago,USW00014880,"Waukegan city, IL",42.36363,-87.84479,GeoNames 4915734,6.2,0,place
+2545560,Newton,MA,Massachusetts,America/New_York,USC00193890,"Newton city, MA",42.33704,-71.20922,GeoNames 4945283,7.9,0,place
+0645484,Manteca,CA,California,America/Los_Angeles,USW00023237,"Manteca city, CA",37.79743,-121.21605,GeoNames 5370164,10.2,0,place
+3570500,Santa Fe,NM,New Mexico,America/Denver,USC00298085,"Santa Fe city, NM",35.68698,-105.9378,GeoNames 5490263,8.2,0,place
+2534550,Lawrence,MA,Massachusetts,America/New_York,USC00194105,"Lawrence city, MA",42.70704,-71.16311,GeoNames 4941720,0.9,0,place
+2706616,Bloomington,MN,Minnesota,America/Chicago,USW00014922,"Bloomington city, MN",44.8408,-93.29828,GeoNames 5018739,7.2,0,place
+0566080,Springdale,AR,Arkansas,America/Chicago,USC00032444,"Springdale city, AR",36.18674,-94.12881,GeoNames 4132093,10.3,0,place
+1216725,Deerfield Beach,FL,Florida,America/New_York,USW00092805,"Deerfield Beach city, FL",26.31841,-80.09977,GeoNames 4153071,7.7,0,place
+2680700,Troy,MI,Michigan,America/Detroit,USC00206658,"Troy city, MI",42.60559,-83.14993,GeoNames 5012639,9.4,0,place
+0668084,San Leandro,CA,California,America/Los_Angeles,USW00023230,"San Leandro city, CA",37.72493,-122.15608,GeoNames 5392263,5.7,0,place
+0669070,Santa Barbara,CA,California,America/Los_Angeles,USC00047902,"Santa Barbara city, CA",34.42083,-119.69819,GeoNames 5392952,1.3,0,place
+4955980,Ogden,UT,Utah,America/Denver,USC00426404,"Ogden city, UT",41.223,-111.97383,GeoNames 5779206,3.2,0,place
+4727740,Franklin,TN,Tennessee,America/Chicago,USC00403280,"Franklin city, TN",35.92506,-86.86889,GeoNames 4623560,1.9,0,place
+2717000,Duluth,MN,Minnesota,America/Chicago,USC00478349,"Duluth city, MN",46.78327,-92.10658,GeoNames 5024719,6.8,0,place
+1243975,Melbourne,FL,Florida,America/New_York,USC00085612,"Melbourne city, FL",28.08363,-80.60811,GeoNames 4163971,5.6,0,place
+4147000,Medford,OR,Oregon,America/Los_Angeles,USW00024225,"Medford city, OR",42.32652,-122.87559,GeoNames 5740099,6.1,0,place
+0685292,Whittier,CA,California,America/Los_Angeles,USW00003166,"Whittier city, CA",33.97918,-118.03284,GeoNames 5409059,12.9,0,place
+1973335,Sioux City,IA,Iowa,America/Chicago,USC00137702,"Sioux City city, IA",42.49999,-96.40031,GeoNames 4876523,11.7,0,place
+4829336,Georgetown,TX,Texas,America/Chicago,USC00413507,"Georgetown city, TX",30.63269,-97.67723,GeoNames 4693342,6.4,0,place
+0668378,San Ramon,CA,California,America/Los_Angeles,USC00045915,"San Ramon city, CA",37.77993,-121.97802,GeoNames 5392593,11.8,0,place
+5303180,Auburn,WA,Washington,America/Los_Angeles,USC00454169,"Auburn city, WA",47.30732,-122.22845,GeoNames 5785965,12.3,0,place
+0641992,Livermore,CA,California,America/Los_Angeles,USC00044997,"Livermore city, CA",37.68187,-121.76801,GeoNames 5367440,4.3,0,place
+5335275,Kennewick,WA,Washington,America/Los_Angeles,USC00454154,"Kennewick city, WA",46.21125,-119.13723,GeoNames 5799610,2.8,0,place
+0632548,Hawthorne,CA,California,America/Los_Angeles,USW00003167,"Hawthorne city, CA",33.9164,-118.35257,GeoNames 5355828,1.8,0,place
+4944320,Lehi,UT,Utah,America/Denver,USC00428973,"Lehi city, UT",40.39162,-111.85077,GeoNames 5777224,5.3,0,place
+0649670,Mountain View,CA,California,America/Los_Angeles,USW00023244,"Mountain View city, CA",37.38605,-122.08385,GeoNames 5375480,3.8,0,place
+2627440,Farmington Hills,MI,Michigan,America/Detroit,USC00202691,"Farmington Hills city, MI",42.48531,-83.37716,GeoNames 4992523,2.4,0,place
+2430325,Frederick,MD,Maryland,America/New_York,USC00183348,"Frederick city, MD",39.41427,-77.41054,GeoNames 4355585,2.4,0,place
+4943660,Layton,UT,Utah,America/Denver,USC00429346,"Layton city, UT",41.06022,-111.97105,GeoNames 5777107,7.3,0,place
+4419180,Cranston,RI,Rhode Island,America/New_York,USW00014765,"Cranston city, RI",41.77982,-71.43728,GeoNames 5221659,6.5,0,place
+4474300,Warwick,RI,Rhode Island,America/New_York,USW00014765,"Warwick city, RI",41.7001,-71.41617,GeoNames 5225507,2.8,0,place
+1380508,Warner Robins,GA,Georgia,America/New_York,USC00099124,"Warner Robins city, GA",32.61574,-83.62664,GeoNames 4229476,1.2,0,place
+4843888,Longview,TX,Texas,America/Chicago,USC00415344,"Longview city, TX",32.5007,-94.74049,GeoNames 4707814,2.8,0,place
+0608786,Buena Park,CA,California,America/Los_Angeles,USW00003166,"Buena Park city, CA",33.86751,-117.99812,GeoNames 5331575,1.8,0,place
+1714351,Cicero,IL,Illinois,America/Chicago,USW00014819,"Cicero town, IL",41.84559,-87.75394,GeoNames 4888015,6.6,0,place
+1239425,Largo,FL,Florida,America/New_York,USW00012873,"Largo city, FL",27.90979,-82.78842,GeoNames 4161580,9.9,0,place
+0660102,Redwood City,CA,California,America/Los_Angeles,USC00047339,"Redwood City city, CA",37.48522,-122.23635,GeoNames 5386834,1.0,0,place
+1245025,Miami Beach,FL,Florida,America/New_York,USW00092811,"Miami Beach city, FL",25.79065,-80.13005,GeoNames 4164143,1.8,0,place
+1236950,Kissimmee,FL,Florida,America/New_York,USC00084625,"Kissimmee city, FL",28.30468,-81.41667,GeoNames 4160983,3.2,0,place
+2472450,Silver Spring,MD,Maryland,America/New_York,USC00180700,"Silver Spring CDP, MD",38.99067,-77.02609,GeoNames 4369596,9.3,1,place
+1207875,Boynton Beach,FL,Florida,America/New_York,USC00085184,"Boynton Beach city, FL",26.52535,-80.06643,GeoNames 4148677,15.2,0,place
+2241155,Lake Charles,LA,Louisiana,America/Chicago,USW00003937,"Lake Charles city, LA",30.21309,-93.2044,GeoNames 4330236,9.9,0,place
+2562535,Somerville,MA,Massachusetts,America/New_York,USW00014739,"Somerville city, MA",42.3876,-71.0995,GeoNames 4951257,7.9,0,place
+0600884,Alhambra,CA,California,America/Los_Angeles,USC00047785,"Alhambra city, CA",34.09529,-118.12701,GeoNames 5323060,2.8,0,place
+0103076,Auburn,AL,Alabama,America/Chicago,USC00010425,"Auburn city, AL",32.60986,-85.48078,GeoNames 4830796,1.9,0,place
+2629000,Flint,MI,Michigan,America/Detroit,USC00202851,"Flint city, MI",43.01253,-83.68746,GeoNames 4992982,7.2,0,place
+0535710,Jonesboro,AR,Arkansas,America/Chicago,USW00003953,"Jonesboro city, AR",35.8423,-90.70428,GeoNames 4116834,5.4,0,place
+1805860,Bloomington,IN,Indiana,America/Indiana/Indianapolis,USC00120784,"Bloomington city, IN",39.16533,-86.52639,GeoNames 4254679,1.1,0,place
+0639892,Lakewood,CA,California,America/Los_Angeles,USW00023129,"Lakewood city, CA",33.85363,-118.13396,GeoNames 5364855,4.8,0,place
+5147672,Lynchburg,VA,Virginia,America/New_York,USC00445117,"Lynchburg city, VA",37.41375,-79.14225,GeoNames 4771075,8.8,0,place
+0681344,Upland,CA,California,America/Los_Angeles,USW00003102,"Upland city, CA",34.09751,-117.64839,GeoNames 5404915,6.4,0,place
+1217935,Doral,FL,Florida,America/New_York,USW00012839,"Doral city, FL",25.81954,-80.35533,GeoNames 4153471,5.1,0,place
+0812415,Castle Rock,CO,Colorado,America/Denver,USC00051401,"Castle Rock town, CO",39.37221,-104.85609,GeoNames 5416329,6.0,0,place
+1216525,Daytona Beach,FL,Florida,America/New_York,USW00012834,"Daytona Beach city, FL",29.21081,-81.02283,GeoNames 4152872,4.0,0,place
+0680854,Tustin,CA,California,America/Los_Angeles,USC00047888,"Tustin city, CA",33.74585,-117.82617,GeoNames 5404119,3.8,0,place
+1706613,Bloomington,IL,Illinois,America/Chicago,USC00116200,"Bloomington city, IL",40.4842,-88.99369,GeoNames 4885164,8.1,0,place
+0647766,Milpitas,CA,California,America/Los_Angeles,USW00023293,"Milpitas city, CA",37.42827,-121.90662,GeoNames 5373327,7.8,0,place
+0846465,Loveland,CO,Colorado,America/Denver,USC00055236,"Loveland city, CO",40.39776,-105.07498,GeoNames 5579368,4.2,0,place
+4826232,Flower Mound,TX,Texas,America/Chicago,USC00413691,"Flower Mound town, TX",33.01457,-97.09696,GeoNames 4691585,8.1,0,place
+2771428,Woodbury,MN,Minnesota,America/Chicago,USW00014927,"Woodbury city, MN",44.92386,-92.95938,GeoNames 5053358,7.6,0,place
+4813552,Cedar Park,TX,Texas,America/Chicago,USC00410433,"Cedar Park city, TX",30.5052,-97.82029,GeoNames 4679867,11.3,0,place
+0650258,Napa,CA,California,America/Los_Angeles,USC00046074,"Napa city, CA",38.29714,-122.28553,GeoNames 5376095,2.8,0,place
+4206088,Bethlehem,PA,Pennsylvania,America/New_York,USW00014737,"Bethlehem city, PA",40.62593,-75.37046,GeoNames 5180225,7.2,0,place
+4652980,Rapid City,SD,South Dakota,America/Denver,USC00396948,"Rapid City city, SD",44.08054,-103.23101,GeoNames 5768233,1.8,0,place
+0613214,Chino Hills,CA,California,America/Los_Angeles,USW00003179,"Chino Hills city, CA",33.9938,-117.75888,GeoNames 5336545,11.5,0,place
+5566000,Racine,WI,Wisconsin,America/Chicago,USC00476922,"Racine city, WI",42.72613,-87.78285,GeoNames 5268249,2.7,0,place
+4846452,Mansfield,TX,Texas,America/Chicago,USW00053907,"Mansfield city, TX",32.56319,-97.14168,GeoNames 4709013,12.0,0,place
+5357535,Redmond,WA,Washington,America/Los_Angeles,USW00094290,"Redmond city, WA",47.67399,-122.12151,GeoNames 5808079,10.1,0,place
+0600562,Alameda,CA,California,America/Los_Angeles,USW00023230,"Alameda city, CA",37.77099,-122.26087,GeoNames 5322737,6.5,0,place
+0657792,Pleasanton,CA,California,America/Los_Angeles,USC00044997,"Pleasanton city, CA",37.66243,-121.87468,GeoNames 5383777,6.3,0,place
+1768003,Schaumburg,IL,Illinois,America/Chicago,USC00118324,"Schaumburg village, IL",42.03336,-88.08341,GeoNames 4910713,7.9,0,place
+0604982,Bellflower,CA,California,America/Los_Angeles,USW00023129,"Bellflower city, CA",33.88168,-118.11701,GeoNames 5327422,8.2,0,place
+3050200,Missoula,MT,Montana,America/Denver,USC00245735,"Missoula city, MT",46.87215,-113.994,GeoNames 5666639,3.5,0,place
+0423620,Flagstaff,AZ,Arizona,America/Phoenix,USW00003103,"Flagstaff city, AZ",35.19807,-111.65127,GeoNames 5294810,6.1,0,place
+1724582,Evanston,IL,Illinois,America/Chicago,USC00111497,"Evanston city, IL",42.04114,-87.69006,GeoNames 4891382,13.5,0,place
+0809280,Broomfield,CO,Colorado,America/Denver,USC00055984,"Broomfield city, CO",39.92054,-105.08665,GeoNames 5415035,6.7,0,place
+2674900,Southfield,MI,Michigan,America/Detroit,USC00202691,"Southfield city, MI",42.47337,-83.22187,GeoNames 5010636,11.6,0,place
+4269000,Scranton,PA,Pennsylvania,America/New_York,USW00014777,"Scranton city, PA",41.40916,-75.6649,GeoNames 5211303,9.9,0,place
+1702154,Arlington Heights,IL,Illinois,America/Chicago,USW00004838,"Arlington Heights village, IL",42.08836,-87.98063,GeoNames 4883555,7.2,0,place
+1938595,Iowa City,IA,Iowa,America/Chicago,USW00014937,"Iowa City city, IA",41.66113,-91.53017,GeoNames 4862034,3.3,0,place
+3807200,Bismarck,ND,North Dakota,America/Chicago,USC00320817,"Bismarck city, ND",46.80833,-100.78374,GeoNames 5688025,3.0,0,place
+2108902,Bowling Green,KY,Kentucky,America/Chicago,USW00093808,"Bowling Green city, KY",36.99032,-86.4436,GeoNames 4285268,3.3,0,place
+4561405,Rock Hill,SC,South Carolina,America/New_York,USC00389350,"Rock Hill city, SC",34.92487,-81.02508,GeoNames 4593142,1.7,0,place
+5502375,Appleton,WI,Wisconsin,America/Chicago,USC00470265,"Appleton city, WI",44.26193,-88.41538,GeoNames 5244080,2.4,0,place
+2735180,Lakeville,MN,Minnesota,America/Chicago,USC00212737,"Lakeville city, MN",44.64969,-93.24272,GeoNames 5034059,6.2,0,place
+0950370,New Britain,CT,Connecticut,America/New_York,USW00014752,"New Britain city, CT",41.66121,-72.77954,GeoNames 4839292,13.6,0,place
+1707133,Bolingbrook,IL,Illinois,America/Chicago,USC00117457,"Bolingbrook village, IL",41.69864,-88.0684,GeoNames 4885265,10.6,0,place
+0659962,Redlands,CA,California,America/Los_Angeles,USC00047306,"Redlands city, CA",34.05557,-117.18254,GeoNames 5386754,2.4,0,place
+1854180,Noblesville,IN,Indiana,America/Indiana/Indianapolis,USC00121303,"Noblesville city, IN",40.04559,-86.0086,GeoNames 4924198,10.3,0,place
+2642160,Kalamazoo,MI,Michigan,America/Detroit,USW00094815,"Kalamazoo city, MI",42.29171,-85.58723,GeoNames 4997787,7.0,0,place
+2829700,Gulfport,MS,Mississippi,America/Chicago,USW00093874,"Gulfport city, MS",30.36742,-89.09282,GeoNames 4428667,5.1,0,place
+5343955,Marysville,WA,Washington,America/Los_Angeles,USC00452675,"Marysville city, WA",48.05176,-122.17708,GeoNames 5802570,8.6,0,place
+0560410,Rogers,AR,Arkansas,America/Chicago,USC00030586,"Rogers city, AR",36.33202,-94.11854,GeoNames 4128894,8.7,0,place
+4530850,Greenville,SC,South Carolina,America/New_York,USC00383735,"Greenville city, SC",34.85262,-82.39401,GeoNames 4580543,4.3,0,place
+1902305,Ankeny,IA,Iowa,America/Chicago,USC00130241,"Ankeny city, IA",41.72971,-93.60577,GeoNames 4846960,3.7,0,place
+2432650,Glen Burnie,MD,Maryland,America/New_York,USW00093721,"Glen Burnie CDP, MD",39.16261,-76.62469,GeoNames 4356188,5.1,1,place
+0680812,Turlock,CA,California,America/Los_Angeles,USC00049073,"Turlock city, CA",37.49466,-120.84659,GeoNames 5404024,0.8,0,place
+2706382,Blaine,MN,Minnesota,America/Chicago,USC00210190,"Blaine city, MN",45.1608,-93.23495,GeoNames 5018651,11.2,0,place
+0639486,Lake Elsinore,CA,California,America/Los_Angeles,USC00042805,"Lake Elsinore city, CA",33.66808,-117.32726,GeoNames 5364499,2.6,0,place
+3649121,Mount Vernon,NY,New York,America/New_York,USC00300961,"Mount Vernon city, NY",40.9126,-73.83708,GeoNames 5127835,8.5,0,place
+2524960,Framingham,MA,Massachusetts,America/New_York,USC00195175,"Framingham city, MA",42.27926,-71.41617,GeoNames 4937230,6.0,0,place
+4738320,Johnson City,TN,Tennessee,America/New_York,USC00402806,"Johnson City city, TN",36.31344,-82.35347,GeoNames 4633419,10.4,0,place
+4832372,Harlingen,TX,Texas,America/Chicago,USC00413943,"Harlingen city, TX",26.19063,-97.6961,GeoNames 4696233,2.7,0,place
+3403580,Bayonne,NJ,New Jersey,America/New_York,USW00014734,"Bayonne city, NJ",40.66871,-74.11431,GeoNames 5095445,4.9,0,place
+0121184,Dothan,AL,Alabama,America/Chicago,USW00013839,"Dothan city, AL",31.22323,-85.39049,GeoNames 4059102,12.3,0,place
+2964082,St. Charles,MO,Missouri,America/Chicago,USC00237397,"St. Charles city, MO",38.78394,-90.48123,GeoNames 4406831,4.4,0,place
+3410000,Camden,NJ,New Jersey,America/New_York,USC00366886,"Camden city, NJ",39.92595,-75.11962,GeoNames 4501018,5.8,0,place
+3734200,Jacksonville,NC,North Carolina,America/New_York,USW00093727,"Jacksonville city, NC",34.75405,-77.43024,GeoNames 4473083,7.4,0,place
+2964550,St. Joseph,MO,Missouri,America/Chicago,USW00013993,"St. Joseph city, MO",39.76861,-94.84663,GeoNames 4407010,6.6,0,place
+5584250,Waukesha,WI,Wisconsin,America/Chicago,USC00478937,"Waukesha city, WI",43.01168,-88.23148,GeoNames 5278052,1.6,0,place
+1840788,Lafayette,IN,Indiana,America/Indiana/Indianapolis,USW00014835,"Lafayette city, IN",40.4167,-86.87529,GeoNames 4922462,5.2,0,place
+1983910,West Des Moines,IA,Iowa,America/Chicago,USW00014933,"West Des Moines city, IA",41.57721,-93.71133,GeoNames 4881346,6.8,0,place
+0680644,Tulare,CA,California,America/Los_Angeles,USC00049367,"Tulare city, CA",36.20773,-119.34734,GeoNames 5403783,14.1,0,place
+4865600,San Marcos,TX,Texas,America/Chicago,USC00417983,"San Marcos city, TX",29.88327,-97.94139,GeoNames 4726491,0.8,0,place
+0620018,Dublin,CA,California,America/Los_Angeles,USC00044997,"Dublin city, CA",37.70215,-121.93579,GeoNames 5344157,10.7,0,place
+4852356,North Richland Hills,TX,Texas,America/Chicago,USC00413285,"North Richland Hills city, TX",32.8343,-97.2289,GeoNames 4715292,6.5,0,place
+3701520,Apex,NC,North Carolina,America/New_York,USC00310212,"Apex town, NC",35.73265,-78.85029,GeoNames 4452808,1.6,0,place
+2756896,St. Cloud,MN,Minnesota,America/Chicago,USW00014926,"St. Cloud city, MN",45.5608,-94.16249,GeoNames 5044407,8.9,0,place
+5522300,Eau Claire,WI,Wisconsin,America/Chicago,USC00472425,"Eau Claire city, WI",44.81135,-91.49849,GeoNames 5251436,3.0,0,place
+0610046,Camarillo,CA,California,America/Los_Angeles,USW00023136,"Camarillo city, CA",34.21639,-119.0376,GeoNames 5333180,4.2,0,place
+0603666,Baldwin Park,CA,California,America/Los_Angeles,USC00047785,"Baldwin Park city, CA",34.08529,-117.9609,GeoNames 5325866,12.8,0,place
+0683346,Walnut Creek,CA,California,America/Los_Angeles,USC00041967,"Walnut Creek city, CA",37.90631,-122.06496,GeoNames 5406990,8.6,0,place
+3456550,Passaic,NJ,New Jersey,America/New_York,USW00094741,"Passaic city, NJ",40.85677,-74.12848,GeoNames 5102443,5.7,0,place
+2431175,Gaithersburg,MD,Maryland,America/New_York,USC00187705,"Gaithersburg city, MD",39.14344,-77.20137,GeoNames 4355843,6.6,0,place
+1718823,Decatur,IL,Illinois,America/Chicago,USC00112193,"Decatur city, IL",39.84031,-88.9548,GeoNames 4236895,1.3,0,place
+3912000,Canton,OH,Ohio,America/New_York,USW00014895,"Canton city, OH",40.79895,-81.37845,GeoNames 5149222,13.9,0,place
+0686972,Yuba City,CA,California,America/Los_Angeles,USW00093205,"Yuba City city, CA",39.14045,-121.61691,GeoNames 5411015,6.0,0,place
+2407125,Bethesda,MD,Maryland,America/New_York,USC00182325,"Bethesda CDP, MD",38.98067,-77.10026,GeoNames 4348599,4.8,1,place
+0660018,Redondo Beach,CA,California,America/Los_Angeles,USC00047326,"Redondo Beach city, CA",33.84918,-118.38841,GeoNames 5386785,2.0,0,place
+4869596,Spring,TX,Texas,America/Chicago,USW00012960,"Spring CDP, TX",30.07994,-95.41716,GeoNames 4733624,12.4,1,place
+2064500,Shawnee,KS,Kansas,America/Chicago,USC00140957,"Shawnee city, KS",39.04167,-94.72024,GeoNames 4279247,15.4,0,place
+4737640,Jackson,TN,Tennessee,America/Chicago,USC00404561,"Jackson city, TN",35.61452,-88.81395,GeoNames 4632595,3.0,0,place
+0831660,Grand Junction,CO,Colorado,America/Denver,USC00053486,"Grand Junction city, CO",39.06387,-108.55065,GeoNames 5423573,6.6,0,place
+2717288,Eagan,MN,Minnesota,America/Chicago,USW00014922,"Eagan city, MN",44.80413,-93.16689,GeoNames 5024825,10.1,0,place
+1217100,Delray Beach,FL,Florida,America/New_York,USC00085184,"Delray Beach city, FL",26.46146,-80.07282,GeoNames 4153132,14.8,0,place
+1639700,Idaho Falls,ID,Idaho,America/Boise,USC00104455,"Idaho Falls city, ID",43.46658,-112.03414,GeoNames 5596475,5.5,0,place
+2529405,Haverhill,MA,Massachusetts,America/New_York,USC00193505,"Haverhill city, MA",42.7762,-71.07728,GeoNames 4939085,2.3,0,place
+2467675,Rockville,MD,Maryland,America/New_York,USC00187705,"Rockville city, MD",39.084,-77.15276,GeoNames 4367175,1.9,0,place
+0515190,Conway,AR,Arkansas,America/Chicago,USC00031596,"Conway city, AR",35.0887,-92.4421,GeoNames 4106458,4.7,0,place
+0642202,Lodi,CA,California,America/Los_Angeles,USC00045032,"Lodi city, CA",38.1302,-121.27245,GeoNames 5367565,3.0,0,place
+1301052,Albany,GA,Georgia,America/New_York,USW00013869,"Albany city, GA",31.57851,-84.15574,GeoNames 4179320,6.0,0,place
+0686832,Yorba Linda,CA,California,America/Los_Angeles,USC00040192,"Yorba Linda city, CA",33.88863,-117.81311,GeoNames 5410902,3.8,0,place
+1982425,Waterloo,IA,Iowa,America/Chicago,USW00094910,"Waterloo city, IA",42.49276,-92.34296,GeoNames 4880889,8.3,0,place
+0618100,Davis,CA,California,America/Los_Angeles,USC00042294,"Davis city, CA",38.54491,-121.74052,GeoNames 5341704,3.3,0,place
+5560500,Oshkosh,WI,Wisconsin,America/Chicago,USC00476330,"Oshkosh city, WI",44.02471,-88.54261,GeoNames 5265838,1.3,0,place
+2659440,Novi,MI,Michigan,America/Detroit,USC00202691,"Novi city, MI",42.48059,-83.47549,GeoNames 5004062,9.4,0,place
+1250750,Ocala,FL,Florida,America/New_York,USC00086414,"Ocala city, FL",29.1872,-82.14009,GeoNames 4166673,6.6,0,place
+1612250,Caldwell,ID,Idaho,America/Boise,USC00106305,"Caldwell city, ID",43.66294,-116.68736,GeoNames 5587698,11.2,0,place
+3474630,Union City,NJ,New Jersey,America/New_York,USW00094728,"Union City city, NJ",40.77955,-74.02375,GeoNames 5105634,4.6,0,place
+0816495,Commerce City,CO,Colorado,America/Denver,USW00023062,"Commerce City city, CO",39.80832,-104.93387,GeoNames 5417737,7.4,0,place
+1757225,Palatine,IL,Illinois,America/Chicago,USC00110442,"Palatine village, IL",42.1103,-88.03424,GeoNames 4905211,10.7,0,place
+1770122,Skokie,IL,Illinois,America/Chicago,USC00111497,"Skokie village, IL",42.03336,-87.73339,GeoNames 4911600,12.6,0,place
+5537825,Janesville,WI,Wisconsin,America/Chicago,USC00470045,"Janesville city, WI",42.68279,-89.01872,GeoNames 5257754,6.3,0,place
+2423975,Dundalk,MD,Maryland,America/New_York,USW00093784,"Dundalk CDP, MD",39.25066,-76.52052,GeoNames 4353765,8.3,1,place
+2537875,Malden,MA,Massachusetts,America/New_York,USW00014739,"Malden city, MA",42.4251,-71.06616,GeoNames 4942939,8.5,0,place
+4863572,Rowlett,TX,Texas,America/Chicago,USC00415094,"Rowlett city, TX",32.9029,-96.56388,GeoNames 4724194,16.4,0,place
+3944856,Lorain,OH,Ohio,America/New_York,USW00004849,"Lorain city, OH",41.45282,-82.18237,GeoNames 5161262,11.9,0,place
+0611964,Castro Valley,CA,California,America/Los_Angeles,USW00093228,"Castro Valley CDP, CA",37.6941,-122.08635,GeoNames 5334928,5.1,1,place
+2239475,Kenner,LA,Louisiana,America/Chicago,USW00012916,"Kenner city, LA",29.99409,-90.24174,GeoNames 4329753,0.9,0,place
+2572600,Waltham,MA,Massachusetts,America/New_York,USW00014702,"Waltham city, MA",42.37649,-71.23561,GeoNames 4954380,11.3,0,place
+1851876,Muncie,IN,Indiana,America/Indiana/Indianapolis,USW00094895,"Muncie city, IN",40.19338,-85.38636,GeoNames 4924006,4.6,0,place
+0644574,Lynwood,CA,California,America/Los_Angeles,USW00003167,"Lynwood city, CA",33.93029,-118.21146,GeoNames 5369367,11.4,0,place
+0550450,North Little Rock,AR,Arkansas,America/Chicago,USW00013963,"North Little Rock city, AR",34.76954,-92.26709,GeoNames 4124112,5.4,0,place
+3103950,Bellevue,NE,Nebraska,America/Chicago,USC00258088,"Bellevue city, NE",41.13667,-95.89084,GeoNames 5063805,12.8,0,place
+5166672,Reston,VA,Virginia,America/New_York,USC00448737,"Reston CDP, VA",38.96872,-77.3411,GeoNames 4781530,9.6,1,place
+0673262,South San Francisco,CA,California,America/Los_Angeles,USW00023234,"South San Francisco city, CA",37.65466,-122.40775,GeoNames 5397765,5.4,0,place
+0639248,Laguna Niguel,CA,California,America/Los_Angeles,USC00044647,"Laguna Niguel city, CA",33.52253,-117.70755,GeoNames 5364329,7.3,0,place
+1263650,Sanford,FL,Florida,America/New_York,USC00087982,"Sanford city, FL",28.80055,-81.27312,GeoNames 4172086,1.6,0,place
+2713114,Coon Rapids,MN,Minnesota,America/Chicago,USC00210190,"Coon Rapids city, MN",45.11997,-93.28773,GeoNames 5022025,14.8,0,place
+2509210,Brookline,MA,Massachusetts,America/New_York,USC00193890,"Brookline CDP, MA",42.33176,-71.12116,GeoNames 4931482,3.2,1,place
+4733280,Hendersonville,TN,Tennessee,America/Chicago,USC00406803,"Hendersonville city, TN",36.30477,-86.62,GeoNames 4628735,3.5,0,place
+2718116,Eden Prairie,MN,Minnesota,America/Chicago,USW00094963,"Eden Prairie city, MN",44.85469,-93.47079,GeoNames 5025219,2.5,0,place
+2208920,Bossier City,LA,Louisiana,America/Chicago,USW00053905,"Bossier City city, LA",32.51599,-93.73212,GeoNames 4317639,3.2,0,place
+5358235,Richland,WA,Washington,America/Los_Angeles,USC00457015,"Richland city, WA",46.28569,-119.28446,GeoNames 5808276,3.3,0,place
+1916860,Council Bluffs,IA,Iowa,America/Chicago,USW00014942,"Council Bluffs city, IA",41.26194,-95.86083,GeoNames 4852832,6.3,0,place
+1349756,Marietta,GA,Georgia,America/New_York,USC00095404,"Marietta city, GA",33.9526,-84.54993,GeoNames 4207783,11.3,0,place
+2665440,Pontiac,MI,Michigan,America/Detroit,USC00206658,"Pontiac city, MI",42.63892,-83.29105,GeoNames 5006166,2.9,0,place
+2679000,Taylor,MI,Michigan,America/Detroit,USW00094847,"Taylor city, MI",42.24087,-83.26965,GeoNames 5011908,5.1,0,place
+0639290,La Habra,CA,California,America/Los_Angeles,USW00003166,"La Habra city, CA",33.93196,-117.94617,GeoNames 5363922,7.3,0,place
+0686328,Woodland,CA,California,America/Los_Angeles,USC00049781,"Woodland city, CA",38.67852,-121.7733,GeoNames 5410430,1.9,0,place
+0857630,Parker,CO,Colorado,America/Denver,USW00093067,"Parker town, CO",39.5186,-104.76136,GeoNames 5434006,9.5,0,place
+0669112,Santa Cruz,CA,California,America/Los_Angeles,USC00047916,"Santa Cruz city, CA",36.97412,-122.0308,GeoNames 5393052,3.2,0,place
+3711800,Chapel Hill,NC,North Carolina,America/New_York,USW00093785,"Chapel Hill town, NC",35.9132,-79.05584,GeoNames 4460162,2.4,0,place
+0622678,Encinitas,CA,California,America/Los_Angeles,USW00003177,"Encinitas city, CA",33.03699,-117.29198,GeoNames 5346646,10.2,0,place
+0908420,Bristol,CT,Connecticut,America/New_York,USC00060973,"Bristol city, CT",41.67176,-72.94927,GeoNames 5282835,13.7,0,place
+5363960,Shoreline,WA,Washington,America/Los_Angeles,USW00094290,"Shoreline city, WA",47.75565,-122.34152,GeoNames 5810301,10.0,0,place
+0648816,Montebello,CA,California,America/Los_Angeles,USC00047785,"Montebello city, CA",34.00946,-118.10535,GeoNames 5374322,8.3,0,place
+1254075,Palm Beach Gardens,FL,Florida,America/New_York,USC00086764,"Palm Beach Gardens city, FL",26.82339,-80.13865,GeoNames 4167519,1.1,0,place
+0640004,La Mesa,CA,California,America/Los_Angeles,USC00042706,"La Mesa city, CA",32.76783,-117.02308,GeoNames 5363990,9.6,0,place
+0624477,Florence-Graham,CA,California,America/Los_Angeles,USW00093134,"Florence-Graham CDP, CA",33.96772,-118.24438,GeoNames 7261268,9.3,1,place
+3681677,White Plains,NY,New York,America/New_York,USW00094745,"White Plains city, NY",41.03399,-73.76291,GeoNames 5144336,5.9,0,place
+0946450,Meriden,CT,Connecticut,America/New_York,USW00054788,"Meriden city, CT",41.53815,-72.80704,GeoNames 4838524,3.6,0,place
+0668364,San Rafael,CA,California,America/Los_Angeles,USC00047880,"San Rafael city, CA",37.97353,-122.53109,GeoNames 5392567,2.8,0,place
+2569170,Taunton,MA,Massachusetts,America/New_York,USC00198367,"Taunton city, MA",41.9001,-71.08977,GeoNames 4952629,2.0,0,place
+4824768,Euless,TX,Texas,America/Chicago,USW00003927,"Euless city, TX",32.83707,-97.08195,GeoNames 4689550,9.0,0,place
+1249450,North Miami,FL,Florida,America/New_York,USC00086315,"North Miami city, FL",25.89009,-80.18671,GeoNames 4166232,7.3,0,place
+4880356,Wylie,TX,Texas,America/Chicago,USC00415094,"Wylie city, TX",33.01512,-96.53888,GeoNames 4743275,5.4,0,place
+3032800,Great Falls,MT,Montana,America/Denver,USC00243749,"Great Falls city, MT",47.50024,-111.30081,GeoNames 5655240,2.1,0,place
+0145784,Madison,AL,Alabama,America/Chicago,USW00003856,"Madison city, AL",34.69926,-86.74833,GeoNames 4074267,7.1,0,place
+2556585,Revere,MA,Massachusetts,America/New_York,USW00014739,"Revere city, MA",42.40843,-71.01199,GeoNames 4832294,5.3,0,place
+4115800,Corvallis,OR,Oregon,America/Los_Angeles,USC00351862,"Corvallis city, OR",44.56457,-123.26204,GeoNames 5720727,9.6,0,place
+0631960,Hanford,CA,California,America/Los_Angeles,USC00043747,"Hanford city, CA",36.32745,-119.64568,GeoNames 5355180,1.5,0,place
+5585300,West Allis,WI,Wisconsin,America/Chicago,USC00479046,"West Allis city, WI",43.01668,-88.00703,GeoNames 5278420,0.4,0,place
+0628168,Gardena,CA,California,America/Los_Angeles,USW00003167,"Gardena city, CA",33.88835,-118.30896,GeoNames 5351549,4.5,0,place
+2539835,Medford,MA,Massachusetts,America/New_York,USW00014739,"Medford city, MA",42.41843,-71.10616,GeoNames 4943629,10.1,0,place
+0670224,Santee,CA,California,America/Los_Angeles,USC00042706,"Santee city, CA",32.83838,-116.97392,GeoNames 5393429,6.0,0,place
+0656784,Petaluma,CA,California,America/Los_Angeles,USC00046826,"Petaluma city, CA",38.23242,-122.63665,GeoNames 5382232,3.8,0,place
+1243125,Margate,FL,Florida,America/New_York,USW00012885,"Margate city, FL",26.24453,-80.20644,GeoNames 4163407,6.4,0,place
+1922395,Dubuque,IA,Iowa,America/Chicago,USC00132364,"Dubuque city, IA",42.50056,-90.66457,GeoNames 4854529,4.6,0,place
+1719642,Des Plaines,IL,Illinois,America/Chicago,USW00094846,"Des Plaines city, IL",42.03336,-87.8834,GeoNames 4889772,5.9,0,place
+0648914,Monterey Park,CA,California,America/Los_Angeles,USC00047785,"Monterey Park city, CA",34.06251,-118.12285,GeoNames 5374406,3.2,0,place
+1840392,Kokomo,IN,Indiana,America/Indiana/Indianapolis,USC00124662,"Kokomo city, IN",40.48643,-86.1336,GeoNames 4922388,4.7,0,place
+2965126,St. Peters,MO,Missouri,America/Chicago,USC00237475,"St. Peters city, MO",38.80033,-90.62651,GeoNames 4407237,4.8,0,place
+0650398,National City,CA,California,America/Los_Angeles,USC00041758,"National City city, CA",32.67811,-117.0992,GeoNames 5376200,4.4,0,place
+5613150,Casper,WY,Wyoming,America/Denver,USC00481569,"Casper city, WY",42.86663,-106.31308,GeoNames 5820705,1.8,0,place
+3633139,Hempstead,NY,New York,America/New_York,USC00305377,"Hempstead village, NY",40.70621,-73.61874,GeoNames 5120478,3.0,0,place
+2478425,Towson,MD,Maryland,America/New_York,USW00093784,"Towson CDP, MD",39.4015,-76.60191,GeoNames 4371582,13.4,1,place
+3432250,Hoboken,NJ,New Jersey,America/New_York,USW00094728,"Hoboken city, NJ",40.74399,-74.03236,GeoNames 5099133,6.6,0,place
+2578972,Weymouth Town,MA,Massachusetts,America/New_York,USC00193624,"Weymouth Town city, MA",42.197827,-70.946638,Census,4.3,0,place
+1875428,Terre Haute,IN,Indiana,America/Indiana/Indianapolis,USC00128723,"Terre Haute city, IN",39.4667,-87.41391,GeoNames 4265737,0.7,0,place
+2039350,Lenexa,KS,Kansas,America/Chicago,USC00145972,"Lenexa city, KS",38.95362,-94.73357,GeoNames 4274356,7.7,0,place
+3209700,Carson City,NV,Nevada,America/Los_Angeles,USC00261485,"Carson City, NV",39.1638,-119.7674,GeoNames 5501344,4.3,0,place
+0505320,Bentonville,AR,Arkansas,America/Chicago,USC00030586,"Bentonville city, AR",36.37285,-94.20882,GeoNames 4101260,5.7,0,place
+1201700,Apopka,FL,Florida,America/New_York,USC00087228,"Apopka city, FL",28.67617,-81.51186,GeoNames 4146166,13.9,0,place
+3974118,Springfield,OH,Ohio,America/New_York,USC00337935,"Springfield city, OH",39.92423,-83.80882,GeoNames 4525353,5.5,0,place
+2408775,Bowie,MD,Maryland,America/New_York,USC00189070,"Bowie city, MD",38.94278,-76.73028,GeoNames 4349159,10.6,0,place
+3735200,Kannapolis,NC,North Carolina,America/New_York,USC00311975,"Kannapolis city, NC",35.48736,-80.62173,GeoNames 4474040,9.2,0,place
+1310944,Brookhaven,GA,Georgia,America/New_York,USW00053863,"Brookhaven city, GA",33.85844,-84.3402,GeoNames 4184530,4.0,0,place
+5336745,Lacey,WA,Washington,America/Los_Angeles,USW00024227,"Lacey city, WA",47.03426,-122.82319,GeoNames 5800112,9.1,0,place
+4241216,Lancaster,PA,Pennsylvania,America/New_York,USC00364763,"Lancaster city, PA",40.03788,-76.30551,GeoNames 5197079,3.0,0,place
+1664090,Pocatello,ID,Idaho,America/Boise,USC00107210,"Pocatello city, ID",42.8713,-112.44553,GeoNames 5604045,0.4,0,place
+0120104,Decatur,AL,Alabama,America/Chicago,USC00012209,"Decatur city, AL",34.60593,-86.98334,GeoNames 4058553,5.6,0,place
+3940040,Kettering,OH,Ohio,America/New_York,USC00332067,"Kettering city, OH",39.6895,-84.16883,GeoNames 4515843,8.4,0,place
+1207950,Bradenton,FL,Florida,America/New_York,USC00080945,"Bradenton city, FL",27.49893,-82.57482,GeoNames 4148708,9.3,0,place
+1264175,Sarasota,FL,Florida,America/New_York,USW00012871,"Sarasota city, FL",27.33643,-82.53065,GeoNames 4172131,7.7,0,place
+4703440,Bartlett,TN,Tennessee,America/Chicago,USC00405956,"Bartlett city, TN",35.20453,-89.87398,GeoNames 4604183,10.5,0,place
+1754820,Oak Lawn,IL,Illinois,America/Chicago,USC00111577,"Oak Lawn village, IL",41.71087,-87.75811,GeoNames 4904365,3.3,0,place
+4101000,Albany,OR,Oregon,America/Los_Angeles,USC00351862,"Albany city, OR",44.63651,-123.10593,GeoNames 5710756,6.7,0,place
+0633588,Highland,CA,California,America/Los_Angeles,USC00047306,"Highland city, CA",34.12834,-117.20865,GeoNames 5356868,10.2,0,place
+1371492,Smyrna,GA,Georgia,America/New_York,USC00095404,"Smyrna city, GA",33.88399,-84.51438,GeoNames 4223379,6.8,0,place
+3451210,New Brunswick,NJ,New Jersey,America/New_York,USC00286055,"New Brunswick city, NJ",40.48622,-74.45182,GeoNames 5101717,2.9,0,place
+4739560,Kingsport,TN,Tennessee,America/New_York,USC00404858,"Kingsport city, TN",36.54843,-82.56182,GeoNames 4634662,4.5,0,place
+0625380,Fountain Valley,CA,California,America/Los_Angeles,USW00093184,"Fountain Valley city, CA",33.70918,-117.95367,GeoNames 5350207,8.7,0,place
+2869280,Southaven,MS,Mississippi,America/Chicago,USW00013893,"Southaven city, MS",34.98898,-90.01259,GeoNames 4446675,7.9,0,place
+4820092,DeSoto,TX,Texas,America/Chicago,USW00003971,"DeSoto city, TX",32.58986,-96.85695,GeoNames 4685524,10.2,0,place
+3008950,Bozeman,MT,Montana,America/Denver,USC00241044,"Bozeman city, MT",45.67965,-111.03856,GeoNames 5641727,2.0,0,place
+4173650,Tigard,OR,Oregon,America/Los_Angeles,USC00355945,"Tigard city, OR",45.43123,-122.77149,GeoNames 5756758,9.1,0,place
+5351300,Olympia,WA,Washington,America/Los_Angeles,USW00024227,"Olympia city, WA",47.04491,-122.90169,GeoNames 5805687,8.0,0,place
+4770580,Spring Hill,TN,Tennessee,America/Chicago,USC00408953,"Spring Hill city, TN",35.75118,-86.93,GeoNames 4659446,1.4,0,place
+2701900,Apple Valley,MN,Minnesota,America/Chicago,USC00217107,"Apple Valley city, MN",44.73191,-93.21772,GeoNames 5016494,9.6,0,place
+0673430,South Whittier,CA,California,America/Los_Angeles,USW00003166,"South Whittier CDP, CA",33.95015,-118.03917,GeoNames 5397841,10.3,1,place
+1705573,Berwyn,IL,Illinois,America/Chicago,USW00014819,"Berwyn city, IL",41.85059,-87.79367,GeoNames 4884597,8.0,0,place
+1751089,Mount Prospect,IL,Illinois,America/Chicago,USW00004838,"Mount Prospect village, IL",42.06642,-87.93729,GeoNames 4903024,6.6,0,place
+1801468,Anderson,IN,Indiana,America/Indiana/Indianapolis,USC00120177,"Anderson city, IN",40.10532,-85.68025,GeoNames 4917592,3.2,0,place
+0982800,West Haven,CT,Connecticut,America/New_York,USW00014758,"West Haven city, CT",41.27065,-72.94705,GeoNames 4845419,5.1,0,place
+3459190,Plainfield,NJ,New Jersey,America/New_York,USC00287079,"Plainfield city, NJ",40.63371,-74.40737,GeoNames 5102720,3.4,0,place
+0602462,Arcadia,CA,California,America/Los_Angeles,USC00047785,"Arcadia city, CA",34.13973,-118.03534,GeoNames 5324477,8.6,0,place
+0684816,West Sacramento,CA,California,America/Los_Angeles,USW00023232,"West Sacramento city, CA",38.58046,-121.53023,GeoNames 5408211,8.7,0,place
+4945860,Logan,UT,Utah,America/Denver,USC00425182,"Logan city, UT",41.73549,-111.83439,GeoNames 5777544,1.8,0,place
+2552490,Peabody,MA,Massachusetts,America/New_York,USW00054733,"Peabody city, MA",42.52787,-70.92866,GeoNames 4946863,6.3,0,place
+0687042,Yucaipa,CA,California,America/Los_Angeles,USC00047306,"Yucaipa city, CA",34.03363,-117.04309,GeoNames 5411046,14.0,0,place
+2642820,Kentwood,MI,Michigan,America/Detroit,USC00206013,"Kentwood city, MI",42.86947,-85.64475,GeoNames 4998018,8.6,0,place
+0631596,Hacienda Heights,CA,California,America/Los_Angeles,USW00003166,"Hacienda Heights CDP, CA",33.99307,-117.96868,GeoNames 5354819,13.5,1,place
+2044250,Manhattan,KS,Kansas,America/Chicago,USC00144972,"Manhattan city, KS",39.18361,-96.57167,GeoNames 4274994,1.7,0,place
+1682810,Twin Falls,ID,Idaho,America/Boise,USC00109293,"Twin Falls city, ID",42.56297,-114.46087,GeoNames 5610810,2.0,0,place
+1255925,Pensacola,FL,Florida,America/Chicago,USW00013899,"Pensacola city, FL",30.42131,-87.21691,GeoNames 4168228,6.9,0,place
+1753234,Normal,IL,Illinois,America/Chicago,USC00116200,"Normal town, IL",40.5142,-88.99063,GeoNames 4903780,5.2,0,place
+1781048,Wheaton,IL,Illinois,America/Chicago,USC00115097,"Wheaton city, IL",41.86614,-88.10701,GeoNames 4916288,6.6,0,place
+4828068,Galveston,TX,Texas,America/Chicago,USW00012923,"Galveston city, TX",29.30135,-94.7977,GeoNames 4692883,6.7,0,place
+0619192,Diamond Bar,CA,California,America/Los_Angeles,USC00047050,"Diamond Bar city, CA",34.02862,-117.81034,GeoNames 5342992,7.2,0,place
+1754885,Oak Park,IL,Illinois,America/Chicago,USW00014819,"Oak Park village, IL",41.88503,-87.7845,GeoNames 4904381,11.3,0,place
+2402825,Aspen Hill,MD,Maryland,America/New_York,USC00187705,"Aspen Hill CDP, MD",39.07955,-77.07303,GeoNames 4347553,6.9,1,place
+2718188,Edina,MN,Minnesota,America/Chicago,USW00014922,"Edina city, MN",44.88969,-93.34995,GeoNames 5025264,9.6,0,place
+0636056,Huntington Park,CA,California,America/Los_Angeles,USW00093134,"Huntington Park city, CA",33.98168,-118.22507,GeoNames 5358736,7.8,0,place
+2743252,Minnetonka,MN,Minnesota,America/Chicago,USC00215838,"Minnetonka city, MN",44.9133,-93.50329,GeoNames 5037784,14.5,0,place
+3925256,Elyria,OH,Ohio,America/New_York,USC00332599,"Elyria city, OH",41.36838,-82.10765,GeoNames 5153207,4.6,0,place
+2483775,Wheaton,MD,Maryland,America/New_York,USC00187705,"Wheaton CDP, MD",39.03983,-77.05526,GeoNames 4373349,10.5,1,place
+4811428,Burleson,TX,Texas,America/Chicago,USC00411246,"Burleson city, TX",32.54208,-97.32085,GeoNames 4677551,4.5,0,place
+3119595,Grand Island,NE,Nebraska,America/Chicago,USW00014935,"Grand Island city, NE",40.92501,-98.34201,GeoNames 5069297,4.7,0,place
+0657526,Placentia,CA,California,America/Los_Angeles,USC00040192,"Placentia city, CA",33.87224,-117.87034,GeoNames 5383527,2.7,0,place
+2937592,Joplin,MO,Missouri,America/Chicago,USW00013987,"Joplin city, MO",37.08423,-94.51328,GeoNames 4392768,7.0,0,place
+0652582,Novato,CA,California,America/Los_Angeles,USC00047880,"Novato city, CA",38.10742,-122.5697,GeoNames 5378044,12.5,0,place
+2605920,Battle Creek,MI,Michigan,America/Detroit,USW00014815,"Battle Creek city, MI",42.3173,-85.17816,GeoNames 4985153,6.1,0,place
+0655618,Paramount,CA,California,America/Los_Angeles,USW00023129,"Paramount city, CA",33.88946,-118.15979,GeoNames 5381110,8.7,0,place
+0655184,Palm Desert,CA,California,America/Los_Angeles,USC00044259,"Palm Desert city, CA",33.72255,-116.37697,GeoNames 5380626,15.0,0,place
+1814734,Columbus,IN,Indiana,America/Indiana/Indianapolis,USC00121747,"Columbus city, IN",39.20144,-85.92138,GeoNames 4256038,3.9,0,place
+2924778,Florissant,MO,Missouri,America/Chicago,USW00013994,"Florissant city, MO",38.78922,-90.32261,GeoNames 4386802,6.0,0,place
+1324768,Dunwoody,GA,Georgia,America/New_York,USW00053863,"Dunwoody city, GA",33.94621,-84.33465,GeoNames 4192375,8.5,0,place
+0683668,Watsonville,CA,California,America/Los_Angeles,USC00049473,"Watsonville city, CA",36.91023,-121.75689,GeoNames 5407529,2.5,0,place
+4570270,Summerville,SC,South Carolina,America/New_York,USC00388426,"Summerville town, SC",33.0185,-80.17565,GeoNames 4597919,5.7,0,place
+4716420,Collierville,TN,Tennessee,America/Chicago,USC00401950,"Collierville town, TN",35.04204,-89.66453,GeoNames 4614748,4.0,0,place
+5135624,Harrisonburg,VA,Virginia,America/New_York,USC00442208,"Harrisonburg city, VA",38.44957,-78.86892,GeoNames 4763231,5.8,0,place
+1735411,Hoffman Estates,IL,Illinois,America/Chicago,USC00118324,"Hoffman Estates village, IL",42.04281,-88.0798,GeoNames 4896075,8.4,0,place
+4862828,Rockwall,TX,Texas,America/Chicago,USC00415094,"Rockwall city, TX",32.93123,-96.45971,GeoNames 4723406,11.8,0,place
+4830644,Grapevine,TX,Texas,America/Chicago,USC00413691,"Grapevine city, TX",32.93429,-97.07807,GeoNames 4694568,2.8,0,place
+0600947,Aliso Viejo,CA,California,America/Los_Angeles,USC00044647,"Aliso Viejo city, CA",33.56504,-117.72712,GeoNames 5323163,5.5,0,place
+3675484,Troy,NY,New York,America/New_York,USC00308600,"Troy city, NY",42.72841,-73.69179,GeoNames 5141502,2.6,0,place
+0630014,Glendora,CA,California,America/Los_Angeles,USC00047050,"Glendora city, CA",34.13612,-117.86534,GeoNames 5352439,11.0,0,place
+4242928,Levittown,PA,Pennsylvania,America/New_York,USC00366194,"Levittown CDP, PA",40.15511,-74.82877,GeoNames 5197796,10.6,1,place
+3919778,Cuyahoga Falls,OH,Ohio,America/New_York,USC00338062,"Cuyahoga Falls city, OH",41.13394,-81.48456,GeoNames 5151613,3.0,0,place
+4023950,Enid,OK,Oklahoma,America/Chicago,USC00342912,"Enid city, OK",36.39559,-97.87839,GeoNames 4535961,2.7,0,place
+4232800,Harrisburg,PA,Pennsylvania,America/New_York,USC00363698,"Harrisburg city, PA",40.2737,-76.88442,GeoNames 5192726,1.5,0,place
+1720591,Downers Grove,IL,Illinois,America/Chicago,USC00115097,"Downers Grove village, IL",41.80892,-88.01117,GeoNames 4890119,5.1,0,place
+2521990,Everett,MA,Massachusetts,America/New_York,USW00014739,"Everett city, MA",42.40843,-71.05366,GeoNames 4936008,6.4,0,place
+0662896,Rosemead,CA,California,America/Los_Angeles,USC00047785,"Rosemead city, CA",34.08057,-118.07285,GeoNames 5388867,2.6,0,place
+3941664,Lakewood,OH,Ohio,America/New_York,USW00014820,"Lakewood city, OH",41.48199,-81.79819,GeoNames 5160315,9.2,0,place
+0616742,Covina,CA,California,America/Los_Angeles,USC00047050,"Covina city, CA",34.09001,-117.89034,GeoNames 5340175,11.5,0,place
+1214250,Coral Gables,FL,Florida,America/New_York,USW00012859,"Coral Gables city, FL",25.72149,-80.26838,GeoNames 4151871,1.6,0,place
+5572975,Sheboygan,WI,Wisconsin,America/Chicago,USC00477725,"Sheboygan city, WI",43.75083,-87.71453,GeoNames 5272893,0.2,0,place
+5307380,Bothell,WA,Washington,America/Los_Angeles,USW00094290,"Bothell city, WA",47.76232,-122.2054,GeoNames 5787829,9.1,0,place
+2757220,St. Louis Park,MN,Minnesota,America/Chicago,USC00215838,"St. Louis Park city, MN",44.9483,-93.34801,GeoNames 5045021,7.3,0,place
+1842426,Lawrence,IN,Indiana,America/Indiana/Indianapolis,USC00121326,"Lawrence city, IN",39.83865,-86.02526,GeoNames 4260210,5.1,0,place
+0617750,Cypress,CA,California,America/Los_Angeles,USW00003166,"Cypress city, CA",33.81696,-118.03729,GeoNames 5341256,8.1,0,place
+1271900,Titusville,FL,Florida,America/New_York,USC00088942,"Titusville city, FL",28.61222,-80.80755,GeoNames 4175437,1.6,0,place
+3922694,Dublin,OH,Ohio,America/New_York,USW00004804,"Dublin city, OH",40.09923,-83.11408,GeoNames 5152333,3.9,0,place
+4070300,Stillwater,OK,Oklahoma,America/Chicago,USW00053926,"Stillwater city, OK",36.11561,-97.05837,GeoNames 4552215,3.0,0,place
+2665560,Portage,MI,Michigan,America/Detroit,USW00094815,"Portage city, MI",42.20115,-85.58,GeoNames 5006250,4.4,0,place
+5144984,Leesburg,VA,Virginia,America/New_York,USC00444909,"Leesburg town, VA",39.11566,-77.5636,GeoNames 4769125,12.9,0,place
+4807132,Bedford,TX,Texas,America/Chicago,USC00410337,"Bedford city, TX",32.84402,-97.14307,GeoNames 4673094,11.6,0,place
+1224300,Fort Pierce,FL,Florida,America/New_York,USC00083207,"Fort Pierce city, FL",27.44671,-80.32561,GeoNames 4156018,2.5,0,place
+1251075,Ocoee,FL,Florida,America/New_York,USC00086634,"Ocoee city, FL",28.56917,-81.54396,GeoNames 4166776,6.8,0,place
+0603386,Azusa,CA,California,America/Los_Angeles,USC00047050,"Azusa city, CA",34.13362,-117.90756,GeoNames 5325423,14.3,0,place
+4813492,Cedar Hill,TX,Texas,America/Chicago,USC00414597,"Cedar Hill city, TX",32.58847,-96.95612,GeoNames 4679803,6.1,0,place
+2806220,Biloxi,MS,Mississippi,America/Chicago,USC00220792,"Biloxi city, MS",30.39603,-88.88531,GeoNames 4418478,11.1,0,place
+4715400,Cleveland,TN,Tennessee,America/New_York,USC00401808,"Cleveland city, TN",35.15952,-84.87661,GeoNames 4614088,10.2,0,place
+0658520,Poway,CA,California,America/Los_Angeles,USC00047248,"Poway city, CA",32.96282,-117.03586,GeoNames 5384690,7.8,0,place
+2831020,Hattiesburg,MS,Mississippi,America/Chicago,USC00223887,"Hattiesburg city, MS",31.32712,-89.29034,GeoNames 4429295,9.3,0,place
+5584675,Wauwatosa,WI,Wisconsin,America/Chicago,USC00475474,"Wauwatosa city, WI",43.04946,-88.00759,GeoNames 5278159,3.1,0,place
+0668154,San Luis Obispo,CA,California,America/Los_Angeles,USW00093206,"San Luis Obispo city, CA",35.28275,-120.65962,GeoNames 5392323,5.3,0,place
+4967825,Saratoga Springs,UT,Utah,America/Denver,USC00428973,"Saratoga Springs city, UT",40.34912,-111.90466,GeoNames 5781087,1.4,0,place
+0451600,Oro Valley,AZ,Arizona,America/Phoenix,USC00021357,"Oro Valley town, AZ",32.39091,-110.96649,GeoNames 5307540,4.5,0,place
+4529815,Goose Creek,SC,South Carolina,America/New_York,USW00013880,"Goose Creek city, SC",32.98101,-80.03259,GeoNames 4580098,9.2,0,place
+3651055,Niagara Falls,NY,New York,America/New_York,USC00305840,"Niagara Falls city, NY",43.0945,-79.05671,GeoNames 5128723,7.0,0,place
+0947290,Middletown,CT,Connecticut,America/New_York,USW00054788,"Middletown city, CT",41.56232,-72.65065,GeoNames 4838633,15.9,0,place
+1278250,Winter Garden,FL,Florida,America/New_York,USC00086634,"Winter Garden city, FL",28.56528,-81.58618,GeoNames 4178550,7.4,0,place
+3853380,Minot,ND,North Dakota,America/Chicago,USW00024013,"Minot city, ND",48.23251,-101.29627,GeoNames 5690532,3.1,0,place
+3947138,Mansfield,OH,Ohio,America/New_York,USW00014891,"Mansfield city, OH",40.75839,-82.51545,GeoNames 5161723,6.9,0,place
+3564930,Roswell,NM,New Mexico,America/Denver,USC00297605,"Roswell city, NM",33.39437,-104.52491,GeoNames 5488441,2.2,0,place
+0608100,Brea,CA,California,America/Los_Angeles,USC00040192,"Brea city, CA",33.91668,-117.90006,GeoNames 5330582,7.9,0,place
+0457380,Prescott,AZ,Arizona,America/Phoenix,USC00026796,"Prescott city, AZ",34.54002,-112.4685,GeoNames 5309842,4.8,0,place
+0640032,La Mirada,CA,California,America/Los_Angeles,USW00003166,"La Mirada city, CA",33.91724,-118.01201,GeoNames 5364007,5.9,0,place
+3949056,Mentor,OH,Ohio,America/New_York,USC00336389,"Mentor city, OH",41.66616,-81.33955,GeoNames 5162645,10.3,0,place
+3606607,Binghamton,NY,New York,America/New_York,USW00004725,"Binghamton city, NY",42.09869,-75.91797,GeoNames 5109177,12.5,0,place
+2854040,Olive Branch,MS,Mississippi,America/Chicago,USC00226527,"Olive Branch city, MS",34.96176,-89.82953,GeoNames 4439869,0.9,0,place
+2251410,Monroe,LA,Louisiana,America/Chicago,USW00013942,"Monroe city, LA",32.50931,-92.1193,GeoNames 4333669,7.4,0,place
+1212925,Clermont,FL,Florida,America/New_York,USC00081641,"Clermont city, FL",28.54944,-81.77285,GeoNames 4151352,11.5,0,place
+1979950,Urbandale,IA,Iowa,America/Chicago,USC00132209,"Urbandale city, IA",41.62666,-93.71217,GeoNames 4879890,12.3,0,place
+4867496,Sherman,TX,Texas,America/Chicago,USC00418274,"Sherman city, TX",33.63566,-96.60888,GeoNames 4728328,8.1,0,place
+2501640,Arlington,MA,Massachusetts,America/New_York,USW00014702,"Arlington CDP, MA",42.41537,-71.15644,GeoNames 4929180,12.5,1,place
+3525800,Farmington,NM,New Mexico,America/Denver,USW00023090,"Farmington city, NM",36.72806,-108.21869,GeoNames 5467328,2.0,0,place
+2062700,Salina,KS,Kansas,America/Chicago,USW00003919,"Salina city, KS",38.84028,-97.61142,GeoNames 4278890,5.6,0,place
+1200950,Altamonte Springs,FL,Florida,America/New_York,USW00012841,"Altamonte Springs city, FL",28.66111,-81.36562,GeoNames 4145941,13.3,0,place
+3428680,Hackensack,NJ,New Jersey,America/New_York,USW00094741,"Hackensack city, NJ",40.88593,-74.04347,GeoNames 5098706,4.3,0,place
+5103320,Ashburn,VA,Virginia,America/New_York,USC00448084,"Ashburn CDP, VA",39.04372,-77.48749,GeoNames 4744870,7.5,1,place
+2759350,Shakopee,MN,Minnesota,America/Chicago,USW00094963,"Shakopee city, MN",44.79802,-93.5269,GeoNames 5046997,5.8,0,place
+4838632,Keller,TX,Texas,America/Chicago,USW00053909,"Keller city, TX",32.93457,-97.25168,GeoNames 4702828,7.5,0,place
+0663218,Rowland Heights,CA,California,America/Los_Angeles,USC00040192,"Rowland Heights CDP, CA",33.97612,-117.90534,GeoNames 5389126,13.7,1,place
+5439460,Huntington,WV,West Virginia,America/New_York,USC00464397,"Huntington city, WV",38.41925,-82.44515,GeoNames 4809537,7.4,0,place
+4831928,Haltom City,TX,Texas,America/Chicago,USC00413285,"Haltom City city, TX",32.79957,-97.26918,GeoNames 4695912,4.7,0,place
+2624120,East Lansing,MI,Michigan,America/Detroit,USC00202395,"East Lansing city, MI",42.73698,-84.48387,GeoNames 4991640,7.0,0,place
+2739878,Mankato,MN,Minnesota,America/Chicago,USC00215073,"Mankato city, MN",44.15906,-94.00915,GeoNames 5036420,1.1,0,place
+5107784,Blacksburg,VA,Virginia,America/New_York,USC00440766,"Blacksburg town, VA",37.22957,-80.41394,GeoNames 4747845,2.9,0,place
+4716540,Columbia,TN,Tennessee,America/Chicago,USC00401957,"Columbia city, TN",35.61507,-87.03528,GeoNames 4614867,5.3,0,place
+5114968,Charlottesville,VA,Virginia,America/New_York,USC00441593,"Charlottesville city, VA",38.02931,-78.47668,GeoNames 4752031,4.0,0,place
+4876816,Waxahachie,TX,Texas,America/Chicago,USC00419522,"Waxahachie city, TX",32.38653,-96.84833,GeoNames 4740328,4.7,0,place
+3732260,Holly Springs,NC,North Carolina,America/New_York,USC00316122,"Holly Springs town, NC",35.65127,-78.83362,GeoNames 4471641,8.1,0,place
+1882862,West Lafayette,IN,Indiana,America/Indiana/Indianapolis,USW00014835,"West Lafayette city, IN",40.42587,-86.90807,GeoNames 4928096,2.9,0,place
+0466820,Sierra Vista,AZ,Arizona,America/Phoenix,USC00027880,"Sierra Vista city, AZ",31.55454,-110.30369,GeoNames 5314328,2.9,0,place
+0655254,Palm Springs,CA,California,America/Los_Angeles,USC00046635,"Palm Springs city, CA",33.8303,-116.54529,GeoNames 5380668,3.3,0,place
+2743864,Moorhead,MN,Minnesota,America/Chicago,USC00215586,"Moorhead city, MN",46.87386,-96.76951,GeoNames 5038108,2.2,0,place
+1331908,Gainesville,GA,Georgia,America/New_York,USW00053838,"Gainesville city, GA",34.29788,-83.82407,GeoNames 4196586,2.9,0,place
+4907690,Bountiful,UT,Utah,America/Denver,USC00420819,"Bountiful city, UT",40.88939,-111.88077,GeoNames 5771826,2.6,0,place
+2458300,Odenton,MD,Maryland,America/New_York,USW00093721,"Odenton CDP, MD",39.084,-76.70025,GeoNames 4364362,9.3,1,place
+4971290,Spanish Fork,UT,Utah,America/Denver,USC00428119,"Spanish Fork city, UT",40.11496,-111.65492,GeoNames 5781860,5.8,0,place
+4287048,York,PA,Pennsylvania,America/New_York,USC00369933,"York city, PA",39.9626,-76.72774,GeoNames 4562407,5.4,0,place
+5307695,Bremerton,WA,Washington,America/Los_Angeles,USC00450872,"Bremerton city, WA",47.56732,-122.63264,GeoNames 5788054,3.8,0,place
+2559105,Salem,MA,Massachusetts,America/New_York,USC00194502,"Salem city, MA",42.51977,-70.89552,GeoNames 4950065,3.3,0,place
+0845255,Littleton,CO,Colorado,America/Denver,USC00055402,"Littleton city, CO",39.61332,-105.01665,GeoNames 5429032,4.3,0,place
+0662546,Rohnert Park,CA,California,America/Los_Angeles,USC00047965,"Rohnert Park city, CA",38.33964,-122.7011,GeoNames 5388564,13.0,0,place
+1562600,Pearl City,HI,Hawaii,Pacific/Honolulu,USW00022521,"Pearl City CDP, HI",21.39734,-157.97516,GeoNames 5852275,9.4,1,place
+3916014,Cleveland Heights,OH,Ohio,America/New_York,USW00004853,"Cleveland Heights city, OH",41.52005,-81.55624,GeoNames 4833320,10.6,0,place
+5526275,Fond du Lac,WI,Wisconsin,America/Chicago,USC00472842,"Fond du Lac city, WI",43.775,-88.43883,GeoNames 5253352,2.4,0,place
+3314200,Concord,NH,New Hampshire,America/New_York,USW00014745,"Concord city, NH",43.20814,-71.53757,GeoNames 5084868,3.3,0,place
+3731060,Hickory,NC,North Carolina,America/New_York,USW00003810,"Hickory city, NC",35.73319,-81.3412,GeoNames 4470778,3.8,0,place
+1355020,Newnan,GA,Georgia,America/New_York,USC00096335,"Newnan city, GA",33.38067,-84.79966,GeoNames 4212684,10.9,0,place
+3440350,Linden,NJ,New Jersey,America/New_York,USW00014734,"Linden city, NJ",40.62205,-74.24459,GeoNames 5100506,9.2,0,place
+1253150,Ormond Beach,FL,Florida,America/New_York,USW00012834,"Ormond Beach city, FL",29.28581,-81.05589,GeoNames 4167178,11.5,0,place
+1239067,Lakewood Ranch,FL,Florida,America/New_York,USC00080945,"Lakewood Ranch CDP, FL",27.3863,-82.4332,GeoNames 7255365,9.5,1,place
+2535075,Leominster,MA,Massachusetts,America/New_York,USW00004780,"Leominster city, MA",42.52509,-71.75979,GeoNames 4941873,3.0,0,place
+1249475,North Miami Beach,FL,Florida,America/New_York,USC00086315,"North Miami Beach city, FL",25.93315,-80.16255,GeoNames 4166233,5.6,0,place
+2436075,Hagerstown,MD,Maryland,America/New_York,USC00181790,"Hagerstown city, MD",39.64176,-77.71999,GeoNames 4357141,1.9,0,place
+0642524,Lompoc,CA,California,America/Los_Angeles,USC00045064,"Lompoc city, CA",34.63915,-120.45794,GeoNames 5367788,1.7,0,place
+1744407,Lombard,IL,Illinois,America/Chicago,USC00115097,"Lombard village, IL",41.88003,-88.00784,GeoNames 4900373,9.2,0,place
+2670520,Saginaw,MI,Michigan,America/Detroit,USC00207222,"Saginaw city, MI",43.41947,-83.95081,GeoNames 5007989,0.9,0,place
+2553960,Pittsfield,MA,Massachusetts,America/New_York,USW00014763,"Pittsfield city, MA",42.45008,-73.24538,GeoNames 4947459,4.4,0,place
+1664810,Post Falls,ID,Idaho,America/Los_Angeles,USC00101956,"Post Falls city, ID",47.71796,-116.95159,GeoNames 5604353,12.3,0,place
+2414125,Catonsville,MD,Maryland,America/New_York,USW00093784,"Catonsville CDP, MD",39.27205,-76.73192,GeoNames 4350635,10.6,1,place
+1239081,Lake Worth Beach,FL,Florida,America/New_York,USW00012844,"Lake Worth Beach city, FL",26.61708,-80.07231,GeoNames 4161422,8.0,0,place
+4202184,Altoona,PA,Pennsylvania,America/New_York,USC00360140,"Altoona city, PA",40.51868,-78.39474,GeoNames 5178195,6.6,0,place
+1709447,Buffalo Grove,IL,Illinois,America/Chicago,USW00004838,"Buffalo Grove village, IL",42.167606,-87.961555,Census,7.0,0,place
+1243800,Meadow Woods,FL,Florida,America/New_York,USW00012815,"Meadow Woods CDP, FL",28.38556,-81.36646,GeoNames 4163918,6.7,1,place
+0610345,Campbell,CA,California,America/Los_Angeles,USC00045123,"Campbell city, CA",37.28717,-121.94996,GeoNames 5333689,6.2,0,place
+5320750,Edmonds,WA,Washington,America/Los_Angeles,USW00024222,"Edmonds city, WA",47.81065,-122.37736,GeoNames 5793427,13.0,0,place
+2653780,Midland,MI,Michigan,America/Detroit,USC00205434,"Midland city, MI",43.61558,-84.24721,GeoNames 5001929,3.8,0,place
+0408220,Bullhead City,AZ,Arizona,America/Phoenix,USC00021050,"Bullhead City city, AZ",35.14778,-114.5683,GeoNames 5287565,0.7,0,place
+2937000,Jefferson City,MO,Missouri,America/Chicago,USC00234271,"Jefferson City city, MO",38.5767,-92.17352,GeoNames 4392388,1.2,0,place
+1359735,Peachtree Corners,GA,Georgia,America/New_York,USW00053863,"Peachtree Corners city, GA",33.9701,-84.22159,GeoNames 4215114,12.9,0,place
+0665028,San Bruno,CA,California,America/Los_Angeles,USC00046599,"San Bruno city, CA",37.63049,-122.41108,GeoNames 5391749,6.9,0,place
+5121344,Danville,VA,Virginia,America/New_York,USC00442245,"Danville city, VA",36.58597,-79.39502,GeoNames 4755280,3.8,0,place
+1749867,Moline,IL,Illinois,America/Chicago,USW00014923,"Moline city, IL",41.5067,-90.51513,GeoNames 4902476,4.7,0,place
+4816612,Coppell,TX,Texas,America/Chicago,USC00413691,"Coppell city, TX",32.95457,-97.01501,GeoNames 4683217,3.8,0,place
+4750780,Mount Juliet,TN,Tennessee,America/Chicago,USC00406806,"Mount Juliet city, TN",36.20005,-86.51861,GeoNames 4643336,6.6,0,place
+2581035,Woburn,MA,Massachusetts,America/New_York,USC00196783,"Woburn city, MA",42.47926,-71.15228,GeoNames 4956032,5.4,0,place
+0601290,Altadena,CA,California,America/Los_Angeles,USC00046719,"Altadena CDP, CA",34.18973,-118.13118,GeoNames 5323525,4.8,1,place
+5101912,Annandale,VA,Virginia,America/New_York,USC00448737,"Annandale CDP, VA",38.83039,-77.19637,GeoNames 4744468,10.6,1,place
+1216875,DeLand,FL,Florida,America/New_York,USC00082229,"DeLand city, FL",29.02832,-81.30312,GeoNames 4152890,2.1,0,place
+1704845,Belleville,IL,Illinois,America/Chicago,USW00013802,"Belleville city, IL",38.52005,-89.98399,GeoNames 4233813,11.9,0,place
+5510025,Brookfield,WI,Wisconsin,America/Chicago,USC00471062,"Brookfield city, WI",43.06057,-88.10648,GeoNames 5246835,5.8,0,place
+3941720,Lancaster,OH,Ohio,America/New_York,USC00334403,"Lancaster city, OH",39.71368,-82.59933,GeoNames 4516233,0.7,0,place
+2117848,Covington,KY,Kentucky,America/New_York,USW00093812,"Covington city, KY",39.08367,-84.50855,GeoNames 4288809,8.0,0,place
+4273808,State College,PA,Pennsylvania,America/New_York,USC00368449,"State College borough, PA",40.79339,-77.86,GeoNames 5213681,0.6,0,place
+1911755,Cedar Falls,IA,Iowa,America/Chicago,USW00094910,"Cedar Falls city, IA",42.52776,-92.44547,GeoNames 4850699,4.7,0,place
+0659514,Rancho Palos Verdes,CA,California,America/Los_Angeles,USW00003122,"Rancho Palos Verdes city, CA",33.74446,-118.38702,GeoNames 5386035,7.7,0,place
+4841212,Lancaster,TX,Texas,America/Chicago,USC00413133,"Lancaster city, TX",32.59208,-96.75611,GeoNames 4705191,11.0,0,place
+2401600,Annapolis,MD,Maryland,America/New_York,USW00013752,"Annapolis city, MD",38.97859,-76.49184,GeoNames 4347242,2.2,0,place
+2740382,Maplewood,MN,Minnesota,America/Chicago,USC00218477,"Maplewood city, MN",44.95302,-92.99522,GeoNames 5036588,13.2,0,place
+3436510,Kearny,NJ,New Jersey,America/New_York,USC00283704,"Kearny town, NJ",40.76843,-74.14542,GeoNames 5099967,2.3,0,place
+1717887,Crystal Lake,IL,Illinois,America/Chicago,USC00112048,"Crystal Lake city, IL",42.24113,-88.3162,GeoNames 4889229,6.9,0,place
+1667420,Rexburg,ID,Idaho,America/Boise,USC00107644,"Rexburg city, ID",43.82602,-111.78969,GeoNames 5605242,2.0,0,place
+4525810,Florence,SC,South Carolina,America/New_York,USW00013744,"Florence city, SC",34.19543,-79.76256,GeoNames 4578737,3.7,0,place
+4140550,Lake Oswego,OR,Oregon,America/Los_Angeles,USC00356334,"Lake Oswego city, OR",45.42067,-122.67065,GeoNames 5735724,8.9,0,place
+2576030,Westfield,MA,Massachusetts,America/New_York,USW00014775,"Westfield city, MA",42.12509,-72.74954,GeoNames 4955190,4.6,0,place
+1262100,Royal Palm Beach,FL,Florida,America/New_York,USW00012844,"Royal Palm Beach village, FL",26.7084,-80.2306,GeoNames 4170617,13.3,0,place
+2911242,Cape Girardeau,MO,Missouri,America/Chicago,USW00003935,"Cape Girardeau city, MO",37.30588,-89.51815,GeoNames 4379966,10.1,0,place
+3927048,Findlay,OH,Ohio,America/New_York,USC00332791,"Findlay city, OH",41.04422,-83.64993,GeoNames 5153924,1.1,0,place
+5556375,New Berlin,WI,Wisconsin,America/Chicago,USC00473391,"New Berlin city, WI",42.9764,-88.10842,GeoNames 5264381,7.7,0,place
+3532520,Hobbs,NM,New Mexico,America/Denver,USC00294026,"Hobbs city, NM",32.70261,-103.13604,GeoNames 5471578,2.7,0,place
+2471200,Severna Park,MD,Maryland,America/New_York,USW00013752,"Severna Park CDP, MD",39.07039,-76.54524,GeoNames 4369224,11.8,1,place
+5340840,Lynnwood,WA,Washington,America/Los_Angeles,USW00024222,"Lynnwood city, WA",47.82093,-122.31513,GeoNames 5802049,10.0,0,place
+3884780,West Fargo,ND,North Dakota,America/Chicago,USC00322860,"West Fargo city, ND",46.87497,-96.90036,GeoNames 5062458,9.4,0,place
+5584475,Wausau,WI,Wisconsin,America/Chicago,USW00014897,"Wausau city, WI",44.95914,-89.63012,GeoNames 5278120,3.7,0,place
+0617568,Culver City,CA,California,America/Los_Angeles,USC00042214,"Culver City city, CA",34.005822,-118.396812,Census,1.6,0,place
+2513205,Chelsea,MA,Massachusetts,America/New_York,USW00014739,"Chelsea city, MA",42.39176,-71.03283,GeoNames 4932879,3.9,0,place
+1202681,Aventura,FL,Florida,America/New_York,USC00084050,"Aventura city, FL",25.95648,-80.13921,GeoNames 4146429,8.0,0,place
+4835576,Hurst,TX,Texas,America/Chicago,USC00413285,"Hurst city, TX",32.82346,-97.17057,GeoNames 4699575,12.0,0,place
+1021200,Dover,DE,Delaware,America/New_York,USC00072730,"Dover city, DE",39.15817,-75.52437,GeoNames 4142290,2.1,0,place
+2033625,Hutchinson,KS,Kansas,America/Chicago,USC00143929,"Hutchinson city, KS",38.06084,-97.92977,GeoNames 4273299,3.6,0,place
+4821628,Duncanville,TX,Texas,America/Chicago,USC00414597,"Duncanville city, TX",32.6518,-96.90834,GeoNames 4687331,6.3,0,place
+1906355,Bettendorf,IA,Iowa,America/Chicago,USC00134705,"Bettendorf city, IA",41.52448,-90.51569,GeoNames 4848489,11.1,0,place
+5333805,Issaquah,WA,Washington,America/Los_Angeles,USW00094248,"Issaquah city, WA",47.5301,-122.03262,GeoNames 5798487,14.3,0,place
+1359724,Peachtree City,GA,Georgia,America/New_York,USW00053819,"Peachtree City city, GA",33.39678,-84.59576,GeoNames 4215110,4.6,0,place
+5551000,Menomonee Falls,WI,Wisconsin,America/Chicago,USC00473058,"Menomonee Falls village, WI",43.1789,-88.11731,GeoNames 5262630,6.7,0,place
+0673962,Stanton,CA,California,America/Los_Angeles,USW00003166,"Stanton city, CA",33.80252,-117.99312,GeoNames 5398630,7.8,0,place
+1777005,Urbana,IL,Illinois,America/Chicago,USC00118740,"Urbana city, IL",40.11059,-88.20727,GeoNames 4914570,4.1,0,place
+4130550,Grants Pass,OR,Oregon,America/Los_Angeles,USC00353445,"Grants Pass city, OR",42.43933,-123.33067,GeoNames 5729080,1.9,0,place
+1762367,Quincy,IL,Illinois,America/Chicago,USC00117077,"Quincy city, IL",39.9356,-91.40987,GeoNames 4247703,3.9,0,place
+3980892,Warren,OH,Ohio,America/New_York,USC00338769,"Warren city, OH",41.23756,-80.81842,GeoNames 5175865,4.0,0,place
+4568290,Spartanburg,SC,South Carolina,America/New_York,USC00388188,"Spartanburg city, SC",34.94957,-81.93205,GeoNames 4597200,4.9,0,place
+2507740,Braintree,MA,Massachusetts,America/New_York,USC00193624,"Braintree Town city, MA",42.20384,-71.00215,GeoNames 7257540,7.8,0,place
+1757875,Park Ridge,IL,Illinois,America/Chicago,USW00094846,"Park Ridge city, IL",42.01114,-87.84062,GeoNames 4905367,7.9,0,place
+0178552,Vestavia Hills,AL,Alabama,America/Chicago,USW00013876,"Vestavia Hills city, AL",33.44872,-86.78777,GeoNames 4095415,13.6,0,place
+4911320,Cedar City,UT,Utah,America/Denver,USC00421259,"Cedar City city, UT",37.67748,-113.06189,GeoNames 5536630,2.3,0,place
+0667042,San Gabriel,CA,California,America/Los_Angeles,USC00047785,"San Gabriel city, CA",34.09611,-118.10583,GeoNames 5392034,1.4,0,place
+4549075,Myrtle Beach,SC,South Carolina,America/New_York,USC00386153,"Myrtle Beach city, SC",33.68906,-78.88669,GeoNames 4588718,9.4,0,place
+2338740,Lewiston,ME,Maine,America/New_York,USC00174566,"Lewiston city, ME",44.10035,-70.21478,GeoNames 4969398,0.2,0,place
+0604996,Bell Gardens,CA,California,America/Los_Angeles,USW00093134,"Bell Gardens city, CA",33.96529,-118.15146,GeoNames 5327319,12.3,0,place
+2501370,Amherst,MA,Massachusetts,America/New_York,USC00190120,"Amherst Town city, MA",42.36723,-72.51852,GeoNames 4929022,2.6,0,place
+3935476,Hilliard,OH,Ohio,America/New_York,USW00004804,"Hilliard city, OH",40.0334,-83.15825,GeoNames 5157588,8.4,0,place
+0854330,Northglenn,CO,Colorado,America/Denver,USC00055984,"Northglenn city, CO",39.88554,-104.9872,GeoNames 5433124,2.7,0,place
+0533400,Hot Springs,AR,Arkansas,America/Chicago,USC00033466,"Hot Springs city, AR",34.5037,-93.05518,GeoNames 4115412,1.2,0,place
+0885485,Windsor,CO,Colorado,America/Denver,USC00053006,"Windsor town, CO",40.47748,-104.90136,GeoNames 5583509,15.0,0,place
+4004450,Bartlesville,OK,Oklahoma,America/Chicago,USC00340546,"Bartlesville city, OK",36.74731,-95.98082,GeoNames 4529987,3.2,0,place
+1221150,Estero,FL,Florida,America/New_York,USW00012894,"Estero village, FL",26.43814,-81.80675,GeoNames 4154568,12.0,0,place
+0648788,Montclair,CA,California,America/Los_Angeles,USC00047050,"Montclair city, CA",34.07751,-117.68978,GeoNames 5374232,7.0,0,place
+2874840,Tupelo,MS,Mississippi,America/Chicago,USC00229004,"Tupelo city, MS",34.25807,-88.70464,GeoNames 4448903,5.7,0,place
+4155200,Oregon City,OR,Oregon,America/Los_Angeles,USC00356334,"Oregon City city, OR",45.35734,-122.60676,GeoNames 5744253,0.2,0,place
+4940470,Kearns,UT,Utah,America/Denver,USW00024127,"Kearns metro township, UT",40.65995,-111.99633,GeoNames 5776727,13.3,0,place
+1852326,New Albany,IN,Indiana,America/Kentucky/Louisville,USC00154955,"New Albany city, IN",38.28562,-85.82413,GeoNames 4262045,3.0,0,place
+0648648,Monrovia,CA,California,America/Los_Angeles,USC00046006,"Monrovia city, CA",34.14806,-117.99895,GeoNames 5374175,11.3,0,place
+5578600,Sun Prairie,WI,Wisconsin,America/Chicago,USW00014837,"Sun Prairie city, WI",43.1836,-89.21373,GeoNames 5275020,11.7,0,place
+1711358,Carpentersville,IL,Illinois,America/Chicago,USC00112736,"Carpentersville village, IL",42.12114,-88.25786,GeoNames 4886676,6.9,0,place
+0654806,Pacifica,CA,California,America/Los_Angeles,USC00046599,"Pacifica city, CA",37.61383,-122.48692,GeoNames 5380420,2.8,0,place
+2656320,Muskegon,MI,Michigan,America/Detroit,USW00014840,"Muskegon city, MI",43.23418,-86.24839,GeoNames 5003132,7.1,0,place
+2039000,Leavenworth,KS,Kansas,America/Chicago,USC00144588,"Leavenworth city, KS",39.31111,-94.92246,GeoNames 4274305,1.6,0,place
+0640340,La Puente,CA,California,America/Los_Angeles,USC00047785,"La Puente city, CA",34.02001,-117.94951,GeoNames 5364066,15.6,0,place
+1377652,Tucker,GA,Georgia,America/New_York,USW00053863,"Tucker city, GA",33.85455,-84.21714,GeoNames 4227213,8.2,0,place
+4901310,American Fork,UT,Utah,America/Denver,USC00426919,"American Fork city, UT",40.3769,-111.79576,GeoNames 5844096,5.4,0,place
+0944690,Manchester,CT,Connecticut,America/New_York,USW00014752,"Manchester CDP, CT",41.77593,-72.52148,GeoNames 4838174,11.6,1,place
+3743920,Monroe,NC,North Carolina,America/New_York,USC00315771,"Monroe city, NC",34.98543,-80.54951,GeoNames 4479946,2.5,0,place
+4050050,Muskogee,OK,Oklahoma,America/Chicago,USC00346130,"Muskogee city, OK",35.74788,-95.36969,GeoNames 4543338,4.7,0,place
+1732746,Hanover Park,IL,Illinois,America/Chicago,USC00118324,"Hanover Park village, IL",41.99947,-88.14507,GeoNames 4895066,4.0,0,place
+4825452,Farmers Branch,TX,Texas,America/Chicago,USW00013960,"Farmers Branch city, TX",32.92651,-96.89612,GeoNames 4690198,9.1,0,place
+2754214,Richfield,MN,Minnesota,America/Chicago,USW00014922,"Richfield city, MN",44.8833,-93.283,GeoNames 5043193,4.3,0,place
+0505290,Benton,AR,Arkansas,America/Chicago,USC00030582,"Benton city, AR",34.56454,-92.58683,GeoNames 4101241,1.3,0,place
+0613756,Claremont,CA,California,America/Los_Angeles,USC00047050,"Claremont city, CA",34.09668,-117.71978,GeoNames 5337696,4.6,0,place
+5506500,Beloit,WI,Wisconsin,America/Chicago,USC00470696,"Beloit city, WI",42.50835,-89.03178,GeoNames 5245387,0.5,0,place
+3979002,Upper Arlington,OH,Ohio,America/New_York,USC00331785,"Upper Arlington city, OH",39.99451,-83.06241,GeoNames 4526993,4.5,0,place
+1765078,Rock Island,IL,Illinois,America/Chicago,USW00014923,"Rock Island city, IL",41.50948,-90.57875,GeoNames 4907907,6.7,0,place
+4716920,Cookeville,TN,Tennessee,America/Chicago,USC00402009,"Cookeville city, TN",36.16284,-85.50164,GeoNames 4615145,6.2,0,place
+1218575,Dunedin,FL,Florida,America/New_York,USC00088824,"Dunedin city, FL",28.0199,-82.77323,GeoNames 4153759,14.8,0,place
+4949710,Midvale,UT,Utah,America/Denver,USC00421759,"Midvale city, UT",40.61106,-111.89994,GeoNames 5778244,9.9,0,place
+5527300,Franklin,WI,Wisconsin,America/Chicago,USC00473391,"Franklin city, WI",42.88863,-88.03842,GeoNames 5253710,5.5,0,place
+3758860,Salisbury,NC,North Carolina,America/New_York,USC00317615,"Salisbury city, NC",35.67097,-80.47423,GeoNames 4489985,1.6,0,place
+2755852,Roseville,MN,Minnesota,America/Chicago,USC00218450,"Roseville city, MN",45.00608,-93.15661,GeoNames 5043799,2.5,0,place
+4876864,Weatherford,TX,Texas,America/Chicago,USC00419532,"Weatherford city, TX",32.7593,-97.79725,GeoNames 4740364,2.8,0,place
+1373704,Stockbridge,GA,Georgia,America/New_York,USC00094700,"Stockbridge city, GA",33.54428,-84.23381,GeoNames 4224681,11.3,0,place
+3947754,Marion,OH,Ohio,America/New_York,USC00334942,"Marion city, OH",40.58867,-83.12852,GeoNames 5161902,3.1,0,place
+1864260,Richmond,IN,Indiana,America/Indiana/Indianapolis,USC00127370,"Richmond city, IN",39.82894,-84.89024,GeoNames 4263681,3.0,0,place
+4974810,Syracuse,UT,Utah,America/Denver,USW00024126,"Syracuse city, UT",41.08939,-112.06467,GeoNames 5782391,12.7,0,place
+3929106,Gahanna,OH,Ohio,America/New_York,USW00014821,"Gahanna city, OH",40.01923,-82.87934,GeoNames 5155393,3.1,0,place
+5377105,Wenatchee,WA,Washington,America/Los_Angeles,USC00459074,"Wenatchee city, WA",47.42346,-120.31035,GeoNames 5815342,0.6,0,place
+0678148,Temple City,CA,California,America/Los_Angeles,USC00047785,"Temple City city, CA",34.10723,-118.05785,GeoNames 5401469,4.7,0,place
+5347560,Mount Vernon,WA,Washington,America/Los_Angeles,USC00457507,"Mount Vernon city, WA",48.42122,-122.33405,GeoNames 5804127,11.0,0,place
+0668028,San Juan Capistrano,CA,California,America/Los_Angeles,USC00044647,"San Juan Capistrano city, CA",33.50169,-117.66255,GeoNames 5392229,12.0,0,place
+3011397,Butte,MT,Montana,America/Denver,USW00024135,"Butte-Silver Bow (balance), MT",46.00382,-112.53474,GeoNames 5642934,5.1,0,place
+3943554,Lima,OH,Ohio,America/New_York,USC00334551,"Lima city, OH",40.74255,-84.10523,GeoNames 5160783,2.8,0,place
+5373465,University Place,WA,Washington,America/Los_Angeles,USW00094274,"University Place city, WA",47.23565,-122.5504,GeoNames 5814450,4.0,0,place
+0684410,West Hollywood,CA,California,America/Los_Angeles,USC00049152,"West Hollywood city, CA",34.088253,-118.371869,Census,6.9,0,place
+3643335,Long Beach,NY,New York,America/New_York,USC00306138,"Long Beach city, NY",40.58844,-73.65791,GeoNames 5125086,5.6,0,place
+1878326,Valparaiso,IN,Indiana,America/Chicago,USC00128999,"Valparaiso city, IN",41.47309,-87.06114,GeoNames 4927537,4.7,0,place
+2975220,University City,MO,Missouri,America/Chicago,USC00237452,"University City city, MO",38.65588,-90.30928,GeoNames 4412697,4.4,0,place
+5548500,Manitowoc,WI,Wisconsin,America/Chicago,USC00475017,"Manitowoc city, WI",44.08861,-87.65758,GeoNames 5261585,0.5,0,place
+1343192,Kennesaw,GA,Georgia,America/New_York,USC00092485,"Kennesaw city, GA",34.02343,-84.61549,GeoNames 4203696,12.8,0,place
+4145000,McMinnville,OR,Oregon,America/Los_Angeles,USW00094273,"McMinnville city, OR",45.21012,-123.19872,GeoNames 5739936,5.4,0,place
+2418750,College Park,MD,Maryland,America/New_York,USC00180700,"College Park city, MD",38.98067,-76.93692,GeoNames 4351977,5.5,0,place
+3725480,Garner,NC,North Carolina,America/New_York,USC00313238,"Garner town, NC",35.71126,-78.61417,GeoNames 4467657,6.2,0,place
+2638640,Holland,MI,Michigan,America/Detroit,USW00004839,"Holland city, MI",42.78752,-86.10893,GeoNames 4996248,4.7,0,place
+1828386,Goshen,IN,Indiana,America/Indiana/Indianapolis,USC00123418,"Goshen city, IN",41.58227,-85.83444,GeoNames 4920808,4.9,0,place
+3726880,Goldsboro,NC,North Carolina,America/New_York,USW00013713,"Goldsboro city, NC",35.38488,-77.99277,GeoNames 4468261,5.2,0,place
+4815364,Cleburne,TX,Texas,America/Chicago,USC00411800,"Cleburne city, TX",32.34764,-97.38668,GeoNames 4681976,4.2,0,place
+2460475,Pasadena,MD,Maryland,America/New_York,USW00093721,"Pasadena CDP, MD",39.119,-76.57108,GeoNames 4364990,11.0,1,place
+3125055,Kearney,NE,Nebraska,America/Chicago,USC00254335,"Kearney city, NE",40.69946,-99.08148,GeoNames 5071348,6.5,0,place
+3974944,Stow,OH,Ohio,America/New_York,USC00338062,"Stow city, OH",41.1595,-81.44039,GeoNames 5173171,3.2,0,place
+0657764,Pleasant Hill,CA,California,America/Los_Angeles,USC00041967,"Pleasant Hill city, CA",37.94798,-122.0608,GeoNames 5383720,4.0,0,place
+0824785,Englewood,CO,Colorado,America/Denver,USC00055402,"Englewood city, CO",39.64777,-104.98776,GeoNames 5421250,7.3,0,place
+5375775,Walla Walla,WA,Washington,America/Los_Angeles,USW00024160,"Walla Walla city, WA",46.06458,-118.34302,GeoNames 5814916,5.5,0,place
+2039075,Leawood,KS,Kansas,America/Chicago,USW00003967,"Leawood city, KS",38.96667,-94.6169,GeoNames 4274317,16.7,0,place
+0666070,San Dimas,CA,California,America/Los_Angeles,USC00047050,"San Dimas city, CA",34.10668,-117.80673,GeoNames 5391891,4.7,0,place
+3035600,Helena,MT,Montana,America/Denver,USW00024144,"Helena city, MT",46.59271,-112.03611,GeoNames 5656882,5.7,0,place
+4213208,Chester,PA,Pennsylvania,America/New_York,USC00365390,"Chester city, PA",39.84753,-75.35785,GeoNames 4557137,6.5,0,place
+4913850,Clearfield,UT,Utah,America/Denver,USC00429346,"Clearfield city, UT",41.11078,-112.02605,GeoNames 5772959,9.5,0,place
+5631855,Gillette,WY,Wyoming,America/Denver,USC00483855,"Gillette city, WY",44.29109,-105.50222,GeoNames 5826027,5.0,0,place
+0128696,Gadsden,AL,Alabama,America/Chicago,USC00013154,"Gadsden city, AL",34.01434,-86.00639,GeoNames 4063619,1.9,0,place
+3318820,Dover,NH,New Hampshire,America/New_York,USW00054794,"Dover city, NH",43.19786,-70.87367,GeoNames 5085520,5.3,0,place
+2525172,Franklin Town,MA,Massachusetts,America/New_York,USC00199316,"Franklin Town city, MA",42.086208,-71.411281,Census,5.5,0,place
+1766703,St. Charles,IL,Illinois,America/Chicago,USW00094892,"St. Charles city, IL",41.91419,-88.30869,GeoNames 4908737,5.2,0,place
+4916270,Cottonwood Heights,UT,Utah,America/Denver,USC00421759,"Cottonwood Heights city, UT",40.61967,-111.81021,GeoNames 5773304,2.2,0,place
+3638077,Ithaca,NY,New York,America/New_York,USC00304174,"Ithaca city, NY",42.44063,-76.49661,GeoNames 5122432,4.0,0,place
+0617946,Dana Point,CA,California,America/Los_Angeles,USC00044647,"Dana Point city, CA",33.46697,-117.69811,GeoNames 5341483,11.6,0,place
+0644112,Los Gatos,CA,California,America/Los_Angeles,USC00045123,"Los Gatos town, CA",37.22661,-121.97468,GeoNames 5368518,1.5,0,place
+4755120,Oak Ridge,TN,Tennessee,America/New_York,USW00003841,"Oak Ridge city, TN",36.01036,-84.26964,GeoNames 4646571,2.1,0,place
+0630378,Goleta,CA,California,America/Los_Angeles,USW00023190,"Goleta city, CA",34.43583,-119.82764,GeoNames 5352963,1.8,0,place
+5525950,Fitchburg,WI,Wisconsin,America/Chicago,USC00470273,"Fitchburg city, WI",42.96083,-89.46984,GeoNames 5253219,9.5,0,place
+2124274,Elizabethtown,KY,Kentucky,America/New_York,USC00152512,"Elizabethtown city, KY",37.69395,-85.85913,GeoNames 4290988,2.2,0,place
+2248785,Marrero,LA,Louisiana,America/Chicago,USW00012930,"Marrero CDP, LA",29.89937,-90.10035,GeoNames 4332628,3.5,1,place
+0604870,Bell,CA,California,America/Los_Angeles,USW00093134,"Bell city, CA",33.97751,-118.18702,GeoNames 5327298,9.3,0,place
+2544140,Needham,MA,Massachusetts,America/New_York,USC00195175,"Needham CDP, MA",42.28343,-71.23283,GeoNames 4945055,9.1,1,place
+4981960,Washington,UT,Utah,America/Denver,USC00427516,"Washington city, UT",37.13054,-113.50829,GeoNames 5549222,8.8,0,place
+2606020,Bay City,MI,Michigan,America/Detroit,USC00202631,"Bay City city, MI",43.59447,-83.88886,GeoNames 4985180,4.2,0,place
+1755249,O'Fallon,IL,Illinois,America/Chicago,USW00013802,"O'Fallon city, IL",38.59227,-89.91121,GeoNames 4245926,9.8,0,place
+5645050,Laramie,WY,Wyoming,America/Denver,USC00485435,"Laramie city, WY",41.31137,-105.5911,GeoNames 5830062,3.4,0,place
+5356625,Pullman,WA,Washington,America/Los_Angeles,USC00456789,"Pullman city, WA",46.73127,-117.17962,GeoNames 5807540,3.3,0,place
+4850256,Nacogdoches,TX,Texas,America/Chicago,USC00416177,"Nacogdoches city, TX",31.60351,-94.65549,GeoNames 4713735,1.9,0,place
+1216335,Dania Beach,FL,Florida,America/New_York,USW00012849,"Dania Beach city, FL",26.05231,-80.14393,GeoNames 4152772,2.4,0,place
+1886372,Zionsville,IN,Indiana,America/Indiana/Indianapolis,USC00129557,"Zionsville town, IN",39.95087,-86.26194,GeoNames 4267336,9.3,0,place
+0224230,Fairbanks,AK,Alaska,America/Anchorage,USC00500490,"Fairbanks city, AK",64.83778,-147.71639,GeoNames 5861897,2.0,0,place
+0884440,Wheat Ridge,CO,Colorado,America/Denver,USC00058995,"Wheat Ridge city, CO",39.7661,-105.07721,GeoNames 5443948,3.5,0,place
+5585350,West Bend,WI,Wisconsin,America/Chicago,USC00479052,"West Bend city, WI",43.42528,-88.18343,GeoNames 5278422,1.8,0,place
+1723256,Elk Grove Village,IL,Illinois,America/Chicago,USW00094846,"Elk Grove Village village, IL",42.00392,-87.97035,GeoNames 4890925,3.2,0,place
+3659641,Poughkeepsie,NY,New York,America/New_York,USC00306820,"Poughkeepsie city, NY",41.70037,-73.92097,GeoNames 5132143,3.0,0,place
+2302795,Bangor,ME,Maine,America/New_York,USW00014606,"Bangor city, ME",44.79884,-68.77265,GeoNames 4957280,3.6,0,place
+3956882,North Olmsted,OH,Ohio,America/New_York,USW00014820,"North Olmsted city, OH",41.4156,-81.92347,GeoNames 5164862,5.3,0,place
+1751349,Mundelein,IL,Illinois,America/Chicago,USC00115961,"Mundelein village, IL",42.26308,-88.00397,GeoNames 4903184,6.1,0,place
+0670742,Seaside,CA,California,America/Los_Angeles,USW00023259,"Seaside city, CA",36.622428,-121.819889,Census,4.4,0,place
+3663418,Rome,NY,New York,America/New_York,USW00064775,"Rome city, NY",43.21285,-75.45573,GeoNames 5134295,4.3,0,place
+1758447,Pekin,IL,Illinois,America/Chicago,USW00014842,"Pekin city, IL",40.56754,-89.64066,GeoNames 4905599,11.7,0,place
+3512150,Carlsbad,NM,New Mexico,America/Denver,USC00291469,"Carlsbad city, NM",32.42067,-104.22884,GeoNames 5460459,8.1,0,place
+0668294,San Pablo,CA,California,America/Los_Angeles,USC00047414,"San Pablo city, CA",37.96215,-122.34553,GeoNames 5392508,5.5,0,place
+0606308,Beverly Hills,CA,California,America/Los_Angeles,USC00049152,"Beverly Hills city, CA",34.078572,-118.402079,Census,3.9,0,place
+2550285,Norwood,MA,Massachusetts,America/New_York,USW00054704,"Norwood CDP, MA",42.19454,-71.1995,GeoNames 4945952,2.2,1,place
+3744520,Morrisville,NC,North Carolina,America/New_York,USW00013722,"Morrisville town, NC",35.82348,-78.82556,GeoNames 4480285,8.6,0,place
+3270900,Summerlin South,NV,Nevada,America/Los_Angeles,USC00266691,"Summerlin South CDP, NV",36.11708,-115.33001,GeoNames 7262622,12.9,1,place
+3501780,Alamogordo,NM,New Mexico,America/Denver,USC00290199,"Alamogordo city, NM",32.89953,-105.96027,GeoNames 5454627,2.1,0,place
+2903160,Ballwin,MO,Missouri,America/Chicago,USC00237398,"Ballwin city, MO",38.59505,-90.54623,GeoNames 4375663,10.2,0,place
+4830920,Greenville,TX,Texas,America/Chicago,USC00413734,"Greenville city, TX",33.13845,-96.11081,GeoNames 4695066,3.5,0,place
+1808416,Brownsburg,IN,Indiana,America/Indiana/Indianapolis,USW00053842,"Brownsburg town, IN",39.84338,-86.39777,GeoNames 4255056,8.9,0,place
+5174592,Springfield,VA,Virginia,America/New_York,USW00013743,"Springfield CDP, VA",38.78928,-77.1872,GeoNames 4787117,14.8,1,place
+3659223,Port Chester,NY,New York,America/New_York,USW00094745,"Port Chester village, NY",41.00176,-73.66568,GeoNames 5132002,8.0,0,place
+2641420,Jackson,MI,Michigan,America/Detroit,USW00014833,"Jackson city, MI",42.24587,-84.40135,GeoNames 4997384,5.9,0,place
+2546330,Northampton,MA,Massachusetts,America/New_York,USC00190120,"Northampton city, MA",42.32509,-72.6412,GeoNames 4945819,10.9,0,place
+1348624,McDonough,GA,Georgia,America/New_York,USC00095666,"McDonough city, GA",33.44734,-84.14686,GeoNames 4208442,11.0,0,place
+1315172,Chamblee,GA,Georgia,America/New_York,USW00053863,"Chamblee city, GA",33.89205,-84.29881,GeoNames 4187204,1.9,0,place
+0640886,Lawndale,CA,California,America/Los_Angeles,USW00003167,"Lawndale city, CA",33.88724,-118.35257,GeoNames 5365603,4.3,0,place
+4526890,Fort Mill,SC,South Carolina,America/New_York,USW00053871,"Fort Mill town, SC",35.00737,-80.94508,GeoNames 4578977,10.5,0,place
+3460900,Princeton,NJ,New Jersey,America/New_York,USC00283951,"Princeton, NJ",40.34872,-74.65905,GeoNames 5102922,12.2,0,place
+0841835,Lafayette,CO,Colorado,America/Denver,USC00055984,"Lafayette city, CO",39.9936,-105.08971,GeoNames 5427771,12.4,0,place
+0640830,La Verne,CA,California,America/Los_Angeles,USC00047050,"La Verne city, CA",34.10084,-117.76784,GeoNames 5364134,2.1,0,place
+3741960,Matthews,NC,North Carolina,America/New_York,USW00053872,"Matthews town, NC",35.11681,-80.72368,GeoNames 4478334,14.5,0,place
+0609066,Burlingame,CA,California,America/Los_Angeles,USW00023234,"Burlingame city, CA",37.5841,-122.36608,GeoNames 5331920,4.0,0,place
+1732018,Gurnee,IL,Illinois,America/Chicago,USW00014880,"Gurnee village, IL",42.3703,-87.90202,GeoNames 4894861,5.9,0,place
+4864064,Sachse,TX,Texas,America/Chicago,USC00415094,"Sachse city, TX",32.97623,-96.59527,GeoNames 4724564,12.1,0,place
+4219920,Drexel Hill,PA,Pennsylvania,America/New_York,USW00013739,"Drexel Hill CDP, PA",39.94706,-75.29213,GeoNames 4557606,10.2,1,place
+1050670,Newark,DE,Delaware,America/New_York,USC00076410,"Newark city, DE",39.68372,-75.74966,GeoNames 4143861,1.7,0,place
+3647042,Middletown,NY,New York,America/New_York,USC00305310,"Middletown city, NY",41.44593,-74.42293,GeoNames 5126842,2.7,0,place
+2722814,Fridley,MN,Minnesota,America/Chicago,USW00094960,"Fridley city, MN",45.08608,-93.26328,GeoNames 5027482,7.4,0,place
+5455756,Morgantown,WV,West Virginia,America/New_York,USW00013736,"Morgantown city, WV",39.62953,-79.9559,GeoNames 4815352,3.7,0,place
+1211050,Casselberry,FL,Florida,America/New_York,USW00012841,"Casselberry city, FL",28.67778,-81.32785,GeoNames 4150190,14.7,0,place
+1753000,Niles,IL,Illinois,America/Chicago,USW00094846,"Niles village, IL",42.01892,-87.80284,GeoNames 4903730,11.1,0,place
+4501360,Anderson,SC,South Carolina,America/New_York,USC00380165,"Anderson city, SC",34.50344,-82.65013,GeoNames 4569298,2.9,0,place
+3907972,Bowling Green,OH,Ohio,America/New_York,USC00330862,"Bowling Green city, OH",41.37477,-83.65132,GeoNames 5147968,3.5,0,place
+2445900,Laurel,MD,Maryland,America/New_York,USC00185111,"Laurel city, MD",39.09928,-76.84831,GeoNames 4360369,4.8,0,place
+4221648,Easton,PA,Pennsylvania,America/New_York,USC00286979,"Easton city, PA",40.68843,-75.22073,GeoNames 5188140,1.9,0,place
+2540115,Melrose,MA,Massachusetts,America/New_York,USC00196783,"Melrose city, MA",42.45843,-71.06616,GeoNames 4943677,8.7,0,place
+3421480,Englewood,NJ,New Jersey,America/New_York,USW00094741,"Englewood city, NJ",40.89288,-73.97264,GeoNames 5097672,8.9,0,place
+0665070,San Carlos,CA,California,America/Los_Angeles,USC00047339,"San Carlos city, CA",37.50716,-122.26052,GeoNames 5391760,3.9,0,place
+0648872,Monterey,CA,California,America/Los_Angeles,USC00045795,"Monterey city, CA",36.60024,-121.89468,GeoNames 5374361,1.5,0,place
+3737680,Leland,NC,North Carolina,America/New_York,USW00013748,"Leland town, NC",34.25628,-78.04471,GeoNames 4475622,13.4,0,place
+2674960,Southgate,MI,Michigan,America/Detroit,USW00094847,"Southgate city, MI",42.21393,-83.19381,GeoNames 5010646,11.4,0,place
+0561670,Russellville,AR,Arkansas,America/Chicago,USW00053920,"Russellville city, AR",35.27842,-93.13379,GeoNames 4129397,4.2,0,place
+0620956,East Palo Alto,CA,California,America/Los_Angeles,USC00046646,"East Palo Alto city, CA",37.46883,-122.14108,GeoNames 5345032,2.8,0,place
+5179950,Tysons,VA,Virginia,America/New_York,USC00448737,"Tysons CDP, VA",38.91872,-77.23109,GeoNames 4790534,5.8,1,place
+3971682,Shaker Heights,OH,Ohio,America/New_York,USW00004853,"Shaker Heights city, OH",41.47394,-81.53707,GeoNames 5171728,13.1,0,place
+5129744,Fredericksburg,VA,Virginia,America/New_York,USC00443204,"Fredericksburg city, VA",38.30318,-77.46054,GeoNames 4760059,1.9,0,place
+2577890,West Springfield Town,MA,Massachusetts,America/New_York,USW00014775,"West Springfield Town city, MA",42.125335,-72.650265,Census,6.5,0,place
+2710972,Chaska,MN,Minnesota,America/Chicago,USC00211468,"Chaska city, MN",44.78941,-93.60218,GeoNames 5020938,3.5,0,place
+3665255,Saratoga Springs,NY,New York,America/New_York,USC00307484,"Saratoga Springs city, NY",43.08313,-73.78457,GeoNames 5136334,5.5,0,place
+2665820,Port Huron,MI,Michigan,America/Detroit,USC00206680,"Port Huron city, MI",42.97086,-82.42491,GeoNames 5006233,0.6,0,place
+1718563,Danville,IL,Illinois,America/Chicago,USC00112140,"Danville city, IL",40.12448,-87.63002,GeoNames 4889426,2.2,0,place
+2747680,Oakdale,MN,Minnesota,America/Chicago,USW00014927,"Oakdale city, MN",44.96302,-92.96494,GeoNames 5039978,7.9,0,place
+2500840,Agawam Town,MA,Massachusetts,America/New_York,USW00014775,"Agawam Town city, MA",42.065683,-72.652589,Census,11.5,0,place
+3650034,Newburgh,NY,New York,America/New_York,USC00308906,"Newburgh city, NY",41.50343,-74.01042,GeoNames 5128654,13.8,0,place
+3040075,Kalispell,MT,Montana,America/Denver,USC00244558,"Kalispell city, MT",48.19579,-114.31291,GeoNames 5660340,12.6,0,place
+2128900,Frankfort,KY,Kentucky,America/New_York,USW00053841,"Frankfort city, KY",38.20091,-84.87328,GeoNames 4292188,3.2,0,place
+2753026,Ramsey,MN,Minnesota,America/Chicago,USC00212500,"Ramsey city, MN",45.2611,-93.45,GeoNames 5042561,11.6,0,place
+1729756,Glen Ellyn,IL,Illinois,America/Chicago,USC00115097,"Glen Ellyn village, IL",41.87753,-88.06701,GeoNames 4893811,7.2,0,place
+5343150,Maple Valley,WA,Washington,America/Los_Angeles,USC00454486,"Maple Valley city, WA",47.39272,-122.04641,GeoNames 5802340,6.6,0,place
+4600100,Aberdeen,SD,South Dakota,America/Chicago,USC00390022,"Aberdeen city, SD",45.4647,-98.48648,GeoNames 5225857,5.7,0,place
+3638264,Jamestown,NY,New York,America/New_York,USC00304207,"Jamestown city, NY",42.097,-79.23533,GeoNames 5122534,6.4,0,place
+2829180,Greenville,MS,Mississippi,America/Chicago,USW00013939,"Greenville city, MS",33.40898,-91.05978,GeoNames 4428475,10.7,0,place
+2516285,Danvers,MA,Massachusetts,America/New_York,USW00054733,"Danvers CDP, MA",42.57509,-70.93005,GeoNames 4934500,1.4,1,place
+3886220,Williston,ND,North Dakota,America/Chicago,USW00094014,"Williston city, ND",48.14697,-103.61797,GeoNames 5692947,3.3,0,place
+2752594,Prior Lake,MN,Minnesota,America/Chicago,USW00094963,"Prior Lake city, MN",44.7133,-93.42273,GeoNames 5042373,13.8,0,place
+3619972,Deer Park,NY,New York,America/New_York,USW00054787,"Deer Park CDP, NY",40.76177,-73.32929,GeoNames 5114731,8.0,1,place
+5186720,Winchester,VA,Virginia,America/New_York,USC00449181,"Winchester city, VA",39.18566,-78.16333,GeoNames 4794120,1.0,0,place
+2572250,Wakefield,MA,Massachusetts,America/New_York,USC00196783,"Wakefield CDP, MA",42.50648,-71.07283,GeoNames 4954265,4.7,1,place
+4285312,Williamsport,PA,Pennsylvania,America/New_York,USC00369735,"Williamsport city, PA",41.24119,-77.00108,GeoNames 5219585,1.7,0,place
+3702080,Asheboro,NC,North Carolina,America/New_York,USC00310286,"Asheboro city, NC",35.70791,-79.81364,GeoNames 4453035,2.2,0,place
+1846908,Marion,IN,Indiana,America/Indiana/Indianapolis,USC00125337,"Marion city, IN",40.55837,-85.65914,GeoNames 4923210,2.4,0,place
+1273900,Venice,FL,Florida,America/New_York,USC00089176,"Venice city, FL",27.09978,-82.45426,GeoNames 4176380,1.8,0,place
+1313492,Carrollton,GA,Georgia,America/New_York,USC00091640,"Carrollton city, GA",33.58011,-85.07661,GeoNames 4186416,1.9,0,place
+0605108,Belmont,CA,California,America/Los_Angeles,USC00047339,"Belmont city, CA",37.52021,-122.2758,GeoNames 5327455,5.8,0,place
+5555750,Neenah,WI,Wisconsin,America/Chicago,USC00470265,"Neenah city, WI",44.18582,-88.46261,GeoNames 5264223,10.3,0,place
+4516405,Conway,SC,South Carolina,America/New_York,USC00381997,"Conway city, SC",33.836,-79.04781,GeoNames 4575461,0.9,0,place
+0984970,Wethersfield,CT,Connecticut,America/New_York,USW00014752,"Wethersfield CDP, CT",41.71427,-72.65259,GeoNames 4845612,2.4,1,place
+2505105,Belmont,MA,Massachusetts,America/New_York,USC00193890,"Belmont CDP, MA",42.39593,-71.17867,GeoNames 4930282,11.3,1,place
+1704078,Batavia,IL,Illinois,America/Chicago,USC00110338,"Batavia city, IL",41.85003,-88.31257,GeoNames 4884192,7.8,0,place
+3939872,Kent,OH,Ohio,America/New_York,USC00336949,"Kent city, OH",41.15367,-81.35789,GeoNames 5159537,6.6,0,place
+1950160,Mason City,IA,Iowa,America/Chicago,USC00135230,"Mason City city, IA",43.15357,-93.20104,GeoNames 4866445,1.2,0,place
+3986548,Wooster,OH,Ohio,America/New_York,USC00339312,"Wooster city, OH",40.80517,-81.93646,GeoNames 5177358,2.9,0,place
+0510300,Cabot,AR,Arkansas,America/Chicago,USC00031102,"Cabot city, AR",34.97453,-92.01653,GeoNames 4103957,1.2,0,place
+4180150,West Linn,OR,Oregon,America/Los_Angeles,USC00356334,"West Linn city, OR",45.36568,-122.61231,GeoNames 5760009,1.2,0,place
+2371990,South Portland,ME,Maine,America/New_York,USW00014764,"South Portland city, ME",43.64147,-70.24088,GeoNames 4979244,4.9,0,place
+2158836,Paducah,KY,Kentucky,America/Chicago,USC00110993,"Paducah city, KY",37.08339,-88.60005,GeoNames 4048662,6.8,0,place
+3977588,Troy,OH,Ohio,America/New_York,USC00336650,"Troy city, OH",40.0395,-84.20328,GeoNames 5174358,10.5,0,place
+4132050,Happy Valley,OR,Oregon,America/Los_Angeles,USC00356334,"Happy Valley city, OR",45.44679,-122.53037,GeoNames 5730183,11.7,0,place
+2759998,Shoreview,MN,Minnesota,America/Chicago,USC00218477,"Shoreview city, MN",45.07913,-93.14717,GeoNames 5047234,5.3,0,place
+2833700,Horn Lake,MS,Mississippi,America/Chicago,USW00013893,"Horn Lake city, MS",34.95537,-90.03481,GeoNames 4430400,12.1,0,place
+4242168,Lebanon,PA,Pennsylvania,America/New_York,USC00364896,"Lebanon city, PA",40.34093,-76.41135,GeoNames 5197517,4.8,0,place
+4126200,Forest Grove,OR,Oregon,America/Los_Angeles,USC00352997,"Forest Grove city, OR",45.51984,-123.11066,GeoNames 5727190,0.8,0,place
+2854840,Oxford,MS,Mississippi,America/Chicago,USC00229079,"Oxford city, MS",34.3665,-89.51925,GeoNames 4440076,1.3,0,place
+2660340,Okemos,MI,Michigan,America/Detroit,USC00202395,"Okemos CDP, MI",42.72226,-84.42747,GeoNames 5004359,7.1,1,place
+2702908,Austin,MN,Minnesota,America/Chicago,USC00210355,"Austin city, MN",43.66663,-92.97464,GeoNames 5016884,1.4,0,place
+1654550,Moscow,ID,Idaho,America/Los_Angeles,USC00106152,"Moscow city, ID",46.73239,-117.00017,GeoNames 5601538,3.4,0,place
+1783349,Woodstock,IL,Illinois,America/Chicago,USC00112048,"Woodstock city, IL",42.31474,-88.4487,GeoNames 4917123,7.4,0,place
+5347245,Moses Lake,WA,Washington,America/Los_Angeles,USW00024110,"Moses Lake city, WA",47.13014,-119.27808,GeoNames 5803990,9.2,0,place
+0685922,Windsor,CA,California,America/Los_Angeles,USW00023213,"Windsor town, CA",38.54713,-122.81638,GeoNames 5410004,4.8,0,place
+0673220,South Pasadena,CA,California,America/Los_Angeles,USC00046719,"South Pasadena city, CA",34.11612,-118.15035,GeoNames 5397717,3.6,0,place
+4152100,Newberg,OR,Oregon,America/Los_Angeles,USC00357127,"Newberg city, OR",45.30012,-122.97316,GeoNames 5742726,4.7,0,place
+2017800,Derby,KS,Kansas,America/Chicago,USC00143545,"Derby city, KS",37.54557,-97.26893,GeoNames 4270356,4.9,0,place
+3134615,Norfolk,NE,Nebraska,America/Chicago,USC00255997,"Norfolk city, NE",42.02834,-97.417,GeoNames 5073965,5.7,0,place
+0623042,Eureka,CA,California,America/Los_Angeles,USW00024213,"Eureka city, CA",40.80207,-124.16367,GeoNames 5563397,0.9,0,place
+2771032,Winona,MN,Minnesota,America/Chicago,USC00219072,"Winona city, MN",44.04996,-91.63932,GeoNames 5053156,4.9,0,place
+2710918,Chanhassen,MN,Minnesota,America/Chicago,USC00211448,"Chanhassen city, MN",44.86219,-93.53079,GeoNames 5020881,3.0,0,place
+0621796,El Cerrito,CA,California,America/Los_Angeles,USC00040693,"El Cerrito city, CA",37.919642,-122.302509,Census,6.2,0,place
+3948790,Medina,OH,Ohio,America/New_York,USC00331541,"Medina city, OH",41.13839,-81.86375,GeoNames 5162512,11.4,0,place
+5175216,Staunton,VA,Virginia,America/New_York,USC00448062,"Staunton city, VA",38.14991,-79.0732,GeoNames 4787440,2.4,0,place
+4239736,King of Prussia,PA,Pennsylvania,America/New_York,USC00366370,"King of Prussia CDP, PA",40.08927,-75.39602,GeoNames 5196220,5.5,1,place
+5577200,Stevens Point,WI,Wisconsin,America/Chicago,USC00478171,"Stevens Point city, WI",44.52358,-89.57456,GeoNames 5274644,1.6,0,place
+0636294,Imperial Beach,CA,California,America/Los_Angeles,USW00093115,"Imperial Beach city, CA",32.58394,-117.11308,GeoNames 5359054,1.9,0,place
+2870240,Starkville,MS,Mississippi,America/Chicago,USC00228374,"Starkville city, MS",33.45049,-88.81961,GeoNames 4447161,4.0,0,place
+1236550,Key West,FL,Florida,America/New_York,USC00084571,"Key West city, FL",24.55524,-81.78163,GeoNames 4160812,0.7,0,place
+4550695,North Augusta,SC,South Carolina,America/New_York,USW00013837,"North Augusta city, SC",33.5018,-81.96512,GeoNames 4589368,7.8,0,place
+0684921,West Whittier-Los Nietos,CA,California,America/Los_Angeles,USC00047785,"West Whittier-Los Nietos CDP, CA",33.976,-118.06909,GeoNames 7262518,12.4,1,place
+1960465,Ottumwa,IA,Iowa,America/Chicago,USW00014950,"Ottumwa city, IA",41.02001,-92.4113,GeoNames 4870380,10.2,0,place
+3819620,Dickinson,ND,North Dakota,America/Denver,USC00322188,"Dickinson city, ND",46.87918,-102.78962,GeoNames 5688789,1.6,0,place
+5345005,Mercer Island,WA,Washington,America/Los_Angeles,USW00024234,"Mercer Island city, WA",47.57065,-122.22207,GeoNames 5803139,7.4,0,place
+0639122,Lafayette,CA,California,America/Los_Angeles,USC00041967,"Lafayette city, CA",37.88576,-122.11802,GeoNames 5364226,11.7,0,place
+3138295,Papillion,NE,Nebraska,America/Chicago,USC00253467,"Papillion city, NE",41.15444,-96.04224,GeoNames 5074792,12.6,0,place
+2516530,Dedham,MA,Massachusetts,America/New_York,USW00054704,"Dedham CDP, MA",42.24177,-71.16616,GeoNames 4934664,5.7,1,place
+3913190,Centerville,OH,Ohio,America/New_York,USW00053859,"Centerville city, OH",39.62839,-84.15938,GeoNames 4508204,6.9,0,place
+2931276,Hazelwood,MO,Missouri,America/Chicago,USW00013994,"Hazelwood city, MO",38.77144,-90.37095,GeoNames 4389967,2.1,0,place
+5126496,Fairfax,VA,Virginia,America/New_York,USC00448737,"Fairfax city, VA",38.84622,-77.30637,GeoNames 4758023,5.3,0,place
+3223770,Enterprise,NV,Nevada,America/Los_Angeles,USC00264439,"Enterprise CDP, NV",36.02525,-115.24194,GeoNames 5503766,5.7,1,unknown
+3268585,Spring Valley,NV,Nevada,America/Los_Angeles,USC00264439,"Spring Valley CDP, NV",36.10803,-115.245,GeoNames 5512909,8.7,1,unknown
+3271400,Sunrise Manor,NV,Nevada,America/Los_Angeles,USC00265705,"Sunrise Manor CDP, NV",36.21108,-115.07306,GeoNames 5513343,4.7,1,unknown
+0471510,Surprise,AZ,Arizona,America/Phoenix,USC00029634,"Surprise city, AZ",33.63059,-112.33322,GeoNames 5316428,4.9,0,unknown
+1214400,Coral Springs,FL,Florida,America/New_York,USW00012885,"Coral Springs city, FL",26.27119,-80.2706,GeoNames 4151909,12.9,0,unknown
+4856348,Pearland,TX,Texas,America/Chicago,USW00012975,"Pearland city, TX",29.56357,-95.28605,GeoNames 4718097,6.6,0,unknown
+0617918,Daly City,CA,California,America/Los_Angeles,USC00047767,"Daly City city, CA",37.70577,-122.46192,GeoNames 5341430,4.6,0,unknown
+0633434,Hesperia,CA,California,America/Los_Angeles,USC00043937,"Hesperia city, CA",34.42639,-117.30088,GeoNames 5356576,3.3,0,unknown
+5164000,Portsmouth,VA,Virginia,America/New_York,USC00446147,"Portsmouth city, VA",36.83543,-76.29827,GeoNames 4779999,7.3,0,unknown
+0602553,Arden-Arcade,CA,California,America/Los_Angeles,USW00023271,"Arden-Arcade CDP, CA",38.6025,-121.37854,GeoNames 7260806,6.2,1,unknown
+0648256,Mission Viejo,CA,California,America/Los_Angeles,USC00044647,"Mission Viejo city, CA",33.60002,-117.672,GeoNames 5373763,11.8,0,unknown
+0633182,Hemet,CA,California,America/Los_Angeles,USC00047813,"Hemet city, CA",33.74761,-116.97307,GeoNames 5356277,5.4,0,unknown
+3413690,Clifton,NJ,New Jersey,America/New_York,USW00094741,"Clifton city, NJ",40.85843,-74.16376,GeoNames 5096699,8.7,0,unknown
+4810912,Bryan,TX,Texas,America/Chicago,USW00003904,"Bryan city, TX",30.67436,-96.36996,GeoNames 4677008,9.5,0,unknown
+0918430,Danbury,CT,Connecticut,America/New_York,USW00054734,"Danbury city, CT",41.39482,-73.45401,GeoNames 4832353,3.5,0,unknown
+0639496,Lake Forest,CA,California,America/Los_Angeles,USC00044303,"Lake Forest city, CA",33.64697,-117.68922,GeoNames 5364514,8.7,0,unknown
+1272145,Town 'n' Country,FL,Florida,America/New_York,USW00012842,"Town 'n' Country CDP, FL",28.01057,-82.57732,GeoNames 4175538,6.5,1,unknown
+2707966,Brooklyn Park,MN,Minnesota,America/Chicago,USW00094960,"Brooklyn Park city, MN",45.09413,-93.35634,GeoNames 5019335,3.6,0,unknown
+0651182,Newport Beach,CA,California,America/Los_Angeles,USC00046175,"Newport Beach city, CA",33.61891,-117.92895,GeoNames 5376890,4.6,0,unknown
+2686000,Westland,MI,Michigan,America/Detroit,USW00094847,"Westland city, MI",42.3242,-83.40021,GeoNames 5014681,11.8,0,unknown
+3725580,Gastonia,NC,North Carolina,America/New_York,USC00313356,"Gastonia city, NC",35.26208,-81.1873,GeoNames 4467732,4.0,0,unknown
+1232275,Homestead,FL,Florida,America/New_York,USC00084095,"Homestead city, FL",25.46872,-80.47756,GeoNames 4159050,8.1,0,unknown
+3650617,New Rochelle,NY,New York,America/New_York,USC00302129,"New Rochelle city, NY",40.91149,-73.78235,GeoNames 5128549,11.5,0,unknown
+0656700,Perris,CA,California,America/Los_Angeles,USW00023119,"Perris city, CA",33.78252,-117.22865,GeoNames 5382146,13.2,0,unknown
+1256825,Pine Hills,FL,Florida,America/New_York,USC00086634,"Pine Hills CDP, FL",28.55778,-81.4534,GeoNames 4168459,10.6,1,unknown
+3961000,Parma,OH,Ohio,America/New_York,USW00014820,"Parma city, OH",41.40477,-81.72291,GeoNames 5166177,11.5,0,unknown
+5353545,Pasco,WA,Washington,America/Los_Angeles,USW00024163,"Pasco city, WA",46.23958,-119.10057,GeoNames 5806298,3.3,0,unknown
+1236100,Kendall,FL,Florida,America/New_York,USW00012888,"Kendall CDP, FL",25.67927,-80.31727,GeoNames 4160711,12.1,1,unknown
+2751730,Plymouth,MN,Minnesota,America/Chicago,USC00215838,"Plymouth city, MN",45.01052,-93.45551,GeoNames 5041926,6.0,0,unknown
+1348288,Mableton,GA,Georgia,America/New_York,USC00095404,"Mableton city, GA",33.81872,-84.58243,GeoNames 4207226,3.9,0,unknown
+2688940,Wyoming,MI,Michigan,America/Detroit,USC00202375,"Wyoming city, MI",42.91336,-85.70531,GeoNames 5015618,8.0,0,unknown
+0611390,Carmichael,CA,California,America/Los_Angeles,USW00023271,"Carmichael CDP, CA",38.61713,-121.32828,GeoNames 5334336,10.3,1,unknown
+4848804,Missouri City,TX,Texas,America/Chicago,USW00012977,"Missouri City city, TX",29.61857,-95.53772,GeoNames 4711801,11.5,0,unknown
+0657456,Pittsburg,CA,California,America/Los_Angeles,USC00040232,"Pittsburg city, CA",38.02798,-121.88468,GeoNames 5383465,12.6,0,unknown
+3615000,Cheektowaga,NY,New York,America/New_York,USW00014733,"Cheektowaga CDP, NY",42.90339,-78.75475,GeoNames 5112375,5.2,1,unknown
+1239550,Lauderhill,FL,Florida,America/New_York,USW00012885,"Lauderhill city, FL",26.14036,-80.21338,GeoNames 4161625,7.6,0,unknown
+1270675,Tamarac,FL,Florida,America/New_York,USW00012885,"Tamarac city, FL",26.21286,-80.24977,GeoNames 4174738,8.1,0,unknown
+0410670,Casas Adobes,AZ,Arizona,America/Phoenix,USC00028796,"Casas Adobes CDP, AZ",32.32341,-110.9951,GeoNames 5288661,6.7,1,unknown
+5114440,Centreville,VA,Virginia,America/New_York,USW00093738,"Centreville CDP, VA",38.84039,-77.42888,GeoNames 4751839,11.6,1,unknown
+3419390,East Orange,NJ,New Jersey,America/New_York,USC00283704,"East Orange city, NJ",40.76732,-74.20487,GeoNames 5097441,4.9,0,unknown
+3665508,Schenectady,NY,New York,America/New_York,USW00014735,"Schenectady city, NY",42.81424,-73.93957,GeoNames 5136454,13.3,0,unknown
+5365922,South Hill,WA,Washington,America/Los_Angeles,USC00455224,"South Hill CDP, WA",47.14121,-122.27012,GeoNames 5811456,1.2,1,unknown
+0645022,Madera,CA,California,America/Los_Angeles,USW00093242,"Madera city, CA",36.96134,-120.06072,GeoNames 5369568,5.3,0,unknown
+0681204,Union City,CA,California,America/Los_Angeles,USC00043244,"Union City city, CA",37.59577,-122.01913,GeoNames 5404555,6.0,0,unknown
+1232610,Horizon West,FL,Florida,America/New_York,USC00086634,"Horizon West CDP, FL",28.43383,-81.6227,GeoNames 7315230,11.1,1,unknown
+1829898,Greenwood,IN,Indiana,America/Indiana/Indianapolis,USC00124272,"Greenwood city, IN",39.61366,-86.10665,GeoNames 4258313,11.9,0,unknown
+4875428,Victoria,TX,Texas,America/Chicago,USC00419361,"Victoria city, TX",28.80527,-97.0036,GeoNames 4739157,6.3,0,unknown
+2708794,Burnsville,MN,Minnesota,America/Chicago,USC00212737,"Burnsville city, MN",44.76774,-93.27772,GeoNames 5019767,13.8,0,unknown
+3676540,Utica,NY,New York,America/New_York,USW00094794,"Utica city, NY",43.1009,-75.23266,GeoNames 5142056,13.2,0,unknown
+4950150,Millcreek,UT,Utah,America/Denver,USC00421759,"Millcreek city, UT",40.68689,-111.87549,GeoNames 5778352,10.8,0,unknown
+0982660,West Hartford,CT,Connecticut,America/New_York,USW00014752,"West Hartford CDP, CT",41.76204,-72.74204,GeoNames 4845411,8.1,1,unknown
+3933012,Hamilton,OH,Ohio,America/New_York,USW00053855,"Hamilton city, OH",39.3995,-84.56134,GeoNames 4513575,5.0,0,unknown
+4049200,Moore,OK,Oklahoma,America/Chicago,USW00013967,"Moore city, OK",35.33951,-97.4867,GeoNames 4542975,11.7,0,unknown
+0658240,Porterville,CA,California,America/Los_Angeles,USC00047077,"Porterville city, CA",36.06523,-119.01677,GeoNames 5384471,0.4,0,unknown
+5338038,Lakewood,WA,Washington,America/Los_Angeles,USW00094274,"Lakewood city, WA",47.17176,-122.51846,GeoNames 5800420,11.5,0,unknown
+1235875,Jupiter,FL,Florida,America/New_York,USC00084461,"Jupiter town, FL",26.93422,-80.09421,GeoNames 4160610,9.1,0,unknown
+2621020,Dearborn Heights,MI,Michigan,America/Detroit,USC00202015,"Dearborn Heights city, MI",42.33698,-83.27326,GeoNames 4990512,3.5,0,unknown
+1254350,Palm Harbor,FL,Florida,America/New_York,USC00088824,"Palm Harbor CDP, FL",28.07807,-82.76371,GeoNames 4167545,8.3,1,unknown
+3476070,Vineland,NJ,New Jersey,America/New_York,USW00013735,"Vineland city, NJ",39.48623,-75.02573,GeoNames 4504621,13.7,0,unknown
+2906652,Blue Springs,MO,Missouri,America/Chicago,USW00053879,"Blue Springs city, MO",39.01695,-94.28161,GeoNames 4377664,10.0,0,unknown
+3709060,Burlington,NC,North Carolina,America/New_York,USC00311239,"Burlington city, NC",36.09569,-79.4378,GeoNames 4458228,4.1,0,unknown
+1271569,The Hammocks,FL,Florida,America/New_York,USW00012888,"The Hammocks CDP, FL",25.67149,-80.4445,GeoNames 4175117,2.9,1,unknown
+4975360,Taylorsville,UT,Utah,America/Denver,USC00427606,"Taylorsville city, UT",40.66772,-111.93883,GeoNames 5782476,12.0,0,unknown
+2471150,Severn,MD,Maryland,America/New_York,USW00093721,"Severn CDP, MD",39.13705,-76.6983,GeoNames 4369190,3.5,1,unknown
+1213275,Coconut Creek,FL,Florida,America/New_York,USW00092805,"Coconut Creek city, FL",26.25175,-80.17894,GeoNames 4151455,7.0,0,unknown
+2670760,St. Clair Shores,MI,Michigan,America/Detroit,USC00203477,"St. Clair Shores city, MI",42.49698,-82.88881,GeoNames 5010978,9.9,0,unknown
+2405950,Bel Air South,MD,Maryland,America/New_York,USW00013701,"Bel Air South CDP, MD",39.50506,-76.31977,GeoNames 7257992,13.4,1,unknown
+4839952,Kyle,TX,Texas,America/Chicago,USC00417983,"Kyle city, TX",29.98911,-97.87723,GeoNames 4703811,13.7,0,unknown
+3675021,Tonawanda Town,NY,New York,America/New_York,USC00306047,"Tonawanda Town CDP, NY",42.984997,-78.877969,Census,8.1,1,unknown
+4769420,Smyrna,TN,Tennessee,America/Chicago,USC00403465,"Smyrna town, TN",35.98284,-86.5186,GeoNames 4658590,12.9,0,unknown
+3458200,Perth Amboy,NJ,New Jersey,America/New_York,USC00286055,"Perth Amboy city, NJ",40.50677,-74.26542,GeoNames 5102578,13.8,0,unknown
+4858820,Port Arthur,TX,Texas,America/Chicago,USW00012917,"Port Arthur city, TX",29.88519,-93.94233,GeoNames 4720039,10.5,0,unknown
+1224562,Fountainebleau,FL,Florida,America/New_York,USW00012839,"Fountainebleau CDP, FL",25.77288,-80.34783,GeoNames 4156091,3.7,1,unknown
+2513660,Chicopee,MA,Massachusetts,America/New_York,USW00014775,"Chicopee city, MA",42.1487,-72.60787,GeoNames 4933002,9.0,0,unknown
+1378800,Valdosta,GA,Georgia,America/New_York,USW00093845,"Valdosta city, GA",30.83334,-83.28032,GeoNames 4228147,5.7,0,unknown
+1278275,Winter Haven,FL,Florida,America/New_York,USW00012876,"Winter Haven city, FL",28.02224,-81.73286,GeoNames 4178552,4.9,0,unknown
+1775484,Tinley Park,IL,Illinois,America/Chicago,USC00116616,"Tinley Park village, IL",41.57337,-87.78449,GeoNames 4913723,12.3,0,unknown
+0614890,Colton,CA,California,America/Los_Angeles,USC00047473,"Colton city, CA",34.0739,-117.31365,GeoNames 5338783,12.7,0,unknown
+3770540,Wake Forest,NC,North Carolina,America/New_York,USC00312993,"Wake Forest town, NC",35.97987,-78.50972,GeoNames 4497290,12.9,0,unknown
+1236062,Kendale Lakes,FL,Florida,America/New_York,USC00085667,"Kendale Lakes CDP, FL",25.70816,-80.407,GeoNames 4160705,5.7,1,unknown
+0411230,Catalina Foothills,AZ,Arizona,America/Phoenix,USC00028796,"Catalina Foothills CDP, AZ",32.29785,-110.9187,GeoNames 5288786,3.0,1,unknown
+4101650,Aloha,OR,Oregon,America/Los_Angeles,USC00355945,"Aloha CDP, OR",45.49428,-122.86705,GeoNames 5711099,2.2,1,unknown
+1276075,Westchester,FL,Florida,America/New_York,USC00085667,"Westchester CDP, FL",25.75482,-80.32727,GeoNames 4177965,5.6,1,unknown
+3479610,West New York,NJ,New Jersey,America/New_York,USW00094728,"West New York town, NJ",40.78788,-74.01431,GeoNames 5106292,3.9,0,unknown
+3949840,Middletown,OH,Ohio,America/New_York,USC00332928,"Middletown city, OH",39.51506,-84.39828,GeoNames 4518264,8.0,0,unknown
+5308850,Burien,WA,Washington,America/Los_Angeles,USW00024233,"Burien city, WA",47.47038,-122.34679,GeoNames 5788516,3.8,0,unknown
+1214895,Country Club,FL,Florida,America/New_York,USW00012882,"Country Club CDP, FL",25.94815,-80.317,GeoNames 4152093,5.9,1,unknown
+1838358,Jeffersonville,IN,Indiana,America/Kentucky/Louisville,USC00154955,"Jeffersonville city, IN",38.27757,-85.73718,GeoNames 4259671,4.8,0,unknown
+0947515,Milford,CT,Connecticut,America/New_York,USW00094702,"Milford city (balance), CT",41.225549,-73.062485,Census,9.3,0,unknown
+1849932,Mishawaka,IN,Indiana,America/Indiana/Indianapolis,USC00128437,"Mishawaka city, IN",41.66199,-86.15862,GeoNames 4923670,8.6,0,unknown
+0922700,East Hartford,CT,Connecticut,America/New_York,USW00014752,"East Hartford CDP, CT",41.78232,-72.61203,GeoNames 4833403,6.1,1,unknown
+3954040,Newark,OH,Ohio,America/New_York,USC00335747,"Newark city, OH",40.05812,-82.40126,GeoNames 5164466,3.4,0,unknown
+3637737,Irondequoit,NY,New York,America/New_York,USW00014768,"Irondequoit CDP, NY",43.2134,-77.57972,GeoNames 5122331,13.3,1,unknown
+4920120,Draper,UT,Utah,America/Denver,USC00420061,"Draper city, UT",40.52467,-111.86382,GeoNames 5774001,10.3,0,unknown
+4953230,Murray,UT,Utah,America/Denver,USC00421759,"Murray city, UT",40.66689,-111.88799,GeoNames 5778755,10.3,0,unknown
+1270700,Tamiami,FL,Florida,America/New_York,USC00085667,"Tamiami CDP, FL",25.75871,-80.39839,GeoNames 4174744,1.5,1,unknown
+2456337,North Bethesda,MD,Maryland,America/New_York,USC00187705,"North Bethesda CDP, MD",39.04455,-77.11887,GeoNames 4363843,6.8,1,unknown
+2913600,Chesterfield,MO,Missouri,America/Chicago,USC00237398,"Chesterfield city, MO",38.66311,-90.57707,GeoNames 4381072,5.3,0,unknown
+0612524,Ceres,CA,California,America/Los_Angeles,USW00023258,"Ceres city, CA",37.59493,-120.95771,GeoNames 5335650,3.3,0,unknown
+3774540,Wilson,NC,North Carolina,America/New_York,USC00319476,"Wilson city, NC",35.72127,-77.91554,GeoNames 4499389,4.1,0,unknown
+0651924,North Highlands,CA,California,America/Los_Angeles,USW00023271,"North Highlands CDP, CA",38.68574,-121.37217,GeoNames 5377640,15.0,1,unknown
+4835528,Huntsville,TX,Texas,America/Chicago,USC00414382,"Huntsville city, TX",30.72353,-95.55078,GeoNames 4699540,2.1,0,unknown
+3283800,Whitney,NV,Nevada,America/Los_Angeles,USW00023169,"Whitney CDP, NV",36.09831,-115.0363,GeoNames 5515110,11.8,1,unknown
+3904720,Beavercreek,OH,Ohio,America/New_York,USC00332067,"Beavercreek city, OH",39.70923,-84.06327,GeoNames 4506008,12.5,0,unknown
+2669800,Roseville,MI,Michigan,America/Detroit,USC00203477,"Roseville city, MI",42.49726,-82.93714,GeoNames 5007655,10.7,0,unknown
+0650916,Newark,CA,California,America/Los_Angeles,USC00046144,"Newark city, CA",37.52966,-122.04024,GeoNames 5376803,1.8,0,unknown
+3975098,Strongsville,OH,Ohio,America/New_York,USW00014820,"Strongsville city, OH",41.3145,-81.83569,GeoNames 5173237,11.2,0,unknown
+3465790,Sayreville,NJ,New Jersey,America/New_York,USC00286055,"Sayreville borough, NJ",40.45927,-74.36098,GeoNames 5104404,5.4,0,unknown
+3680907,West Seneca,NY,New York,America/New_York,USW00014733,"West Seneca CDP, NY",42.85006,-78.79975,GeoNames 5143992,12.1,1,unknown
+1249425,North Lauderdale,FL,Florida,America/New_York,USW00012885,"North Lauderdale city, FL",26.2173,-80.22588,GeoNames 4166222,5.9,0,unknown
+3925970,Fairfield,OH,Ohio,America/New_York,USW00053855,"Fairfield city, OH",39.34589,-84.5605,GeoNames 4511283,3.7,0,unknown
+4741520,Lebanon,TN,Tennessee,America/Chicago,USC00405108,"Lebanon city, TN",36.20811,-86.2911,GeoNames 4636045,3.4,0,unknown
+1250575,Oakland Park,FL,Florida,America/New_York,USW00012885,"Oakland Park city, FL",26.17231,-80.13199,GeoNames 4166638,4.7,0,unknown
+1227322,Greenacres,FL,Florida,America/New_York,USW00012844,"Greenacres city, FL",26.626765,-80.137019,Census,7.4,0,unknown
+0621782,El Centro,CA,California,America/Los_Angeles,USC00042713,"El Centro city, CA",32.792,-115.56305,GeoNames 5345609,2.8,0,unknown
+3627485,Freeport,NY,New York,America/New_York,USC00306138,"Freeport village, NY",40.6576,-73.58318,GeoNames 5117949,4.6,0,unknown
+2200975,Alexandria,LA,Louisiana,America/Chicago,USC00160098,"Alexandria city, LA",31.31129,-92.44514,GeoNames 4314550,1.8,0,unknown
+4866128,Schertz,TX,Texas,America/Chicago,USC00416276,"Schertz city, TX",29.55217,-98.26973,GeoNames 4727326,15.8,0,unknown
+3634374,Hicksville,NY,New York,America/New_York,USC00305377,"Hicksville CDP, NY",40.76843,-73.52513,GeoNames 5120656,8.8,1,unknown
+3679246,West Babylon,NY,New York,America/New_York,USW00054787,"West Babylon CDP, NY",40.71816,-73.35429,GeoNames 5143630,5.6,1,unknown
+3936610,Huber Heights,OH,Ohio,America/New_York,USW00093815,"Huber Heights city, OH",39.84395,-84.12466,GeoNames 4514746,10.6,0,unknown
+5356695,Puyallup,WA,Washington,America/Los_Angeles,USC00455224,"Puyallup city, WA",47.18538,-122.2929,GeoNames 5807575,6.2,0,unknown
+2505595,Beverly,MA,Massachusetts,America/New_York,USC00190593,"Beverly city, MA",42.55843,-70.88005,GeoNames 4930505,4.8,0,unknown
+1258975,Princeton,FL,Florida,America/New_York,USC00087020,"Princeton CDP, FL",25.53844,-80.40894,GeoNames 4169345,5.5,1,unknown
+3733560,Indian Trail,NC,North Carolina,America/New_York,USW00053872,"Indian Trail town, NC",35.07681,-80.66924,GeoNames 4472687,8.0,0,unknown
+1273172,University,FL,Florida,America/New_York,USW00012841,"University CDP, FL",28.590089,-81.19907,Census,14.0,1,unknown
+1949485,Marion,IA,Iowa,America/Chicago,USC00131319,"Marion city, IA",42.03417,-91.59768,GeoNames 4866263,1.9,0,unknown
+1228452,Hallandale Beach,FL,Florida,America/New_York,USC00084050,"Hallandale Beach city, FL",25.9812,-80.14838,GeoNames 4157898,5.4,0,unknown
+0126896,Florence,AL,Alabama,America/Chicago,USW00063894,"Florence city, AL",34.79981,-87.67725,GeoNames 4062577,4.5,0,unknown
+2538715,Marlborough,MA,Massachusetts,America/New_York,USC00194580,"Marlborough city, MA",42.34593,-71.55229,GeoNames 4943170,12.9,0,unknown
+3966390,Reynoldsburg,OH,Ohio,America/New_York,USW00014821,"Reynoldsburg city, OH",39.95479,-82.81212,GeoNames 4522411,7.1,0,unknown
+1765442,Romeoville,IL,Illinois,America/Chicago,USC00117457,"Romeoville village, IL",41.64753,-88.08951,GeoNames 4908068,4.8,0,unknown
+4827648,Friendswood,TX,Texas,America/Chicago,USW00012975,"Friendswood city, TX",29.5294,-95.20104,GeoNames 4692521,4.1,0,unknown
+1257550,Plant City,FL,Florida,America/New_York,USC00087205,"Plant City city, FL",28.01888,-82.11469,GeoNames 4168773,2.4,0,unknown
+2426600,Essex,MD,Maryland,America/New_York,USW00093784,"Essex CDP, MD",39.30927,-76.47496,GeoNames 4354428,11.9,1,unknown
+1719161,DeKalb,IL,Illinois,America/Chicago,USC00112223,"DeKalb city, IL",41.92947,-88.75036,GeoNames 4889553,2.2,0,unknown
+2486475,Woodlawn,MD,Maryland,America/New_York,USW00093784,"Woodlawn CDP, MD",39.32288,-76.72803,GeoNames 4374054,11.2,1,unknown
+5337900,Lake Stevens,WA,Washington,America/Los_Angeles,USC00452675,"Lake Stevens city, WA",48.0151,-122.06374,GeoNames 5800317,10.7,0,unknown
+1273700,Valrico,FL,Florida,America/New_York,USC00087205,"Valrico CDP, FL",27.93789,-82.23644,GeoNames 4176318,13.3,1,unknown
+4056650,Owasso,OK,Oklahoma,America/Chicago,USW00013968,"Owasso city, OK",36.26954,-95.85471,GeoNames 4547407,8.3,0,unknown
+3424420,Fort Lee,NJ,New Jersey,America/New_York,USW00094741,"Fort Lee borough, NJ",40.85093,-73.97014,GeoNames 5098135,7.7,0,unknown
+0956200,Norwich,CT,Connecticut,America/New_York,USC00065910,"Norwich city, CT",41.52426,-72.07591,GeoNames 4839843,0.9,0,unknown
+1523150,Kailua,HI,Hawaii,Pacific/Honolulu,USC00519523,"Kailua CDP, HI",21.40241,-157.74054,GeoNames 5847486,8.0,1,unknown
+3618157,Coram,NY,New York,America/New_York,USC00305606,"Coram CDP, NY",40.86871,-73.00149,GeoNames 5113694,7.3,1,unknown
+1711332,Carol Stream,IL,Illinois,America/Chicago,USW00094892,"Carol Stream village, IL",41.91253,-88.13479,GeoNames 4886662,9.2,0,unknown
+2647800,Lincoln Park,MI,Michigan,America/Detroit,USC00202015,"Lincoln Park city, MI",42.25059,-83.17854,GeoNames 4999311,9.1,0,unknown
+4138500,Keizer,OR,Oregon,America/Los_Angeles,USW00024232,"Keizer city, OR",44.99012,-123.02621,GeoNames 5734711,9.7,0,unknown
+1278325,Winter Springs,FL,Florida,America/New_York,USW00012854,"Winter Springs city, FL",28.69889,-81.30812,GeoNames 4178573,11.0,0,unknown
+1267575,South Miami Heights,FL,Florida,America/New_York,USC00087020,"South Miami Heights CDP, FL",25.59761,-80.38061,GeoNames 4173497,5.8,1,unknown
+5353335,Parkland,WA,Washington,America/Los_Angeles,USC00458278,"Parkland CDP, WA",47.15538,-122.43401,GeoNames 5806253,10.3,1,unknown
+1260975,Riviera Beach,FL,Florida,America/New_York,USC00086764,"Riviera Beach city, FL",26.77534,-80.0581,GeoNames 4170174,10.6,0,unknown
+3402080,Atlantic City,NJ,New Jersey,America/New_York,USW00013724,"Atlantic City city, NJ",39.36415,-74.42306,GeoNames 4500546,1.7,0,unknown
+1781087,Wheeling,IL,Illinois,America/Chicago,USW00004838,"Wheeling village, IL",42.13919,-87.92896,GeoNames 4916311,2.9,0,unknown
+1325720,East Point,GA,Georgia,America/New_York,USW00013874,"East Point city, GA",33.67955,-84.43937,GeoNames 4192674,5.5,0,unknown
+1861092,Portage,IN,Indiana,America/Chicago,USC00124244,"Portage city, IN",41.57587,-87.17615,GeoNames 4925006,9.6,0,unknown
+5340245,Longview,WA,Washington,America/Los_Angeles,USC00454769,"Longview city, WA",46.13817,-122.93817,GeoNames 5801617,2.2,0,unknown
+0600296,Adelanto,CA,California,America/Los_Angeles,USC00049325,"Adelanto city, CA",34.58277,-117.40922,GeoNames 5322400,12.2,0,unknown
+3516420,Clovis,NM,New Mexico,America/Denver,USC00291939,"Clovis city, NM",34.4048,-103.20523,GeoNames 5462393,2.7,0,unknown
+4960930,Pleasant Grove,UT,Utah,America/Denver,USC00426919,"Pleasant Grove city, UT",40.36412,-111.73854,GeoNames 5779816,0.6,0,unknown
+0470320,Sun City,AZ,Arizona,America/Phoenix,USC00029634,"Sun City CDP, AZ",33.59754,-112.27182,GeoNames 5316201,2.8,1,unknown
+1528250,Kaneohe,HI,Hawaii,Pacific/Honolulu,USC00513117,"Kaneohe CDP, HI",21.39994,-157.79895,GeoNames 5848189,2.6,1,unknown
+5531175,Greenfield,WI,Wisconsin,America/Chicago,USC00473391,"Greenfield city, WI",42.9614,-88.01259,GeoNames 5255068,3.0,0,unknown
+5558800,Oak Creek,WI,Wisconsin,America/Chicago,USC00477964,"Oak Creek city, WI",42.88585,-87.86314,GeoNames 5265228,2.0,0,unknown
+3574520,South Valley,NM,New Mexico,America/Denver,USC00290231,"South Valley CDP, NM",35.01005,-106.67808,GeoNames 5492450,1.9,1,unknown
+3284600,Winchester,NV,Nevada,America/Los_Angeles,USW00023169,"Winchester CDP, NV",36.12997,-115.11889,GeoNames 5515345,7.6,1,unknown
+0646114,Martinez,CA,California,America/Los_Angeles,USC00045378,"Martinez city, CA",38.01937,-122.13413,GeoNames 5370868,1.9,0,unknown
+3608257,Brighton,NY,New York,America/New_York,USW00014768,"Brighton CDP, NY",43.117503,-77.583484,Census,7.6,1,unknown
+1210825,Carrollwood,FL,Florida,America/New_York,USW00012842,"Carrollwood CDP, FL",28.05002,-82.49287,GeoNames 4150115,10.8,1,unknown
+3956966,North Ridgeville,OH,Ohio,America/New_York,USC00332599,"North Ridgeville city, OH",41.38949,-82.01903,GeoNames 5164903,3.2,0,unknown
+3617530,Commack,NY,New York,America/New_York,USC00301309,"Commack CDP, NY",40.84288,-73.29289,GeoNames 5113412,8.1,1,unknown
+5158472,Oakton,VA,Virginia,America/New_York,USC00448737,"Oakton CDP, VA",38.88095,-77.30082,GeoNames 4776970,1.6,1,unknown
+3624273,Elmont,NY,New York,America/New_York,USW00094789,"Elmont CDP, NY",40.70094,-73.71291,GeoNames 5116508,8.1,1,unknown
+1239525,Lauderdale Lakes,FL,Florida,America/New_York,USW00012885,"Lauderdale Lakes city, FL",26.16647,-80.20838,GeoNames 4161616,5.1,0,unknown
+4865516,San Juan,TX,Texas,America/Chicago,USC00415701,"San Juan city, TX",26.18924,-98.15529,GeoNames 4726440,9.6,0,unknown
+4872368,Texarkana,TX,Texas,America/Chicago,USC00418942,"Texarkana city, TX",33.42513,-94.04769,GeoNames 4736096,3.0,0,unknown
+1236121,Kendall West,FL,Florida,America/New_York,USW00012888,"Kendall West CDP, FL",25.7065,-80.4388,GeoNames 7260327,6.6,1,unknown
+2731076,Inver Grove Heights,MN,Minnesota,America/Chicago,USW00014927,"Inver Grove Heights city, MN",44.84802,-93.04272,GeoNames 5031412,9.4,0,unknown
+4254656,Norristown,PA,Pennsylvania,America/New_York,USC00366370,"Norristown borough, PA",40.1215,-75.3399,GeoNames 5203506,1.3,0,unknown
+1220108,Egypt Lake-Leto,FL,Florida,America/New_York,USW00012842,"Egypt Lake-Leto CDP, FL",28.01769,-82.50619,GeoNames 4154280,7.1,1,unknown
+4972280,Springville,UT,Utah,America/Denver,USC00427064,"Springville city, UT",40.16523,-111.61075,GeoNames 5781993,9.6,0,unknown
+0862220,Pueblo West,CO,Colorado,America/Denver,USC00056765,"Pueblo West CDP, CO",38.346666,-104.68259,Census,10.1,1,unknown
+3422470,Fair Lawn,NJ,New Jersey,America/New_York,USW00094741,"Fair Lawn borough, NJ",40.94038,-74.13181,GeoNames 5097773,11.7,0,unknown
+1260230,Richmond West,FL,Florida,America/New_York,USC00087020,"Richmond West CDP, FL",25.6105,-80.42971,GeoNames 4170005,3.2,1,unknown
+0976500,Torrington,CT,Connecticut,America/New_York,USC00060227,"Torrington city, CT",41.80065,-73.12122,GeoNames 4844309,10.4,0,unknown
+5126875,Fair Oaks,VA,Virginia,America/New_York,USC00448737,"Fair Oaks CDP, VA",38.865,-77.369,GeoNames 4758010,7.5,1,unknown
+2573405,Watertown,MA,Massachusetts,America/New_York,USC00193890,"Watertown city, MA",42.37093,-71.18283,GeoNames 4954611,9.0,0,unknown
+1700243,Addison,IL,Illinois,America/Chicago,USW00094846,"Addison village, IL",41.9317,-87.98896,GeoNames 4882920,8.4,0,unknown
+1206575,Biscayne Gardens,FL,Florida,America/New_York,USC00086315,"Biscayne Gardens CDP, FL",25.91343,-80.21033,GeoNames 4147979,4.1,1,unknown
+1254700,Panama City,FL,Florida,America/Chicago,USC00086842,"Panama City city, FL",30.15946,-85.65983,GeoNames 4167694,10.0,0,unknown
+0640326,La Presa,CA,California,America/Los_Angeles,USC00041758,"La Presa CDP, CA",32.70811,-116.99725,GeoNames 5364059,11.2,1,unknown
+2416875,Chillum,MD,Maryland,America/New_York,USC00186350,"Chillum CDP, MD",38.96372,-76.99081,GeoNames 4351383,5.9,1,unknown
+0653448,Oildale,CA,California,America/Los_Angeles,USC00040444,"Oildale CDP, CA",35.41968,-119.01955,GeoNames 5378870,2.8,1,unknown
+1214125,Cooper City,FL,Florida,America/New_York,USW00092809,"Cooper City city, FL",26.05731,-80.27172,GeoNames 4151824,7.2,0,unknown
+1646540,Lewiston,ID,Idaho,America/Los_Angeles,USW00024149,"Lewiston city, ID",46.41655,-117.01766,GeoNames 5598538,4.7,0,unknown
+3925914,Fairborn,OH,Ohio,America/New_York,USC00335786,"Fairborn city, OH",39.82089,-84.01938,GeoNames 4511263,12.4,0,unknown
+0437620,Kingman,AZ,Arizona,America/Phoenix,USW00093167,"Kingman city, AZ",35.18944,-114.05301,GeoNames 5301067,13.3,0,unknown
+4845072,Lufkin,TX,Texas,America/Chicago,USW00093987,"Lufkin city, TX",31.33824,-94.7291,GeoNames 4708308,11.6,0,unknown
+1373256,Statesboro,GA,Georgia,America/New_York,USC00091266,"Statesboro city, GA",32.44879,-81.78317,GeoNames 4224413,13.0,0,unknown
+4832312,Harker Heights,TX,Texas,America/Chicago,USC00414792,"Harker Heights city, TX",31.08351,-97.65974,GeoNames 4696202,3.6,0,unknown
+0684592,Westmont,CA,California,America/Los_Angeles,USW00003167,"Westmont CDP, CA",33.9414,-118.3023,GeoNames 5408431,3.6,1,unknown
+2453325,Montgomery Village,MD,Maryland,America/New_York,USC00182336,"Montgomery Village CDP, MD",39.17677,-77.19526,GeoNames 4362743,10.3,1,unknown
+3983622,Westlake,OH,Ohio,America/New_York,USW00014820,"Westlake city, OH",41.45532,-81.91792,GeoNames 5176517,6.7,0,unknown
+2624290,Eastpointe,MI,Michigan,America/Detroit,USC00203477,"Eastpointe city, MI",42.46837,-82.95547,GeoNames 4991735,8.7,0,unknown
+1783245,Woodridge,IL,Illinois,America/Chicago,USC00115097,"Woodridge village, IL",41.74697,-88.05034,GeoNames 4917089,7.6,0,unknown
+0100820,Alabaster,AL,Alabama,America/Chicago,USW00053864,"Alabaster city, AL",33.24428,-86.81638,GeoNames 4829762,8.0,0,unknown
+1276487,West Little River,FL,Florida,America/New_York,USC00083909,"West Little River CDP, FL",25.85704,-80.23699,GeoNames 4177865,6.6,1,unknown
+4866644,Seguin,TX,Texas,America/Chicago,USW00012971,"Seguin city, TX",29.56884,-97.96473,GeoNames 4727756,16.2,0,unknown
+0819150,Dakota Ridge,CO,Colorado,America/Denver,USC00055402,"Dakota Ridge CDP, CO",39.61638,-105.13934,GeoNames 13607888,6.3,1,unknown
+1350036,Martinez,GA,Georgia,America/New_York,USW00013837,"Martinez CDP, GA",33.51736,-82.07567,GeoNames 4207981,6.6,1,unknown
+5161832,Petersburg,VA,Virginia,America/New_York,USC00446656,"Petersburg city, VA",37.22793,-77.40193,GeoNames 4778626,1.5,0,unknown
+2461400,Pikesville,MD,Maryland,America/New_York,USW00093784,"Pikesville CDP, MD",39.37427,-76.72247,GeoNames 4365387,14.2,1,unknown
+1219206,East Lake,FL,Florida,America/New_York,USC00088824,"East Lake CDP, FL",28.11085,-82.69482,GeoNames 4154008,7.4,1,unknown
+0840377,Ken Caryl,CO,Colorado,America/Denver,USC00055402,"Ken Caryl CDP, CO",39.57582,-105.11221,GeoNames 5427207,6.4,1,unknown
+0618996,Desert Hot Springs,CA,California,America/Los_Angeles,USC00045860,"Desert Hot Springs city, CA",33.96173,-116.50353,GeoNames 5342710,14.9,0,unknown
+4206064,Bethel Park,PA,Pennsylvania,America/New_York,USW00014762,"Bethel Park municipality, PA",40.32757,-80.0395,GeoNames 5180199,10.4,0,unknown
+5317635,Des Moines,WA,Washington,America/Los_Angeles,USW00024233,"Des Moines city, WA",47.40177,-122.32429,GeoNames 5792244,4.8,0,unknown
+1729730,Glendale Heights,IL,Illinois,America/Chicago,USC00115097,"Glendale Heights village, IL",41.9146,-88.06486,GeoNames 4832038,11.3,0,unknown
+2127982,Florence,KY,Kentucky,America/New_York,USW00093814,"Florence city, KY",38.99895,-84.62661,GeoNames 4291945,6.3,0,unknown
+3425770,Garfield,NJ,New Jersey,America/New_York,USW00094741,"Garfield city, NJ",40.88149,-74.1132,GeoNames 5098343,5.6,0,unknown
+3441310,Long Branch,NJ,New Jersey,America/New_York,USC00284987,"Long Branch city, NJ",40.30428,-73.99236,GeoNames 5100619,1.1,0,unknown
+4500550,Aiken,SC,South Carolina,America/New_York,USC00380074,"Aiken city, SC",33.56042,-81.71955,GeoNames 4569067,7.9,0,unknown
+2707948,Brooklyn Center,MN,Minnesota,America/Chicago,USW00094960,"Brooklyn Center city, MN",45.07608,-93.33273,GeoNames 5019330,2.1,0,unknown
+5362288,SeaTac,WA,Washington,America/Los_Angeles,USW00024233,"SeaTac city, WA",47.44846,-122.29217,GeoNames 5809805,1.7,0,unknown
+5175376,Sterling,VA,Virginia,America/New_York,USC00448084,"Sterling CDP, VA",39.00622,-77.4286,GeoNames 4787534,6.0,1,unknown
+2236255,Houma,LA,Louisiana,America/Chicago,USC00164407,"Houma city, LA",29.59577,-90.71953,GeoNames 4328010,10.6,0,unknown
+0603162,Atwater,CA,California,America/Los_Angeles,USC00045532,"Atwater city, CA",37.34772,-120.60908,GeoNames 5325187,10.5,0,unknown
+0623462,Fallbrook,CA,California,America/Los_Angeles,USW00053151,"Fallbrook CDP, CA",33.37642,-117.25115,GeoNames 5347578,9.0,1,unknown
+1238813,Lakeside,FL,Florida,America/New_York,USW00093837,"Lakeside CDP, FL",30.12996,-81.76815,GeoNames 4161461,15.1,1,unknown
+1238350,Lake Magdalene,FL,Florida,America/New_York,USW00012842,"Lake Magdalene CDP, FL",28.07418,-82.47176,GeoNames 4161313,14.2,1,unknown
+0673696,Spring Valley,CA,California,America/Los_Angeles,USC00042706,"Spring Valley CDP, CA",32.74477,-116.99892,GeoNames 5398277,9.1,1,unknown
+3604935,Bay Shore,NY,New York,America/New_York,USC00302151,"Bay Shore CDP, NY",40.7251,-73.24539,GeoNames 5108169,13.0,1,unknown
+1245100,Miami Lakes,FL,Florida,America/New_York,USW00012882,"Miami Lakes town, FL",25.90871,-80.30866,GeoNames 4164186,2.8,0,unknown
+4750280,Morristown,TN,Tennessee,America/New_York,USC00406271,"Morristown city, TN",36.21398,-83.29489,GeoNames 4642938,3.5,0,unknown
+3759280,Sanford,NC,North Carolina,America/New_York,USC00317656,"Sanford city, NC",35.47988,-79.1803,GeoNames 4490329,13.5,0,unknown
+5184368,West Falls Church,VA,Virginia,America/New_York,USC00448737,"West Falls Church CDP, VA",38.86484,-77.18787,GeoNames 7258780,9.3,1,unknown
+0155200,Northport,AL,Alabama,America/Chicago,USW00073801,"Northport city, AL",33.22901,-87.57723,GeoNames 4080555,2.3,0,unknown
+2546598,North Attleborough Town,MA,Massachusetts,America/New_York,USC00379423,"North Attleborough Town city, MA",41.969883,-71.334531,Census,13.0,0,unknown
+3957008,North Royalton,OH,Ohio,America/New_York,USW00014820,"North Royalton city, OH",41.31366,-81.72457,GeoNames 5164916,15.8,0,unknown
+2137918,Hopkinsville,KY,Kentucky,America/Chicago,USC00153994,"Hopkinsville city, KY",36.86561,-87.49117,GeoNames 4295251,3.2,0,unknown
+3627309,Franklin Square,NY,New York,America/New_York,USC00305377,"Franklin Square CDP, NY",40.70732,-73.67596,GeoNames 5117891,5.6,1,unknown
+0952210,Newington,CT,Connecticut,America/New_York,USW00014752,"Newington CDP, CT",41.69788,-72.72371,GeoNames 4839497,7.4,1,unknown
+0639220,Laguna Hills,CA,California,America/Los_Angeles,USC00044647,"Laguna Hills city, CA",33.61252,-117.71283,GeoNames 5364306,9.8,0,unknown
+2460275,Parkville,MD,Maryland,America/New_York,USW00093784,"Parkville CDP, MD",39.37733,-76.53969,GeoNames 4364946,12.2,1,unknown
+1274200,Vero Beach South,FL,Florida,America/New_York,USC00089219,"Vero Beach South CDP, FL",27.61638,-80.41308,GeoNames 7260233,4.2,1,unknown
+1278300,Winter Park,FL,Florida,America/New_York,USW00012841,"Winter Park city, FL",28.6,-81.33924,GeoNames 4178560,6.1,0,unknown
+0553390,Paragould,AR,Arkansas,America/Chicago,USC00035563,"Paragould city, AR",36.0584,-90.49733,GeoNames 4125388,2.8,0,unknown
+3653682,North Tonawanda,NY,New York,America/New_York,USC00306047,"North Tonawanda city, NY",43.03867,-78.8642,GeoNames 5129245,2.1,0,unknown
+3903184,Austintown,OH,Ohio,America/New_York,USC00338769,"Austintown CDP, OH",41.10172,-80.76452,GeoNames 5146256,11.8,1,unknown
+4006400,Bixby,OK,Oklahoma,America/Chicago,USW00053908,"Bixby city, OK",35.94204,-95.88332,GeoNames 4530801,14.1,0,unknown
+3461530,Rahway,NJ,New Jersey,America/New_York,USC00282023,"Rahway city, NJ",40.60816,-74.27765,GeoNames 5103055,7.6,0,unknown
+2526150,Gloucester,MA,Massachusetts,America/New_York,USC00190593,"Gloucester city, MA",42.61405,-70.66313,GeoNames 4937829,14.5,0,unknown
+1222275,Ferry Pass,FL,Florida,America/Chicago,USC00086999,"Ferry Pass CDP, FL",30.5102,-87.21247,GeoNames 4155017,2.6,1,unknown
+4947290,Magna,UT,Utah,America/Denver,USC00423097,"Magna metro township, UT",40.70911,-112.10161,GeoNames 5777793,8.3,0,unknown
+3632402,Harrison,NY,New York,America/New_York,USW00094745,"Harrison village, NY",40.96899,-73.71263,GeoNames 5120095,10.9,0,unknown
+2947180,Mehlville,MO,Missouri,America/Chicago,USC00111160,"Mehlville CDP, MO",38.50839,-90.32289,GeoNames 4397962,12.9,1,unknown
+2612060,Burton,MI,Michigan,America/Detroit,USC00201150,"Burton city, MI",42.99947,-83.61634,GeoNames 4987482,7.8,0,unknown
+1728326,Galesburg,IL,Illinois,America/Chicago,USC00113320,"Galesburg city, IL",40.94782,-90.37124,GeoNames 4893392,1.2,0,unknown
+0119648,Daphne,AL,Alabama,America/Chicago,USW00063869,"Daphne city, AL",30.60353,-87.9036,GeoNames 4058219,6.7,0,unknown
+2960788,Raytown,MO,Missouri,America/Chicago,USW00053879,"Raytown city, MO",39.00862,-94.46356,GeoNames 4405188,9.6,0,unknown
+5351795,Orchards,WA,Washington,America/Los_Angeles,USC00450482,"Orchards CDP, WA",45.688966,-122.530623,Census,9.2,1,unknown
+2139142,Independence,KY,Kentucky,America/New_York,USW00093814,"Independence city, KY",38.94312,-84.54411,GeoNames 4295776,15.7,0,unknown
+3712860,Clayton,NC,North Carolina,America/New_York,USC00311820,"Clayton town, NC",35.65071,-78.45639,GeoNames 4460943,1.3,0,unknown
+2659920,Oak Park,MI,Michigan,America/Detroit,USC00202016,"Oak Park city, MI",42.45948,-83.18271,GeoNames 5004188,12.5,0,unknown
+2473650,South Laurel,MD,Maryland,America/New_York,USC00185111,"South Laurel CDP, MD",39.06983,-76.85025,GeoNames 4369978,4.6,1,unknown
+3929428,Garfield Heights,OH,Ohio,America/New_York,USW00004853,"Garfield Heights city, OH",41.417,-81.60596,GeoNames 5155499,12.9,0,unknown
+1226300,Golden Gate,FL,Florida,America/New_York,USC00086078,"Golden Gate CDP, FL",26.18787,-81.69509,GeoNames 4156920,2.7,1,unknown
+0534750,Jacksonville,AR,Arkansas,America/Chicago,USW00003952,"Jacksonville city, AR",34.8662,-92.11015,GeoNames 4116315,14.2,0,unknown
+2140222,Jeffersontown,KY,Kentucky,America/Kentucky/Louisville,USW00013810,"Jeffersontown city, KY",38.19424,-85.5644,GeoNames 4296218,9.4,0,unknown
+0568810,Texarkana,AR,Arkansas,America/Chicago,USW00013977,"Texarkana city, AR",33.44179,-94.03769,GeoNames 4133367,3.1,0,unknown
+0102956,Athens,AL,Alabama,America/Chicago,USC00010390,"Athens city, AL",34.80243,-86.97219,GeoNames 4830668,3.6,0,unknown
+1212425,Citrus Park,FL,Florida,America/New_York,USW00012842,"Citrus Park CDP, FL",28.07835,-82.56982,GeoNames 4151157,13.3,1,unknown
+1741183,Lake in the Hills,IL,Illinois,America/Chicago,USC00112048,"Lake in the Hills village, IL",42.18169,-88.33036,GeoNames 4899184,10.3,0,unknown
+1276500,West Melbourne,FL,Florida,America/New_York,USW00012838,"West Melbourne city, FL",28.07168,-80.65339,GeoNames 4177872,3.6,0,unknown
+1709642,Burbank,IL,Illinois,America/Chicago,USC00111577,"Burbank city, IL",41.73392,-87.7795,GeoNames 4885983,0.4,0,unknown
+2508130,Bridgewater Town,MA,Massachusetts,America/New_York,USC00190840,"Bridgewater Town city, MA",41.972825,-70.9749,Census,2.6,0,unknown
+1362104,Pooler,GA,Georgia,America/New_York,USW00003822,"Pooler city, GA",32.11548,-81.24706,GeoNames 4216948,3.8,0,unknown
+3405170,Bergenfield,NJ,New Jersey,America/New_York,USW00094741,"Bergenfield borough, NJ",40.9276,-73.99736,GeoNames 5095611,10.2,0,unknown
+2650560,Madison Heights,MI,Michigan,America/Detroit,USW00014822,"Madison Heights city, MI",42.48587,-83.1052,GeoNames 5000500,11.6,0,unknown
+3667070,Shirley,NY,New York,America/New_York,USW00054790,"Shirley CDP, NY",40.80149,-72.8676,GeoNames 5138022,2.3,1,unknown
+2441475,Ilchester,MD,Maryland,America/New_York,USW00093721,"Ilchester CDP, MD",39.226,-76.789,GeoNames 4358864,11.2,1,unknown
+4802272,Alvin,TX,Texas,America/Chicago,USC00410204,"Alvin city, TX",29.42385,-95.2441,GeoNames 4670592,6.6,0,unknown
+0620574,Eastern Goleta Valley,CA,California,America/Los_Angeles,USW00023190,"Eastern Goleta Valley CDP, CA",34.444832,-119.787961,Census,5.4,1,unknown
+4250528,Monroeville,PA,Pennsylvania,America/New_York,USC00366111,"Monroeville municipality, PA",40.42118,-79.7881,GeoNames 5201734,5.5,0,unknown
+1522700,Kahului,HI,Hawaii,Pacific/Honolulu,USW00022516,"Kahului CDP, HI",20.88933,-156.47293,GeoNames 5847411,4.7,1,unknown
+1742028,Lansing,IL,Illinois,America/Chicago,USC00116616,"Lansing village, IL",41.56476,-87.53893,GeoNames 4899340,14.1,0,unknown
+3454690,Old Bridge,NJ,New Jersey,America/New_York,USC00283181,"Old Bridge CDP, NJ",40.394957,-74.330907,Census,11.3,1,unknown
+0660704,Ridgecrest,CA,California,America/Los_Angeles,USW00093104,"Ridgecrest city, CA",35.62246,-117.6709,GeoNames 5387494,7.5,0,unknown
+4840588,Lake Jackson,TX,Texas,America/Chicago,USW00012976,"Lake Jackson city, TX",29.03386,-95.43439,GeoNames 4704628,8.8,0,unknown
+2601380,Allen Park,MI,Michigan,America/Detroit,USC00202015,"Allen Park city, MI",42.25754,-83.21104,GeoNames 4984016,7.2,0,unknown
+2946586,Maryland Heights,MO,Missouri,America/Chicago,USC00237398,"Maryland Heights city, MO",38.71311,-90.42984,GeoNames 4397340,8.7,0,unknown
+2135866,Henderson,KY,Kentucky,America/Chicago,USC00153768,"Henderson city, KY",37.83615,-87.59001,GeoNames 4294494,5.2,0,unknown
+3735600,Kernersville,NC,North Carolina,America/New_York,USW00013723,"Kernersville town, NC",36.11986,-80.07365,GeoNames 4474221,12.0,0,unknown
+0135800,Homewood,AL,Alabama,America/Chicago,USW00013876,"Homewood city, AL",33.47177,-86.80082,GeoNames 4067927,11.6,0,unknown
+0922980,East Haven,CT,Connecticut,America/New_York,USW00014758,"East Haven CDP, CT",41.27621,-72.86843,GeoNames 4833425,2.1,1,unknown
+4174950,Tualatin,OR,Oregon,America/Los_Angeles,USC00356151,"Tualatin city, OR",45.38401,-122.76399,GeoNames 5757506,11.4,0,unknown
+2855760,Pearl,MS,Mississippi,America/Chicago,USW00003940,"Pearl city, MS",32.27459,-90.13203,GeoNames 4440559,7.2,0,unknown
+1378324,Union City,GA,Georgia,America/New_York,USW00013874,"Union City city, GA",33.58706,-84.54243,GeoNames 4227777,10.5,0,unknown
+0641124,Lemon Grove,CA,California,America/Los_Angeles,USC00041758,"Lemon Grove city, CA",32.74255,-117.03142,GeoNames 5365893,12.5,0,unknown
+1551050,Mililani Town,HI,Hawaii,Pacific/Honolulu,USC00518838,"Mililani Town CDP, HI",21.4504,-158.01503,GeoNames 5851030,5.4,1,unknown
+1949755,Marshalltown,IA,Iowa,America/Chicago,USC00135198,"Marshalltown city, IA",42.04943,-92.90798,GeoNames 4866371,2.2,0,unknown
+0952280,New London,CT,Connecticut,America/New_York,USW00014707,"New London city, CT",41.35565,-72.09952,GeoNames 4839416,5.2,0,unknown
+2254035,New Iberia,LA,Louisiana,America/Chicago,USW00053915,"New Iberia city, LA",30.00354,-91.81873,GeoNames 4334971,7.3,0,unknown
+3117670,Fremont,NE,Nebraska,America/Chicago,USC00253050,"Fremont city, NE",41.43333,-96.49808,GeoNames 5068725,2.6,0,unknown
+1254450,Palm Springs,FL,Florida,America/New_York,USW00012844,"Palm Springs village, FL",26.6359,-80.09615,GeoNames 4167583,5.4,0,unknown
+0608058,Brawley,CA,California,America/Los_Angeles,USC00041048,"Brawley city, CA",32.97866,-115.53027,GeoNames 5330567,3.7,0,unknown
+2927190,Gladstone,MO,Missouri,America/Chicago,USW00013988,"Gladstone city, MO",39.20389,-94.55468,GeoNames 4387990,9.9,0,unknown
+2814420,Clinton,MS,Mississippi,America/Chicago,USW00013927,"Clinton city, MS",32.34153,-90.32176,GeoNames 4422133,9.4,0,unknown
+3642554,Lindenhurst,NY,New York,America/New_York,USW00054787,"Lindenhurst village, NY",40.68677,-73.37345,GeoNames 5124497,6.4,0,unknown
+4037800,Jenks,OK,Oklahoma,America/Chicago,USW00053908,"Jenks city, OK",36.02287,-95.96833,GeoNames 4539615,2.3,0,unknown
+2447450,Lochearn,MD,Maryland,America/New_York,USW00093784,"Lochearn CDP, MD",39.34066,-76.72219,GeoNames 4360954,11.8,1,unknown
+4545115,Mauldin,SC,South Carolina,America/New_York,USC00383735,"Mauldin city, SC",34.77873,-82.31012,GeoNames 4586523,6.9,0,unknown
+5309480,Camas,WA,Washington,America/Los_Angeles,USW00024242,"Camas city, WA",45.58706,-122.39954,GeoNames 5788822,4.1,0,unknown
+4182800,Wilsonville,OR,Oregon,America/Los_Angeles,USC00356151,"Wilsonville city, OR",45.29984,-122.77371,GeoNames 5761287,2.7,0,unknown
+5372905,Tumwater,WA,Washington,America/Los_Angeles,USW00024227,"Tumwater city, WA",47.00732,-122.90931,GeoNames 5814095,3.8,0,unknown
+3655530,Ossining,NY,New York,America/New_York,USC00309670,"Ossining village, NY",41.16287,-73.86152,GeoNames 5130045,12.7,0,unknown
+1777694,Vernon Hills,IL,Illinois,America/Chicago,USC00115961,"Vernon Hills village, IL",42.21947,-87.97952,GeoNames 4914738,9.0,0,unknown
+4826736,Fort Hood,TX,Texas,America/Chicago,USC00414792,"Fort Hood CDP, TX",31.13566,-97.783335,Census,11.7,1,unknown
+1754638,Oak Forest,IL,Illinois,America/Chicago,USC00116616,"Oak Forest city, IL",41.60281,-87.74394,GeoNames 4904286,13.1,0,unknown
+0605290,Benicia,CA,California,America/Los_Angeles,USC00049219,"Benicia city, CA",38.04937,-122.15858,GeoNames 5327550,6.2,0,unknown
+2631420,Garden City,MI,Michigan,America/Detroit,USC00202015,"Garden City city, MI",42.32559,-83.33104,GeoNames 4993659,7.7,0,unknown
+1714026,Chicago Heights,IL,Illinois,America/Chicago,USC00116616,"Chicago Heights city, IL",41.50615,-87.6356,GeoNames 4887442,3.9,0,unknown
+4261536,Plum,PA,Pennsylvania,America/New_York,USC00360022,"Plum borough, PA",40.50035,-79.74949,GeoNames 5206606,6.8,0,unknown
+5578650,Superior,WI,Wisconsin,America/Chicago,USC00478349,"Superior city, WI",46.72077,-92.10408,GeoNames 5275191,2.5,0,unknown
+0683542,Wasco,CA,California,America/Los_Angeles,USC00049452,"Wasco city, CA",35.59412,-119.34095,GeoNames 5550368,1.1,0,unknown
+2749300,Owatonna,MN,Minnesota,America/Chicago,USC00216287,"Owatonna city, MN",44.08385,-93.22604,GeoNames 5040647,1.6,0,unknown
+1205462,Bellview,FL,Florida,America/Chicago,USW00013899,"Bellview CDP, FL",30.46159,-87.31497,GeoNames 4147290,12.4,1,unknown
+3635056,Holbrook,NY,New York,America/New_York,USW00004781,"Holbrook CDP, NY",40.794366,-73.070039,Census,2.7,1,unknown
+1744225,Lockport,IL,Illinois,America/Chicago,USC00117457,"Lockport city, IL",41.58948,-88.05784,GeoNames 4900292,2.8,0,unknown
+2403800,Ballenger Creek,MD,Maryland,America/New_York,USC00183348,"Ballenger Creek CDP, MD",39.3726,-77.43526,GeoNames 4347839,4.8,1,unknown
+4971070,South Salt Lake,UT,Utah,America/Denver,USC00427606,"South Salt Lake city, UT",40.71884,-111.88827,GeoNames 5781794,5.8,0,unknown
+3603078,Auburn,NY,New York,America/New_York,USC00300321,"Auburn city, NY",42.93173,-76.56605,GeoNames 5107505,1.7,0,unknown
+2425750,Elkridge,MD,Maryland,America/New_York,USW00093721,"Elkridge CDP, MD",39.21261,-76.71358,GeoNames 4354256,5.7,1,unknown
+4511833,Carolina Forest,SC,South Carolina,America/New_York,USC00386153,"Carolina Forest CDP, SC",33.765114,-78.913045,Census,8.5,1,unknown
+3624229,Elmira,NY,New York,America/New_York,USC00302610,"Elmira city, NY",42.0898,-76.80773,GeoNames 5116497,2.6,0,unknown
+2427250,Fairland,MD,Maryland,America/New_York,USC00185111,"Fairland CDP, MD",39.07622,-76.95775,GeoNames 4354573,5.0,1,unknown
+4566580,Simpsonville,SC,South Carolina,America/New_York,USC00383145,"Simpsonville city, SC",34.73706,-82.25428,GeoNames 4595864,7.4,0,unknown
+3441100,Lodi,NJ,New Jersey,America/New_York,USW00094741,"Lodi borough, NJ",40.88232,-74.0832,GeoNames 5100604,4.0,0,unknown
+5115176,Cherry Hill,VA,Virginia,America/New_York,USW00013773,"Cherry Hill CDP, VA",38.56984,-77.26693,GeoNames 4752136,8.3,1,unknown
+1267258,South Bradenton,FL,Florida,America/New_York,USW00012871,"South Bradenton CDP, FL",27.4631,-82.58176,GeoNames 4173392,7.2,1,unknown
+3413570,Cliffside Park,NJ,New Jersey,America/New_York,USW00094728,"Cliffside Park borough, NJ",40.82149,-73.98764,GeoNames 5096686,5.0,0,unknown
+4819900,Denison,TX,Texas,America/Chicago,USC00418274,"Denison city, TX",33.75566,-96.53666,GeoNames 4685892,11.3,0,unknown
+3663264,Rockville Centre,NY,New York,America/New_York,USC00306138,"Rockville Centre village, NY",40.65871,-73.64124,GeoNames 5134203,3.1,0,unknown
+5113720,Cave Spring,VA,Virginia,America/New_York,USW00013741,"Cave Spring CDP, VA",37.22764,-80.01282,GeoNames 4751421,10.5,1,unknown
+3656979,Peekskill,NY,New York,America/New_York,USC00307742,"Peekskill city, NY",41.29009,-73.92042,GeoNames 5130831,8.4,0,unknown
+5170000,Salem,VA,Virginia,America/New_York,USW00013741,"Salem city, VA",37.29347,-80.05476,GeoNames 4784112,7.6,0,unknown
+2456725,North Laurel,MD,Maryland,America/New_York,USC00185111,"North Laurel CDP, MD",39.139,-76.87053,GeoNames 4363964,6.6,1,unknown
+2808300,Brandon,MS,Mississippi,America/Chicago,USW00003940,"Brandon city, MS",32.2732,-89.98592,GeoNames 4419290,10.1,0,unknown
+4082950,Yukon,OK,Oklahoma,America/Chicago,USW00003954,"Yukon city, OK",35.50672,-97.76254,GeoNames 4556165,10.9,0,unknown
+0816110,Columbine,CO,Colorado,America/Denver,USC00055402,"Columbine CDP, CO",39.58777,-105.06943,GeoNames 5417657,3.7,1,unknown
+2640680,Inkster,MI,Michigan,America/Detroit,USW00094847,"Inkster city, MI",42.2942,-83.30993,GeoNames 4832554,7.2,0,unknown
+2682960,Walker,MI,Michigan,America/Detroit,USC00202375,"Walker city, MI",43.00141,-85.76809,GeoNames 5013924,14.5,0,unknown
+5519775,De Pere,WI,Wisconsin,America/Chicago,USW00014898,"De Pere city, WI",44.44888,-88.06038,GeoNames 5250201,6.8,0,unknown
+0661068,Riverbank,CA,California,America/Los_Angeles,USW00023258,"Riverbank city, CA",37.73604,-120.93549,GeoNames 5387844,12.5,0,unknown
+0642370,Loma Linda,CA,California,America/Los_Angeles,USC00047306,"Loma Linda city, CA",34.04835,-117.26115,GeoNames 5367696,6.3,0,unknown
+2604105,Auburn Hills,MI,Michigan,America/Detroit,USC00206658,"Auburn Hills city, MI",42.68753,-83.2341,GeoNames 4984565,5.7,0,unknown
+0651560,Norco,CA,California,America/Los_Angeles,USW00003179,"Norco city, CA",33.93113,-117.54866,GeoNames 5377199,9.4,0,unknown
+3121415,Hastings,NE,Nebraska,America/Chicago,USW00094949,"Hastings city, NE",40.58612,-98.38839,GeoNames 5069802,3.9,0,unknown
